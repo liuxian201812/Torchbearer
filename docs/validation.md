@@ -2,6 +2,17 @@
 
 ## Recorded evidence
 
+On 1 December 2026 a fresh Python 3.12.14 virtual environment installed the
+wheel. Checks ran outside the checkout using a copy of the tests, manifests,
+configuration and examples. The core installation passed 50 tests and skipped
+the optional protocol test. After adding MCP 1.29.0 and its dependencies, all
+51 tests passed. The installed-package end-to-end test also passed. Separate
+stdio sessions checked the researcher's access to a scoped bibliography and
+an exact claim revision, the verifier's access to its blind brief, and MCP
+prompt discovery and retrieval.
+
+### Previous review
+
 The review fixes were tested on 26 November 2026 (UTC+8) using a newly built
 wheel in two fresh environments with Python 3.12.14:
 
