@@ -20,6 +20,8 @@ established results from conjectures or proposed future uses. Compare the
 actual model, assumptions and observables. Distinguish changes in parameter
 range from new mechanisms or inferences.
 
+The [manuscript review rubric](manuscript-review-rubric.md) uses these four parts to compare a manuscript with its closest precedent and to score originality and physical significance.
+
 ## Identity and reuse
 
 Use one stable card identity for a paper, resolved through its DOI, arXiv identity
