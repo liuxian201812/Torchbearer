@@ -1,0 +1,31 @@
+---
+import Page from '../layouts/Page.astro';
+import Crumbs from '../components/Crumbs.astro';
+import WorkRow from '../components/WorkRow.astro';
+import {categoryLabel, tr, url, taxonomyPath, uniqueNodes} from '../lib/catalogue.js';
+
+const {lang, path, records, trail} = Astro.props;
+const t = (en, zh) => tr(lang, en, zh);
+const isField = trail.length === 1;
+const title = categoryLabel(trail.at(-1),lang);
+const directions = isField ? uniqueNodes(records,1,trail) : [];
+---
+<Page {lang} {path} {title}>
+  <div class="shell document">
+    <Crumbs {lang} trail={trail.slice(0,-1)}/>
+    <div class="doc-head">
+      <p class="overline">{isField ? t('Research field','研究领域') : t('Research area','细分方向')}</p>
+      <h1>{title}</h1>
+    </div>
+    <div class="archive-list">
+      {isField && <div class="archive-children">
+        <h2>{t('Research areas','细分方向')}</h2>
+        <ul>{directions.map(direction => <li>
+          <a href={url(lang,taxonomyPath([...trail,direction]))}>{categoryLabel(direction,lang)}</a>
+        </li>)}</ul>
+      </div>}
+      <h2 class="archive-heading">{t('Works','研究工作')}</h2>
+      {records.map(record => <WorkRow {record} {lang}/>)}
+    </div>
+  </div>
+</Page>

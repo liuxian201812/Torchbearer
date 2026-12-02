@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="105" height="68" font-family="Arial, Helvetica, sans-serif" viewBox="-2.20 2.25 105.30 68.50"><title>Logical recovery from emitted light</title><defs>
+    <marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L9 4.5 L0 9 Z" fill="#75889d"/>
+    </marker>
+  </defs>
+  <g id="artwork">
+      <path d="M7 24 Q17 8 27 24 T47 24 M7 48 Q17 32 27 48 T47 48" fill="none" stroke="#74569e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="49" y="11" width="28" height="51" rx="4" fill="#fff" stroke="#74569e" stroke-width="1.5"/>
+      <path d="M77 36 H94" fill="none" stroke="#74569e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+      <circle cx="63" cy="36" r="5" fill="#74569e" stroke="none" stroke-width="1.5"/>
+    </g>
+    </svg>

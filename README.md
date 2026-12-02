@@ -6,7 +6,7 @@
 
 **Codex-ready Skills** &nbsp;·&nbsp; **Scoped MCP** &nbsp;·&nbsp; **Python 3.11+**
 
-[Research cycle](#research-cycle) · [Quick start](#quick-start) · [Research highlights](#research-highlights) · [Documentation](#documentation)
+[Research cycle](#research-cycle) · [Quick start](#quick-start) · [Research catalogue](https://liuxian201812.github.io/Torchbearer/) · [Documentation](#documentation)
 
 </div>
 
@@ -61,13 +61,9 @@ Follow [agent setup and MCP registration](mcp/README.md) to connect the scoped k
 
 The [command backend](docs/command-backend.md) accepts existing agent workers through JSON input/output. Python integrations can implement `AgentBackend.run`. A deployment supplies model identities, credentials, scientific data and tools; the runtime retains task state and supports restart and recovery.
 
-## Research highlights
+## Research catalogue
 
-The results below are drawn from theoretical physics, the field for which Torchbearer’s current research workflows are primarily tailored. We envision the underlying framework as a general approach to theoretical research across scientific disciplines.
-
-<p align="center">
-  <img src="assets/research-highlights.svg" alt="Nineteen theoretical research contributions across condensed matter, atomic molecular and optical physics, quantum information, particle physics, gravitation and cosmology" width="100%">
-</p>
+[Browse the theoretical physics research catalogue](https://liuxian201812.github.io/Torchbearer/) · [中文成果目录](https://liuxian201812.github.io/Torchbearer/zh/)
 
 ## Scientific memory
 

@@ -1,0 +1,935 @@
+[
+  {
+    "id": "TB-W100",
+    "verification": "unverified",
+    "title": "Kinetic bounds on acoustic gain from optically pumped luminescent centers",
+    "summary": "An optically pumped defect can supply energy to a sound wave. The mean number of transitions per second and the fastest internal relaxation place different limits on the amplification.",
+    "question": "Can steady photon counts or the total rate of thermal transitions determine the highest sound frequency at which a pumped solid can supply mechanical work?",
+    "result": "In a three-state model, the gain band moves to higher frequencies while the mean thermal activity, photon flux, level gaps and strain-dependent forces are held fixed. The rate at which one individual state empties grows along this family. Placing an upper limit on such microscopic rates restores a frequency ceiling.",
+    "interpretation": [
+      "In a three-state family, the band of positive mechanical work retains finite height as its characteristic frequency moves to arbitrarily high values within the rate model. The number of thermal transitions per unit time, the radiative flux, the level gaps and the strain-dependent forces remain fixed. The transition that grows faster empties an individual state; limiting the fastest escape rate restores an upper frequency bound.",
+      "An optical intensity or an average jump count can therefore conceal the time scale relevant to amplification. The mechanical mode must also recover more work from the pumped centers than it loses to the host. This provides two distinct comparisons for a proposed operating point: the center’s kinetic response at the mode frequency and the net energy balance of the elastic wave."
+    ],
+    "conditions": [
+      "A finite set of internal states is coupled to small harmonic strain.",
+      "The kinetic model assumes strain-independent symmetric prefactors for thermal transitions and strain-independent nonthermal rates."
+    ],
+    "zh": {
+      "title": "光泵浦发光中心声增益的动力学界限",
+      "summary": "光泵浦可以使晶体中的发光中心向声波输送能量。平均每秒发生多少次跃迁，以及一个内部能级最快能多快退激，对声放大施加了不同的限制。",
+      "question": "从稳态发光强度或热跃迁总次数，能否推断发光中心能够放大的最高声频？",
+      "result": "在一个三能级模型中，固定平均热跃迁速率、辐射通量、能级差和应变产生的力，仍可将具有有限增益的频带移向更高频率。沿这组模型增大的量，是粒子从某一内部态跃迁出去的最快速率。给这个速率规定上限后，可放大的声频也有了上限。",
+      "interpretation": [
+        "在一个三态模型族中，中心对声波做正功的频带可以移向任意高频，而其峰值保持有限。在这个速率模型内，热跃迁总活动、辐射通量、能级间隔和应变耦合力都保持不变；真正增大的是其中一个状态的总离开速率。给各状态的离开速率规定上限，才会重新得到增益频率的上限。",
+        "因此，两种样品即使具有相同的稳态发光强度和平均跃迁活动，也可能在完全不同的频段放大声波。要从单个中心的正功推断固体中的持续振荡，还需将全部中心在该频率下提供的功与弹性模的耗散相比较。显微动力学决定能够在哪些频率做功，宏观能量平衡决定振动能否维持。"
+      ],
+      "conditions": [
+        "中心的有限个内部态与弱谐振应变耦合。",
+        "模型假定热跃迁速率的对称前因子以及非热跃迁速率均与应变无关。"
+      ],
+      "figureAlt": "三能级发光中心受泵浦后向弹性波做功。波幅变化表示声放大。",
+      "figureCaption": "三能级发光中心受泵浦后向弹性波做功。波幅变化表示声放大。",
+      "methodsText": "我们计算受泵浦的发光中心在不同频率下对微弱周期应变所做的功。在三态模型中，保持热跃迁总频率和光子通量不变，改变各跃迁速率，再考察给每个态的总离开速率设定上限后，声波增益的频率范围怎样变化。",
+      "context": [
+        "当光激发产生的载流子对位移的响应稍有滞后，其施加的力就可能维持机械振动。半导体悬臂梁实验已经观察到，光生载流子可放大热振动，泵浦超过阈值后还会出现自激振荡[1]。对于由许多发光中心组成的固体，稳态光谱给出单位时间的发射光子数，热跃迁也有平均发生率。这些平均量能否限定介质向声波做功的最高频率？",
+        "我们考察各电子构型对晶格施力不同的发光中心。微弱周期应变会改变各构型的布居，合力相对振动的相位决定声波获得能量还是损失能量。模型可以在保持平均跃迁活动和发光强度不变的同时，单独改变最快的微观弛豫过程。"
+      ],
+      "symbols": "χ 为应变响应函数。应变振幅为 a 时，单个中心向声场输出的平均功率为 a²G/2。在以 L 编号的三态模型中，平均热跃迁率和光子通量均保持不变，而功率系数 G 在越来越高的频率 ωL 下仍超过固定阈值。若限制最快的微观逃逸率，即可给出对应阈值的频率上界。"
+    },
+    "highlightFigure": "figures/work-100.svg",
+    "figureAlt": "A pumped three-state center transfers work to an elastic wave. The two amplitudes illustrate amplification.",
+    "figureCaption": "A pumped three-state center transfers work to an elastic wave. The two amplitudes illustrate amplification.",
+    "methodsText": "We calculate the work a pumped center does on a weak harmonic strain as a function of frequency. In a three-state family, we vary individual transition rates while keeping the total thermal activity and photon flux fixed, then examine the effect of imposing a bound on the rate of escape from each state.",
+    "references": [
+      {
+        "title": "Vibration Amplification, Damping, and Self-Oscillations in Micromechanical Resonators Induced by Optomechanical Coupling through Carrier Excitation",
+        "url": "https://doi.org/10.1103/PhysRevLett.106.036801"
+      }
+    ],
+    "context": [
+      "Optical excitation can sustain mechanical motion when the force exerted by excited carriers lags behind the displacement. Carrier excitation has amplified thermal motion in a semiconductor cantilever and driven it into self-oscillation above a pump threshold [1]. For an ensemble of microscopic emitters, steady luminescence gives a photon flux, while thermal jumps have a mean rate. Which of these rates sets the frequency at which the material can deliver work?",
+      "We consider a center whose electronic configurations exert different forces on the host. A small oscillatory strain redistributes their occupations. The phase of the resulting force determines whether the center amplifies or damps the strain. This construction lets us vary the fastest microscopic relaxation while holding average activity and emitted light fixed."
+    ],
+    "equation": "G_L(\\omega_L)=-\\omega_L\\mathrm{Im}\\,\\chi_L(i\\omega_L)\\ge G_*>0,\\qquad\\omega_L\\to\\infty",
+    "symbols": "χ is the strain susceptibility. For strain amplitude a, the mean power delivered to sound by one center is a²G/2. Along the three-state family indexed by L, this power coefficient stays above a fixed threshold at ever higher frequencies ωL, with the thermal activity and photon flux held fixed. Bounding the fastest microscopic escape rate restores a threshold-dependent frequency ceiling."
+  },
+  {
+    "id": "TB-W101",
+    "verification": "human_verified",
+    "title": "Static strain response constrains acoustic Raman dephasing and its correlations",
+    "summary": "Static strain sensitivity constrains how a localized optical transition scatters thermal phonons. The same elastic response limits both the low-temperature linewidth of one center and the extent to which two centers fluctuate independently.",
+    "question": "What does a static strain measurement reveal about the thermal linewidth of one optical center and the correlated frequency noise of two centers?",
+    "result": "For a center in an isotropic solid, a nonzero hydrostatic component of the change in elastic dipole enforces a positive lower bound on the coefficient of T⁷ in the low-temperature Raman linewidth, to leading order in the difference between the optical states. Even after the local strain polarizabilities and the host’s third-order elastic constants are varied, transverse acoustic scattering survives.",
+    "interpretation": [
+      "In a stable three-dimensional isotropic solid, a nonzero hydrostatic elastic-dipole difference leaves an irreducible transverse scattering contribution. Tuning the local strain polarizability and the host’s third-order elastic constants cannot simultaneously cancel it for all directions and polarizations. To leading order in weak optical contrast, the coefficient of the low-temperature T⁷ Raman linewidth therefore has a positive lower bound. The pressure shift of the zero-phonon line determines the hydrostatic input. The same positivity holds for all stable cubic hosts with nonzero dipole trace and, for a nonzero full dipole, for generic triclinic and monoclinic stiffness tensors.",
+      "Two centers can each have a finite linewidth while preserving their relative optical phase much longer. In a common host, if the two optical transitions have the same elastic-dipole difference tensor and their local Raman scattering is close to its minimum, their frequency fluctuations must be positively correlated. The two quadratic strain responses can still differ. If their complete scattering responses also coincide after a translation by R, long-wavelength thermal phonons scarcely distinguish the two locations. At separations short compared with the thermal wavelength, the relative-coherence decay scales as R²T⁹. Matching the pressure slopes alone determines only one component of the static response and is insufficient for this scaling."
+    ],
+    "conditions": [
+      "The single-center isotropic bound assumes a stable three-dimensional host with a regular low-frequency response of the defect core.",
+      "Weak contrast between optical states and temperatures low enough for acoustic phonons to dominate the Raman process.",
+      "The local isotropic bound, the anisotropic extensions and the two-center result have different tensor and symmetry assumptions. The relative-coherence scaling requires complete translated response profiles and a separation short on the thermal phonon wavelength."
+    ],
+    "zh": {
+      "title": "静态应变响应对声学声子拉曼退相干及其空间关联的约束",
+      "summary": "静态应变改变光学跃迁能量，也约束局域光学中心对热声子的散射。这种联系同时影响单个中心的低温线宽，以及两个中心的光学频率能在多大程度上独立涨落。",
+      "question": "测量光学跃迁的静态应变响应，能否推断一个中心的低温展宽，以及两个中心之间的频率噪声关联？",
+      "result": "在各向同性固体中，只要光学跃迁前后弹性偶极张量之差的迹非零，低温拉曼线宽的 T⁷ 项系数就有正下界。这是两种光学态的弹性响应之差在最低非零阶给出的结果。即使调节局域应变极化率和基质的三阶弹性常数，横声子的散射仍不能完全相消。",
+      "interpretation": [
+        "在稳定的三维各向同性固体中，若光学跃迁前后弹性偶极矩的静水分量有差异，横波就保有无法完全抵消的散射。调节中心处的应变极化率和基质的三阶弹性常数，可以削弱某些方向或偏振的散射，却无法使其同时消失。在弱光学态差异的最低阶，低温拉曼线宽中 T⁷ 项的系数因此具有正下界。零声子线随压力的移动给出了确定这一下界所需的静水响应。正下界也适用于弹性偶极矩之差的迹非零的稳定立方晶体；对于一般的三斜和单斜弹性张量，相应条件是完整的偶极矩之差非零。",
+        "单个中心的谱线有宽度，两个中心之间的相对光学相位却可能保持得更久。在同一基质中，如果两处光学跃迁对应的弹性偶极张量之差完全相同，而且各自的拉曼散射强度都接近允许的最低值，那么两者的频率涨落必然正相关。此时，两处的二阶应变响应仍可以不同。若两处的完整散射响应还恰好相差一个空间平移，波长很长的热声子就很难区分这两个位置。当间距 R 远小于热声子波长时，相对相干的衰减率与 R²T⁹ 成正比。两个中心的压力频移斜率相同只限定了静水分量，尚不足以推出这一标度。"
+      ],
+      "conditions": [
+        "单中心的各向同性下限适用于三维稳定的各向同性介质，且缺陷核心的低频响应是正则的。",
+        "只取光学态之间弹性响应差异的最低阶，并考察声学声子主导拉曼散射的低温区间。",
+        "从各向同性介质推广到各向异性晶体时，还需区分晶体对称性与弹性偶极张量的条件。双中心相对相干的标度要求完整响应分布互为平移，且间距小于热声子的典型波长。"
+      ],
+      "figureAlt": "静态形变与声子散射分别探测同一光学跃迁的两种弹性效应。",
+      "figureCaption": "静态形变与声子散射分别探测同一光学跃迁的两种弹性效应。",
+      "publicDetails": [],
+      "additionalFigureAlt": "分处两个位置的光学中心受到同一个长波声学振动的扰动。",
+      "additionalFigureCaption": "分处两个位置的光学中心受到同一个长波声学振动的扰动。",
+      "context": [
+        "固体发光中心的基态和激发态会以不同方式散射晶格振动，光学跃迁因而可能失去相位相干性。在声学声子拉曼过程中，一个热声子被散射到另一等能振动模式。即使光学能级的布居保持不变，两种电子态散射声子的差异仍可使零声子线展宽。量子点的微观理论已给出了声子二次耦合导致退相干的机制[1]；晶体中单分子的光谱实验也测得了随温度变化的均匀线宽[2]。",
+        "静态应变引起的零声子线频移，可以测出基态与激发态对晶格形变的响应差异。拉曼线宽则取决于不同传播方向和偏振的声子散射。即使中心对外加应变的二阶响应未知，我们仍可考察静态频移能否给出低温拉曼线宽的下限。为此，我们同时计入发光中心处的散射和它在周围晶格中造成的形变所引起的散射，并用同一描述分析一块晶体中两个中心的频率涨落为何会相关。"
+      ],
+      "methodsText": "我们由光跃迁前后声学声子散射的差异计算低温拉曼线宽。在弹性偶极矩的变化给定时，对模型允许的弹性参数求线宽系数的最小值。对于一对光学中心，再比较两者对同一热声子场的完整空间响应，以求频率噪声的关联。",
+      "symbols": "对弹性刚度给定的各向同性固体，在弱光学对比极限下，非零的静水弹性偶极差使单中心 Raman 线宽的 T⁷ 系数具有正下界。若相距 R 的两中心经平移后完整散射响应重合，且 R 远小于热声子的波长，相对光学相干的衰减率按 R²T⁹ 缩放。"
+    },
+    "highlightFigure": "figures/work-101.svg",
+    "figureAlt": "Static deformation and acoustic scattering are two probes of the same optical transition.",
+    "figureCaption": "Static deformation and acoustic scattering are two probes of the same optical transition.",
+    "publicDetails": [],
+    "additionalFigureAlt": "The long-wavelength acoustic displacement is shared by two distinct optical centers.",
+    "additionalFigureCaption": "The long-wavelength acoustic displacement is shared by two distinct optical centers.",
+    "additionalFigureSrc": "figures/work-108.svg",
+    "context": [
+      "An optical emitter loses phase coherence when lattice vibrations can distinguish its ground and excited states. In an acoustic Raman process, a thermal phonon scatters into another mode of the same energy. The two optical states can scatter it differently, broadening the zero-phonon line even without a change in optical population. Quadratic acoustic coupling provides a microscopic route to this effect in quantum dots [1]. Measurements on single molecules in crystals also resolve a temperature-dependent homogeneous linewidth [2].",
+      "The shift of the zero-phonon line under static strain measures how strongly the ground and excited states differ in their elastic response. A linewidth, however, depends on scattering into many phonon directions and polarizations. We determine whether the static measurement sets a lower bound on the low-temperature Raman contribution to the linewidth when the local quadratic strain response is unknown. We include scattering at the emitter and from the strain field it induces in the host, then use the same description to relate the frequency fluctuations of two emitters in the same crystal."
+    ],
+    "methodsText": "We express the low-temperature Raman linewidth in terms of how an optical transition changes acoustic scattering. With the change in elastic dipole held fixed, we minimize the linewidth coefficient over the allowed elastic parameters. For a pair of centers we compare their full spatial responses to the same thermal phonons.",
+    "references": [
+      {
+        "title": "Dephasing in Quantum Dots: Quadratic Coupling to Acoustic Phonons",
+        "url": "https://doi.org/10.1103/PhysRevLett.93.237401"
+      },
+      {
+        "title": "Phonon-Induced Optical Dephasing in Single Organic Molecules",
+        "url": "https://doi.org/10.1103/PhysRevLett.124.153602"
+      }
+    ],
+    "equation": "\\Gamma_{\\rm R}\\sim A_7T^7,\\quad A_7\\ge A_{\\min}>0,\\qquad \\Gamma_{\\rm rel}\\propto R^2T^9",
+    "symbols": "A nonzero hydrostatic elastic-dipole difference forces a positive minimum Aₘᵢₙ for the single-center Raman coefficient at weak contrast in an isotropic solid with fixed elastic stiffness. Two centers a distance R apart acquire the R²T⁹ relative-coherence law when their full scattering responses match after translation and R is short compared with the thermal phonon wavelength."
+  },
+  {
+    "id": "TB-W102",
+    "verification": "unverified",
+    "title": "Optical selection of states with persistent contact at an acoustic junction",
+    "summary": "Heating a mechanically bound junction can make configurations in contact rare. Absorbing only in selected configurations can nevertheless prepare a state that retains a finite contact probability.",
+    "question": "Under what conditions can optical excitation of a vibrating junction preserve contact as the size of its acoustic support grows?",
+    "result": "When temperature falls inversely with the logarithm of support size, a configuration-selective transition prepares a state with a positive lower bound on contact probability at every later time. The bound persists for a finite pulse, even in a limit where absorbing a photon becomes unlikely.",
+    "interpretation": [
+      "When the temperature falls inversely with the logarithm of support size, successful contact-selective optical events become rare. Yet among the junctions selected by those events, the contact probability has a positive floor for all subsequent times. A pulse of finite duration preserves this distinction. The thermal ensemble already correlates electronic configuration with nuclear geometry, so selection changes the ensemble that evolves on the binding potential.",
+      "Ordinary absorption can give an appreciable excitation yield while leaving very little probability near the bond during a fixed observation window. Recording the absorption yield together with the delayed contact probability would distinguish efficient optical excitation from reliable preparation of a persistent mechanical contact."
+    ],
+    "conditions": [
+      "A gapless acoustic support with a mechanically binding excitation and a thermal initial ensemble.",
+      "The all-time result assumes optical selection of contact configurations and the stated temperature–size scaling."
+    ],
+    "zh": {
+      "title": "声学接点中持续接触态的光学选择",
+      "summary": "一个接点可以存在力学束缚态，但在热振动中很少真正接触。若光学跃迁优先选择已经接触的构型，激发后的系统可以长期保持一定的接触概率。",
+      "question": "随着支撑结构变大，能否通过光学激发，使一个不断振动的接点仍有有限概率保持接触？",
+      "result": "当温度随支撑尺寸的对数成反比下降时，选择特定构型的光学跃迁能够制备一种状态，其接触概率在此后任意时刻都有正下限。有限时长的光脉冲也可保留这一下限，但吸收成功的概率本身可以趋于零。",
+      "interpretation": [
+        "当温度随支撑体尺度的对数倒数降低时，能够选择接触构型的吸收事件变得越来越少；但对那些确实吸收了光子的接点，此后任意时刻的接触概率都有正下界。有限时长的激发脉冲也保留了这一性质。其原因是热平衡初态中已存在电子构型与核坐标的关联，选择性吸收从中挑出了有利于持续接触的部分。",
+        "普通吸收则可以保持可观的激发概率，而在固定的观测时间内，真正处于成键区域的几率仍然很小。因此，把吸收产额与延迟测得的接触概率合在一起，才能分辨一次光学激发究竟只是改变了电子态，还是可靠地制备了持续的机械接触。"
+      ],
+      "conditions": [
+        "支撑具有无能隙的声学模，初态为热系综，光激发后存在力学束缚。",
+        "任意时刻的正下限要求跃迁能选择接触构型，并满足上述温度与尺寸的关系。"
+      ],
+      "figureAlt": "光吸收选择性地制备振动接点的接触构型。",
+      "figureCaption": "光吸收选择性地制备振动接点的接触构型。",
+      "methodsText": "从热系综出发，我们令光吸收选择性地激发接点两侧相接触的构型，计算激发后接触概率随时间的变化。计算包括有限脉冲的制备过程，并与普通吸收进入束缚态的情形作比较。",
+      "context": [
+        "局域吸引势可以束缚与耗散环境耦合的自由度[1]。然而，在柔软的声学接点中，即使存在束缚态，热涨落仍可能使两个表面很少靠近。随着支撑体增大，可达到的分离构型越来越多。因此，光激发能否建立持续接触，还取决于吸收光子时原子核处于什么构型。",
+        "我们比较两种制备方式。一种光跃迁从热平衡系综中特别选出已经接触的构型，另一种则从空间分布很宽的初态普通吸收。两项可分别测量的概率是光脉冲成功制备激发的概率，以及成功激发后接点在某一延迟时间仍保持接触的条件概率。"
+      ],
+      "symbols": "支撑体大小为 N，β = 1/(kBT)。当 c 落在束缚条件允许的区间时，能吸收光子的接头比例趋于零。对成功完成接触选择性激发的那部分样品，随后任意时刻的接触概率仍有正下界。有限时长的脉冲也能保持这一性质。"
+    },
+    "highlightFigure": "figures/work-102.svg",
+    "figureAlt": "Optical absorption selectively prepares a contact configuration of the vibrating junction.",
+    "figureCaption": "Optical absorption selectively prepares a contact configuration of the vibrating junction.",
+    "methodsText": "Starting from a thermal ensemble, we calculate the contact probability after absorption selectively excites configurations in which the junction is in contact. We follow the subsequent evolution, including preparation by a finite pulse, and compare the result with ordinary absorption into a bound state.",
+    "references": [
+      {
+        "title": "Localization on Short-Range Potentials in Dissipative Quantum Mechanics",
+        "url": "https://doi.org/10.1103/PhysRevLett.87.100401"
+      }
+    ],
+    "context": [
+      "A local attraction can bind a coordinate coupled to a dissipative environment [1]. In a soft acoustic junction, the existence of a bound state leaves a second question open: a large thermally fluctuating support can place very little statistical weight near contact. Optical excitation must then prepare the nuclei close enough for the bond to matter.",
+      "We compare absorption that selects contacting configurations in the thermal ensemble with ordinary absorption from a spatially diffuse initial state. The observables are the probability that a photon prepares the excitation and, conditional on that event, the probability that the junction remains in contact at a later time."
+    ],
+    "equation": "\\beta=c\\ln N,\\qquad P_{\\rm abs}\\to0,\\qquad \\liminf_{N\\to\\infty}\\inf_{t\\ge0}P(\\mathrm{contact}\\mid\\mathrm{abs};t)>0",
+    "symbols": "For a support of size N, β = 1/(kBT). For c in the binding window, the fraction of junctions that absorb a photon goes to zero. Among successful contact-selective preparations, the minimum contact probability over all later times stays positive. A finite pulse can preserve that floor."
+  },
+  {
+    "id": "TB-W103",
+    "verification": "unverified",
+    "title": "Self-generated stress and nonanalytic optical dressing in a crystalline membrane",
+    "summary": "Even a membrane initially under zero tension stretches when a local optical excitation bends it. The resulting stress changes the coupling of emission to long-wavelength vibrations.",
+    "question": "How does an initially tensionless membrane alter its own optical response when its bending and in-plane stretching are treated together?",
+    "result": "A smooth source of local curvature produces stress that decays as the inverse square of distance. In the weak-source limit its amplitude is linear in the magnitude of the source. This feedback changes the leading semiclassical exponent of vibrational overlap from a quadratic law with logarithmic size dependence to a nonanalytic linear law.",
+    "interpretation": [
+      "A smooth curvature source produces an in-plane stress that falls as the inverse square of distance. Its amplitude is proportional to the magnitude of the weak source. In the stated semiclassical regime, the leading overlap exponent becomes linear in that magnitude; a calculation around a flat sheet instead gives a quadratic dependence with a logarithm of system size.",
+      "The dependence on the absolute source strength is nonanalytic at zero. Thus even a weak local optical perturbation can reorganize the long-wavelength vibrational contribution to a line. The deformation radius grows very rapidly for weak sources, so sample size and the range of validity of semiclassical elasticity determine whether this regime can be reached in a finite membrane."
+    ],
+    "conditions": [
+      "An initially tensionless crystalline membrane with coupled bending and stretching.",
+      "Smooth local curvature source, weak excitation and the semiclassical regime specified by the finite-size and elastic scales."
+    ],
+    "zh": {
+      "title": "晶体膜中的自生应力与非解析光学缀饰",
+      "summary": "在没有初始张力的晶体薄膜上，一处局域光激发既能使薄膜弯曲，也会使膜面发生拉伸。由此产生的应力改变了长波振动对光发射的影响。",
+      "question": "如果把弯曲和面内拉伸放在同一个模型中，薄膜的形变将怎样改变光跃迁前后振动态的重叠？",
+      "result": "平滑的局域曲率源产生了随距激发中心的距离平方反比衰减的应力。在弱激发下，应力幅值与曲率源强度的绝对值成正比。计入这种反馈后，半经典振动态重叠指数的主导项呈非解析的线性关系；固定平坦基态的计算则给出带有尺寸对数因子的二次关系。",
+      "interpretation": [
+        "平滑的局域曲率源会在面内产生随距离平方反比衰减的应力，其强度与弱源的绝对值成正比。在适用的半经典区域，振动态重叠的主导指数也正比于源强绝对值。若固定平坦构型，则得到源强的二次依赖，并伴有体系尺寸的对数因子。",
+        "源强趋近于零时，两种预测有本质差别：薄膜允许自行建立应力后，再弱的局域扰动也能改变长波振动对光谱权重的主导贡献。不过，越弱的曲率源对应越大的形变半径。对有限薄膜解释这一结果，需要同时比较样品大小、形变半径和半经典弹性理论适用的尺度。"
+      ],
+      "conditions": [
+        "初始张力为零的晶体薄膜，模型同时包含弯曲和面内拉伸。",
+        "局域曲率源平滑且较弱，并且样品尺寸和弹性参数处于半经典近似的适用范围内。"
+      ],
+      "figureAlt": "局域曲率源使薄膜弯曲，并在周围引起面内应力。",
+      "figureCaption": "局域曲率源使薄膜弯曲，并在周围引起面内应力。",
+      "methodsText": "我们求局域曲率源引起的薄膜形变，在方程中保留面外弯曲产生的面内应变。随后计算光激发前后振动态重叠的半经典近似，并与以平直薄膜为基准的计算作比较。",
+      "context": [
+        "晶体薄膜在弯曲时也会发生面内拉伸。即使很弱的张力也能改变长波弯曲声子的动力学，例如已有理论给出了张力使弯曲声子谱线变窄的情形[1]。对于局域光学跃迁，激发前后振动态的重叠决定了有多少光谱权重保留在不伴随振动激发的跃迁中，因此长波弯曲也能影响光谱。",
+        "我们考虑一张初始无张力的晶体薄膜，局域光学激发使其倾向于产生微小曲率。此时，声子感受到的应力来自跃迁本身引起的形变。若始终围绕平坦薄膜计算振动，就会漏掉控制振动态重叠的长距离反馈。"
+      ],
+      "symbols": "μ 表示平滑局域曲率源的强度，σᵣᵣ 为远场径向应力，𝒪 为振动态重叠。在弱源半经典区间，自洽拉伸使重叠指数正比于 |μ|。若以平膜为参照展开，该项则正比于 μ² ln(L/a)，L 为样品大小，a 为源的核心尺度。"
+    },
+    "highlightFigure": "figures/work-103.svg",
+    "figureAlt": "A curvature source bends the membrane and generates a surrounding in-plane stress field.",
+    "figureCaption": "A curvature source bends the membrane and generates a surrounding in-plane stress field.",
+    "methodsText": "We solve for the elastic response to a localized curvature source while allowing out-of-plane bending to generate in-plane strain. We then calculate the semiclassical overlap of the vibrational states before and after optical excitation and compare it with the result for a flat reference membrane.",
+    "references": [
+      {
+        "title": "Narrowing of the Flexural Phonon Spectral Line in Stressed Crystalline Two-Dimensional Materials",
+        "url": "https://doi.org/10.1103/PhysRevLett.133.136203"
+      }
+    ],
+    "context": [
+      "Bending a crystalline membrane also stretches its surface. Even weak tension can change the dynamics of its long-wavelength flexural phonons, as calculations of stress-induced spectral narrowing illustrate [1]. This matters for a localized optical transition because the overlap between vibrational states before and after excitation determines how much optical weight survives without exciting vibrations.",
+      "We study an initially tensionless membrane in which the optical transition favors a small local curvature. Here the stress has to be calculated from the deformation that the transition creates. Treating the phonons as vibrations of a permanently flat sheet misses this feedback precisely at the large distances that control the overlap."
+    ],
+    "equation": "\\sigma_{rr}(r)\\propto\\frac{|\\mu|}{r^2},\\qquad -\\ln\\mathcal O\\propto|\\mu|",
+    "symbols": "Here μ is the strength of a smooth local curvature source, σᵣᵣ is the far-field radial stress, and 𝒪 is vibrational overlap. In the weak-source semiclassical regime, self-consistent stretching gives an overlap exponent linear in |μ|. Expanding about a flat membrane gives a term proportional to μ² ln(L/a), with sample size L and core scale a."
+  },
+  {
+    "id": "TB-W104",
+    "verification": "unverified",
+    "title": "Pole–zero tomography of finite-wave-vector polar phonons in SrTiO₃",
+    "summary": "A coherent phonon peak can disappear when a particular excitation and readout interfere. Comparing acoustic and polar responses makes it possible to distinguish an invisible mode from a change in equilibrium stability.",
+    "question": "Which features in a finite-wave-vector spectrum of strontium titanate identify an equilibrium polar mode, and which depend on how light or stress couples to that mode?",
+    "result": "In a coupled acoustic–polar model, the two mode frequencies together determine the relaxed static polar stiffness once the kinematic coefficients are known. Static and dynamic flexoelectric couplings can cancel in the polar-to-mechanical response. A mode may then disappear in that measurement while remaining visible when the same variable is driven and detected.",
+    "interpretation": [
+      "In the conservative two-coordinate model, the product of the two squared mode frequencies fixes the relaxed static polar stiffness once the kinematic and acoustic coefficients are known. By contrast, static and dynamic flexoelectric terms can cancel the contribution of one mode to a polar-to-mechanical response. The mode remains present when the polar coordinate is both driven and measured.",
+      "Reported elastic and electromechanical tensors for cubic SrTiO₃ put this competition in an appreciable range and give it a directional dependence. They do not locate an exact cancellation in any particular specimen. Comparing propagation directions and changing the drive–detection pair gives a way to distinguish softening of an equilibrium mode from loss of visibility in a single spectrum."
+    ],
+    "conditions": [
+      "Finite-wave-vector, linear acoustic and polar response with static and dynamic flexoelectric coupling.",
+      "Interpreting a measured visibility minimum also requires characterizing the excitation and detection channels."
+    ],
+    "zh": {
+      "title": "利用响应函数的极点和零点重建钛酸锶中的有限波矢极性声子响应",
+      "summary": "改变激发或探测方式，就可能使钛酸锶中的一个相干声子峰消失。联合测量声学和极性响应，有助于区分现有振动模在某一通道中变暗与平衡态失稳。",
+      "question": "在有限波矢的钛酸锶光谱中，哪些特征反映固有的极性振动模，哪些取决于外场和探测器如何耦合到它？",
+      "result": "在声学模与极性模耦合的模型中，两支本征频率与已知动力学系数共同决定弛豫后的静态极性刚度。静态和动态挠曲电耦合可以在从极性激发到机械响应的通道中相消，使某个本征模消失于这一通道，同时仍能在同一物理量的激发和探测中看到它。",
+      "interpretation": [
+        "在由两个坐标描述的保守模型中，若已知惯性和声学系数，就能用两支模式频率平方的乘积确定弛豫后的静态极化刚度。在极化激发、机械探测的交叉响应中，静态和动态挠曲电耦合却可以相互抵消，使其中一个峰消失；改用极化坐标同时激发和探测，该模式仍然存在。",
+        "立方钛酸锶已报道的弹性及机电耦合张量表明，这种抵消可以很强，并随传播方向变化。具体样品出现精确抵消的位置仍需测量。更换驱动与读出的组合，同时比较多个传播方向，可以判断一条谱线变弱究竟反映极化模软化，还是该测量通道对原有模式失去了灵敏度。"
+      ],
+      "conditions": [
+        "有限波矢下的线性声学与极性响应，同时计入静态和动态挠曲电耦合。",
+        "将计算与峰强比较时还需确定激发场和探测器各自的选择性。"
+      ],
+      "figureAlt": "两个响应通道的定性谱线。交叉响应中由于相消而看不见其中一个本征模。",
+      "figureCaption": "两个响应通道的定性谱线。交叉响应中由于相消而看不见其中一个本征模。",
+      "methodsText": "我们在有限波矢下计算声学振动与极性振动的耦合响应，同时保留静态和动态挠曲电耦合。将响应矩阵的极点与各激发、探测通道中的响应零点作比较，再用已有的立方相钛酸锶材料张量考察它们对传播方向的依赖。",
+      "context": [
+        "极化晶格在什么波矢处软化，关系到体系趋向均匀铁电序还是空间调制的极化序。在钛酸锶中，实验已观察到声学支在特定动力学结构因子中的强度几乎消失[1]。因此，一个峰消失可能源于平衡激发本身发生变化，也可能只是该模式与所用探针的耦合很弱。",
+        "我们在有限波矢下研究相互耦合的极化位移和声学位移。同样一对模式，可以通过不同的坐标来激发和探测。比较这些响应，既能推断晶格充分弛豫后的静态极化刚度，也能检验静态和动态挠曲电耦合是否相互抵消。"
+      ],
+      "symbols": "在声学位移与极化耦合的保守双坐标模型中，对非零波数 q，M 是惯性矩阵，Kᵤᵤ 为声学刚度。两支频率平方的乘积给出声学坐标弛豫后的极化刚度。交叉响应的零点可抹去一支谱峰，而刚度关系中仍包含两支本征频率。"
+    },
+    "highlightFigure": "figures/work-104.svg",
+    "figureAlt": "Schematic spectra in two response channels. A cancellation hides one equilibrium mode in the cross response.",
+    "figureCaption": "Schematic spectra in two response channels. A cancellation hides one equilibrium mode in the cross response.",
+    "methodsText": "We calculate the coupled acoustic and polar response at finite wave vector, retaining both static and dynamic flexoelectric coupling. We compare the poles of the response matrix with zeros in individual excitation–detection channels and evaluate the directional dependence using reported tensors for cubic strontium titanate.",
+    "references": [
+      {
+        "title": "Anharmonic Eigenvectors and Acoustic Phonon Disappearance in Quantum Paraelectric SrTiO₃",
+        "url": "https://doi.org/10.1103/PhysRevLett.124.145901"
+      }
+    ],
+    "context": [
+      "The wave vector at which a polar lattice softens helps distinguish a uniform ferroelectric tendency from a modulated one. In SrTiO₃ an acoustic phonon branch can lose nearly all its intensity in a measured dynamical structure factor [1]. A missing peak therefore raises two different physical possibilities: the equilibrium excitation may have changed, or the chosen probe may couple to it very weakly.",
+      "We study this ambiguity for coupled polar and acoustic displacements at finite wave vector. The same pair of modes can be driven and detected through different coordinates. Comparing these responses gives access both to equilibrium stiffness and to cancellation between static and dynamic flexoelectric coupling."
+    ],
+    "equation": "K_{\\rm rel}(q)=\\frac{\\det M(q)}{K_{uu}(q)}\\,\\omega_+^2(q)\\,\\omega_-^2(q)",
+    "symbols": "At nonzero wave number q in the conservative two-coordinate model, M is the kinetic matrix and Kᵤᵤ is the acoustic stiffness. The product of the two squared mode frequencies gives the polar stiffness after the acoustic coordinate relaxes. A zero in the cross response can remove one spectral peak even when both eigenfrequencies enter this identity."
+  },
+  {
+    "id": "TB-W105",
+    "verification": "unverified",
+    "title": "Phonon probes of exciton quantum geometry near a dark selection rule",
+    "summary": "Two coherent phonon pulses can carry an exciton between the same states in different orders. The phase difference between the paths probes band geometry, even when optical selection severely limits the available signal.",
+    "question": "How does a weakly coupled region of momentum space change the resolution and sensitivity needed to extract band geometry from luminescence?",
+    "result": "For an isolated exciton band, reversing the order of two finite-momentum phonon kicks traces a closed loop. Phase cycling in a common bright emission channel recovers its gauge-independent phase. Near a simple zero of a calibrated two-orbital probe, the local geometric response can concentrate in a narrowing patch with finite signed flux.",
+    "interpretation": [
+      "Cycling the relative phase of the drives recovers a gauge-independent loop phase in time-integrated emission from an isolated band. For a calibrated scalar coupling the loss in a single kick also measures the quantum metric, which describes how rapidly the state changes with momentum. The loop measurement supplies the sign information that a metric alone cannot carry.",
+      "For a factorized two-orbital probe close to a simple dark point, a finite signed Berry flux can become concentrated in an increasingly narrow region. Resolving it requires finer momentum steps just where the weakest optical intensity is falling. A band with zero total Chern number can contain two such regions of opposite sign, so a strong local geometric response can coexist with cancellation over the whole band."
+    ],
+    "conditions": [
+      "An isolated band, coherent finite-momentum kicks and a retained common bright channel.",
+      "Statements about narrowing and flux use an invertible factorized two-orbital probe close to a simple dark point."
+    ],
+    "zh": {
+      "title": "暗态选择定则附近激子量子几何的声子探测",
+      "summary": "先后施加两个携带不同动量的相干声子脉冲，可以让激子沿不同路径到达相同的末态。两条路径上的相位差携带能带几何信息，而光学选择定则决定这个信号有多难测。",
+      "question": "当某一动量附近的探测耦合变得很弱时，需要怎样的动量分辨率和信号强度，才能从发光中读出激子能带几何？",
+      "result": "在孤立激子能带中，交换两次有限动量声子激发的顺序，得到的两条路径共同围成一个闭合回路。对脉冲施加相位循环，并在同一明亮的发光通道中测量，可以提取与规范选择无关的回路相位。在满足模型条件的简单暗点附近，局域几何响应可集中到越来越窄的动量区域，而其中的带符号通量保持有限。",
+      "interpretation": [
+        "对于一条孤立的激子能带，改变两次驱动的相对相位，可以从时间积分的发光信号中提取规范不变的回路相位。若标定后的耦合可用标量表示，单次动量转移造成的损失还给出量子度规，反映量子态随动量变化的快慢。闭合回路则提供了单靠度规无法确定的相位符号。",
+        "对于可分解的双轨道探针，靠近简单暗点时，有限的有符号贝里通量可以集中到越来越小的区域。要分辨它，必须在最小光强下降的同时提高动量分辨率。即便整条能带的陈数为零，局部仍可出现两个通量符号相反的区域；测出强烈的局域几何响应与确定整条能带的净拓扑荷是两个不同的问题。"
+      ],
+      "conditions": [
+        "孤立的激子能带、相干的有限动量脉冲，以及两条路径共有的明亮发光通道。",
+        "暗点附近的集中规律适用于可逆、可分解的双轨道探测模型。"
+      ],
+      "figureAlt": "两次声子激发的不同次序对应暗点附近闭合回路的两条路径。",
+      "figureCaption": "两次声子激发的不同次序对应暗点附近闭合回路的两条路径。",
+      "methodsText": "我们交换两个相干声子脉冲的次序，使激子沿同一条孤立能带走过两条不同的动量路径。依次改变驱动的相对相位，在共同的发光通道中提取两条路径的相位差，再计算探测耦合的一阶零点附近，能带几何响应和可测光强如何随动量变化。",
+      "context": [
+        "已有过渡金属硫族化合物的研究表明，电子布洛赫态的几何性质能在激子光谱中留下痕迹[1]。要直接研究激子能带自身的几何，则需要比较相邻动量态的相位。然而普通发光主要来自光学亮态，靠近选择定则所决定的暗点时，光信号恰好最弱。",
+        "我们利用两次相干声子激发，以不同次序给激子传递动量。两条路径起点和终点相同，并汇合到同一发光通道，因此可以利用干涉读取沿动量空间闭合回路积累的相位。研究进一步考察探针靠近暗点时，这个相位与可用光强如何共同变化。"
+      ],
+      "symbols": "A₁₂ 和 A₂₁ 是孤立能带内两个声子动量脉冲按两种顺序作用、终态落在同一明发射通道的振幅。扫描受控相位 φ 可读出带符号的闭环相位。对于已标定的双轨道探针，简单暗点附近不断收缩的动量区域仍可包含有限的贝里通量。"
+    },
+    "highlightFigure": "figures/work-105.svg",
+    "figureAlt": "The two orders of coherent phonon kicks trace opposite sides of a closed loop near a dark point.",
+    "figureCaption": "The two orders of coherent phonon kicks trace opposite sides of a closed loop near a dark point.",
+    "methodsText": "We compare two paths through an isolated exciton band that differ in the order of two coherent phonon kicks. Cycling the relative drive phase and reading both paths in the same optical channel isolates their phase difference. We then calculate how the inferred geometry and available optical intensity vary near a simple zero of the probe.",
+    "references": [
+      {
+        "title": "Signatures of Bloch-Band Geometry on Excitons: Nonhydrogenic Spectra in Transition-Metal Dichalcogenides",
+        "url": "https://doi.org/10.1103/PhysRevLett.115.166802"
+      }
+    ],
+    "context": [
+      "Exciton spectra can carry information about the geometry of electronic Bloch states, as calculations for transition-metal dichalcogenides have shown [1]. To determine the geometry of an exciton band itself, one would like to compare the phases of nearby momentum states. Ordinary luminescence preferentially samples optically bright states, and the signal is weakest near a selection-rule zero.",
+      "We examine a pair of coherent phonon kicks that connect the same initial and final exciton momenta in two different orders. The two amplitudes reach one bright emission channel, so their interference measures the phase accumulated around a closed momentum-space loop. We ask what happens to both the phase and the available light as the probe approaches a dark point."
+    ],
+    "equation": "\\Phi_{\\square}=\\arg(A_{12}A_{21}^{*}),\\qquad I(\\phi)\\propto |A_{12}+e^{i\\phi}A_{21}|^2",
+    "symbols": "A₁₂ and A₂₁ are the amplitudes for the two orders of phonon kicks within an isolated band, with a common bright emission channel. Cycling the controlled phase φ resolves their signed loop phase. For the calibrated two-orbital probe, the Berry flux through a shrinking patch near a simple dark point remains finite."
+  },
+  {
+    "id": "TB-W106",
+    "verification": "unverified",
+    "title": "Frequency-selective reversal of ionic angular momentum at fixed optical helicity in α-quartz",
+    "summary": "Two infrared-active vibrations in α-quartz can be excited by light of the same helicity while carrying opposite ionic angular momentum. A specified optical readout retains the same orientation for both.",
+    "question": "Can the helicity seen in an optical experiment reveal which way the ions rotate in a circular phonon?",
+    "result": "Crystal symmetry relates how different doubly degenerate vibrational modes couple to the chosen optical preparation and receiver. It leaves room for their ionic angular momenta to have opposite signs. Two independent first-principles calculations identify the E4 and E6 modes in α-quartz as a pair with this reversal.",
+    "interpretation": [
+      "Crystal symmetry ties the orientation seen by the specified nonvanishing optical readout to the preparation across the two modes. The ion-displacement patterns can nevertheless carry angular momenta of opposite sign. Two independent first-principles calculations identify E4 and E6 as such a pair in α-quartz, with the same incident helicity and crystal orientation.",
+      "The prediction makes the optical and mechanical assignments independently testable. A frequency scan selects the two modes without changing the polarization optics; phase-referenced diffraction can track the actual displacements while Raman measurements track optical orientation. The comparison requires a common crystal orientation and phase convention across the scan."
+    ],
+    "conditions": [
+      "Coherent excitation of infrared-active modes in α-quartz, with a common incident helicity and a specified nonvanishing optical readout.",
+      "The comparison requires a consistent orientation of the crystal and phase convention across measurements."
+    ],
+    "zh": {
+      "title": "固定光学螺旋度下 α 石英中离子角动量的频率选择性反转",
+      "summary": "在 α 石英中，相同螺旋度的光可以激发两种离子角动量相反的振动模。对文中指定的光学探测方式，两种模给出的光学取向却相同。",
+      "question": "从光学信号测得的螺旋度，能否用来判断圆偏振声子中离子的实际旋转方向？",
+      "result": "晶体对称性约束了不同二重简并振动模与入射光、探测通道之间的关系，却允许这些模的离子角动量具有相反符号。基于两种不同近似的第一性原理计算都表明，α 石英的 E4 和 E6 模是满足这一反转条件的一对振动模。",
+      "interpretation": [
+        "晶体对称性约束了这两个模式的光学制备及读出，使选定的非零光学信号具有相同的取向；各离子的实际位移图样却可以给出符号相反的角动量。两组独立的第一性原理计算均将 α 石英的 E4 和 E6 模识别为这样的模式对。",
+        "这个预测允许分别检验光学偏振和离子运动。扫频切换 E4 与 E6 时可以固定偏振光路，用具有共同相位参考的衍射测量追踪离子位移，再与拉曼偏振读出对照。保持晶体取向和相位约定一致，才能将两种频率下的符号直接比较。"
+      ],
+      "conditions": [
+        "相干激发 α 石英的红外活性模，使用相同入射螺旋度和非零的指定光学探测通道。",
+        "比较不同测量时需沿用同一晶体取向和相位约定。"
+      ],
+      "figureAlt": "保持入射光螺旋度，切换 E4 和 E6 模可反转离子旋转方向。图中轨迹仅示意。",
+      "figureCaption": "保持入射光螺旋度，切换 E4 和 E6 模可反转离子旋转方向。图中轨迹仅示意。",
+      "methodsText": "我们利用晶体对称性分析二重简并红外活性模的光学激发与探测，并用两套独立的第一性原理计算比较 α 石英 E4 和 E6 模的离子角动量。比较时统一晶体取向和入射光螺旋度。",
+      "context": [
+        "在圆偏振声子中，离子沿轨道运动，晶格因而可以携带角动量。对手性石英的偏振分辨拉曼研究已发现与声子角动量有关的选择定则[1]。但光探测器读出的是偏振，而离子机械角动量还取决于每个振动模式中各离子的质量和位移轨迹。",
+        "我们考察同一块 α 石英中的两个红外活性二重简并模。如果保持入射光的螺旋度和晶体取向不变，仅调节激发频率，能否使离子的旋转方向反转，同时在选定光学通道中仍读到相同的偏振取向？"
+      ],
+      "symbols": "χ 是二重简并振动模式的带符号机械螺旋度系数。独立的 PBEsol 力与玻恩有效电荷计算给出 α 石英 Γ 点 E₄、E₆ 两支的系数乘积。负号预言，在入射光螺旋度与晶体取向相同的条件下，两模式的离子角动量方向相反。",
+      "benchmark": {
+        "caption": "相同入射螺旋度下的离子角动量",
+        "columns": [
+          "Γ 点模式",
+          "波数（cm⁻¹）",
+          "频率（THz）",
+          "单声子 Lᶻ（ℏ）"
+        ],
+        "rows": [
+          [
+            "E4",
+            "434.995",
+            "13.0408",
+            "+0.450163"
+          ],
+          [
+            "E6",
+            "792.147",
+            "23.7480",
+            "−0.566421"
+          ]
+        ],
+        "note": "谐近似下的 α 石英模式数据采用固定的晶体取向及正螺旋度驱动。表中给出光学制备一个声子所携带的角动量。另一套独立的力与玻恩有效电荷计算也得到异号结果，χ₄χ₆ ≈ −0.26716。"
+      }
+    },
+    "highlightFigure": "figures/work-106.svg",
+    "figureAlt": "Switching between E4 and E6 reverses ionic rotation at fixed optical helicity. Orbit shapes are schematic.",
+    "figureCaption": "Switching between E4 and E6 reverses ionic rotation at fixed optical helicity. Orbit shapes are schematic.",
+    "methodsText": "We use crystal symmetry to relate the optical preparation and detection of doubly degenerate infrared-active modes. Two independent first-principles calculations compare the ionic angular momentum of the E4 and E6 modes in α-quartz, using the same crystal orientation and incident helicity.",
+    "references": [
+      {
+        "title": "Chirality-Induced Selectivity of Phonon Angular Momenta in Chiral Quartz Crystals",
+        "url": "https://doi.org/10.1103/PhysRevLett.132.056302"
+      }
+    ],
+    "context": [
+      "In a circular phonon the ions trace orbits, so the lattice can carry angular momentum. Polarization-resolved Raman spectroscopy in chiral quartz has established selection rules that distinguish phonon angular momenta [1]. This makes light a natural probe of lattice handedness, but a detector measures optical polarization; the mechanical angular momentum depends on the displacements and masses of the ions in each mode.",
+      "We consider whether tuning between two doubly degenerate infrared-active modes of the same α-quartz crystal can change the direction of ionic rotation while leaving the incident helicity and the orientation read by the chosen optical channel fixed."
+    ],
+    "equation": "\\chi_{E_4}\\,\\chi_{E_6}\\simeq -0.26716",
+    "symbols": "χ is the signed mechanical-helicity coefficient of a doubly degenerate mode. An independent PBEsol force and Born-charge calculation gives this product for Γ-point E₄ and E₆ in α-quartz. Its negative sign predicts opposite ionic angular momenta at fixed incident helicity and crystal orientation.",
+    "benchmark": {
+      "caption": "Ionic angular momentum for the same incident helicity",
+      "columns": [
+        "Γ-point mode",
+        "Wave number (cm⁻¹)",
+        "Frequency (THz)",
+        "Lᶻ per phonon (ℏ)"
+      ],
+      "rows": [
+        [
+          "E4",
+          "434.995",
+          "13.0408",
+          "+0.450163"
+        ],
+        [
+          "E6",
+          "792.147",
+          "23.7480",
+          "−0.566421"
+        ]
+      ],
+      "note": "The harmonic α-quartz mode atlas uses a positive-helicity drive in one crystal orientation. The table gives the angular momentum of one optically prepared phonon. A separate force and Born-charge calculation also finds opposite signs, with χ₄χ₆ ≈ −0.26716."
+    }
+  },
+  {
+    "id": "TB-W107",
+    "verification": "unverified",
+    "title": "Pressure, tension, and internal modes of ferroelectric domain walls driven by nonlinear phononics",
+    "summary": "A vibrational drive can strongly modify a ferroelectric wall without pushing it. The theory separates the pressure exerted by the two domains from changes in the wall’s energy and internal vibrations.",
+    "question": "Which signals of nonlinear phonon excitation diagnose a force translating a domain wall, and which arise from motion or deformation inside the wall?",
+    "result": "For an isolated straight wall under spatially uniform conservative driving, the translational force is fixed by the driven energy difference of the domains on its two sides. If their endpoint energies remain equal, the first-order translation force vanishes even when the wall has a strong local optical or vibrational response.",
+    "interpretation": [
+      "Translating a straight isolated wall replaces a strip of one domain by an equal strip of the other. Its driving pressure is therefore the difference between the driven bulk energy densities on the two sides. When the endpoints remain degenerate, this first-order pressure vanishes, even if the wall absorbs strongly or develops a large internal displacement.",
+      "Changing the wall tension still changes the cost of its length and can affect the radius of a curved domain. Measurements on domains of different radii can accordingly separate a pressure contribution from a tension contribution under a common linear response. Spatial gradients and momentum delivered by a traveling wave supply additional forces outside the uniform conservative limit."
+    ],
+    "conditions": [
+      "The endpoint-force result assumes a straight isolated wall and a spatially uniform conservative drive.",
+      "Gradients and nonconservative wave momentum require separate contributions."
+    ],
+    "zh": {
+      "title": "非线性声子驱动下铁电畴壁的压强、张力与内部模式",
+      "summary": "声子激发可以显著改变铁电畴壁内部的振动，却不一定推动整面畴壁。该研究区分了相邻铁电畴施加的压力、畴壁自身的能量变化及其内部振动。",
+      "question": "非线性声子激发使畴壁附近出现明亮信号时，如何判断畴壁是在平移，还是仅在改变形状或发生内部振动？",
+      "result": "对于受空间均匀保守驱动的孤立平直畴壁，作用于其平移自由度的力由两侧铁电畴在驱动下的能量差决定。如果两侧仍然等能，即便畴壁局部的光学或振动响应很强，一阶平移力仍然为零。",
+      "interpretation": [
+        "平直孤立畴壁平移，相当于一侧畴占据的面积增加、另一侧减少。因此推动畴壁的压力由两侧体相在驱动下的能量密度差确定。若两侧依然等能，即使畴壁处的吸收很强、局域位移很大，一阶平移压力仍为零。",
+        "畴壁张力的变化依然能改变单位长度的能量，从而影响弯曲畴壁的半径。在共同的线性响应条件下，比较不同半径畴的演化有助于分辨压力和张力。若驱动具有空间梯度，或传播波向畴壁传递动量，还会出现均匀保守模型以外的力。"
+      ],
+      "conditions": [
+        "两侧能量差决定受力的结论适用于空间均匀保守驱动下的孤立平直畴壁。",
+        "驱动梯度和非保守的波动量传递需要分别处理。"
+      ],
+      "figureAlt": "极化方向在畴壁两侧反转。即使中心不平移，畴壁也可以发生局域形变。",
+      "figureCaption": "极化方向在畴壁两侧反转。即使中心不平移，畴壁也可以发生局域形变。",
+      "methodsText": "我们先在均匀保守驱动下计算一条直畴壁整体平移所对应的能量变化，并与改变畴壁张力或激发内部振动的效应区分开。随后分别考察驱动的空间梯度和波传递的动量能够产生的附加力。",
+      "context": [
+        "铁电极化翻转常通过不同极化畴之间的畴壁移动来完成，光照改变畴结构、驱动畴壁的现象也已在实验中观察到[1]。然而，受驱晶格振动也会改变畴壁内部的局域结构。一条畴壁在光谱上响应很强，可能来自平移、张力变化或内部变形，三者对应不同的物理机制。",
+        "我们计算空间均匀的保守声子驱动对平直畴壁的作用力，并与畴壁自身能量和形状的变化相比较。这样可以区分驱动偏向某一侧体相的作用，以及只发生在畴壁内部的结构响应。"
+      ],
+      "symbols": "取畴 A 向畴 B 扩展的位移为正，fA、fB 为驱动下两畴的体能量密度。对孤立直畴壁，二者之差给出单位壁面积的平移力。两端能量相等时一阶驱动压强为零，畴壁仍可改变张力或激发内部振动。"
+    },
+    "highlightFigure": "figures/work-107.svg",
+    "figureAlt": "The polarization reverses across the wall. The wall can deform locally while its center remains fixed.",
+    "figureCaption": "The polarization reverses across the wall. The wall can deform locally while its center remains fixed.",
+    "methodsText": "We evaluate the change in energy under a rigid translation of a straight domain wall and compare it with changes in wall tension and internal modes. The calculation first treats a uniform conservative drive, then separates the forces that a spatial gradient or momentum transfer from a wave can produce.",
+    "references": [
+      {
+        "title": "Optical Control of In-Plane Domain Configuration and Domain Wall Motion in Ferroelectric and Ferroelastic Materials",
+        "url": "https://doi.org/10.1021/acsami.4c02901"
+      }
+    ],
+    "context": [
+      "Ferroelectric switching often proceeds through the motion of boundaries between differently polarized domains. Optical experiments have shown that illumination can reconfigure such domains and move their walls [1]. Driving a lattice vibration also changes the local structure at a wall, raising an interpretive problem: a large wall signal could accompany translation, a change of wall tension, or an internal distortion.",
+      "We compute the force on a straight wall under a spatially uniform conservative phonon drive and compare it with the changes in the wall’s own energy and shape. This separates the mechanism that favors one bulk domain over the other from the mechanisms acting only inside the wall."
+    ],
+    "equation": "p_{A\\to B}=f_B-f_A,\\qquad f_A=f_B\\ \\Longrightarrow\\ p_{A\\to B}=0",
+    "symbols": "Positive wall displacement expands domain A into domain B. The driven bulk energy densities fA and fB then fix the force per wall area for a straight, isolated wall. Equal endpoint energies give zero first-order pressure, although the wall can change its tension or excite an internal vibration."
+  },
+  {
+    "id": "TB-W109",
+    "verification": "unverified",
+    "title": "Reservoir memory and the direction of geometric photon pumping",
+    "summary": "Emitters with identical steady luminescence can pump photons in opposite directions around the same control cycle. The difference comes from how their reservoirs relax during the cycle.",
+    "question": "Can a model fitted to stationary luminescence predict the excess photon count produced by slow cyclic changes of two controls?",
+    "result": "In a solvable emitter–reservoir model, the delayed response of the reservoir vanishes from the frozen optical output yet makes a finite contribution to the photon count accumulated around a cycle. Neglecting that delay can reverse the predicted sign. Retaining the first time moment of the reservoir response restores the leading slow-drive result.",
+    "interpretation": [
+      "Two models can agree on the light intensity at every fixed control setting and predict opposite excess counts for the same cycle. The reservoir lag is small at each instant of a slow drive, but it acts over an entire period and leaves a finite contribution. Keeping the first time moment of the reservoir response restores the leading cycle-integrated count in the solvable model.",
+      "The difference can be tested without relying on absolute brightness: vary a control weakly at several frequencies and record the amplitude and phase of the luminescence. In the specified two-variable model these data determine the hidden relaxation rate. They identify which delay should enter a prediction for a slowly driven source."
+    ],
+    "conditions": [
+      "Slow periodic control of emitters with a relaxing reservoir.",
+      "Identification of a single hidden rate assumes the specified two-variable reservoir–photon model and frequency-resolved response data."
+    ],
+    "zh": {
+      "title": "储库记忆对几何光子泵浦方向的影响",
+      "summary": "两个模型可以给出完全相同的稳态发光，却预测同一控制循环产生符号相反的额外光子计数。区别在于储库如何跟随驱动并逐渐弛豫。",
+      "question": "用稳态发光数据拟合出的模型，能否预测缓慢循环调节两个外部参数时积累的额外光子数？",
+      "result": "在一个可精确求解的发光体与储库耦合模型中，固定控制参数时看不到储库响应的滞后，但将发光强度在整个驱动周期内积分，这一滞后会产生有限贡献。忽略它甚至可能使预测的泵浦方向颠倒。保留储库响应的一阶时间矩，可以恢复慢驱动下的主导项。",
+      "interpretation": [
+        "两个模型可以在每一个固定工作点给出相同的发光强度，却对同一个循环给出符号相反的额外光子数。缓慢驱动下，储库在每一瞬间的滞后都很小，但这种偏差持续一整个周期，累积后仍是有限量。在可解模型中，保留储库响应的一阶时间矩就能恢复每周期净光子数的主导项。",
+        "这种差异可以通过动态测量辨认：在多个频率下微弱调制控制量，同时测量发光响应的幅度和相位。在本文的双变量模型中，这组数据足以确定储库的弛豫速率，从而判断哪一个延迟时间应进入对周期发光的预测。"
+      ],
+      "conditions": [
+        "具有可弛豫储库的发光系统，外部控制参数作缓慢的周期性变化。",
+        "从光学响应辨认单一弛豫速率的结论适用于文中的储库与光子两变量模型。"
+      ],
+      "figureAlt": "箭头表示两个储库模型在相同驱动回路下得到的额外光子计数符号相反。",
+      "figureCaption": "箭头表示两个储库模型在相同驱动回路下得到的额外光子计数符号相反。",
+      "methodsText": "我们选取在每个控制参数取值下都给出相同稳态光强的发射体–环境模型。让控制参数沿闭合回路缓慢变化，分别在保留和忽略环境响应延迟时计算每个周期相对于准静态发光增加或减少的光子数。",
+      "context": [
+        "沿闭合路径缓慢改变控制参量时，体系可以产生依赖路径取向的净输运。例如，两个参量的周期调制会给热输运带来几何贡献[1]。在发光体系中，相应的可观测量是每周期的额外光子数，即总计数减去沿同一路径按瞬时稳态强度计算的计数。",
+        "发光强度随控制参量的稳态曲线通常容易测量，却可能掩盖缓慢弛豫的储库布居。我们考察一个在所有静态工作点都能准确重现亮度的简化模型：如果消去储库的响应滞后，它是否仍能预测几何光子泵浦的方向？"
+      ],
+      "symbols": "Qₑₓ 是一个控制周期内的光子数扣除沿途瞬时稳态通量 Iₛₛ 的积分。对相同的闭合控制路径 λ，两个具有相同稳态发光的储库模型给出符号相反的超额计数。保留储库响应的时间一阶矩可恢复慢驱动极限的首项。"
+    },
+    "highlightFigure": "figures/work-109.svg",
+    "figureAlt": "The arrows denote opposite signs of the excess pumped count in two reservoir models under the same control cycle.",
+    "figureCaption": "The arrows denote opposite signs of the excess pumped count in two reservoir models under the same control cycle.",
+    "methodsText": "We compare emitter–reservoir models that give the same stationary light intensity at each control setting. We vary the controls slowly around a closed cycle and calculate the excess photon count with and without the delayed part of the reservoir response.",
+    "references": [
+      {
+        "title": "Berry-Phase-Induced Heat Pumping and Its Impact on the Fluctuation Theorem",
+        "url": "https://doi.org/10.1103/PhysRevLett.104.170601"
+      }
+    ],
+    "context": [
+      "A system driven slowly around a closed path can transport a finite quantity whose sign depends on the orientation of that path. A theoretical example is geometric heat pumping under cyclic variation of two controls [1]. In a luminescent emitter the analogous observable is the excess photon count left after subtracting the emission expected from the stationary intensity along the same path.",
+      "A stationary intensity curve is often the easiest part of an emitter to characterize. It can hide populations in a reservoir that follow a changing control with a delay. We ask whether eliminating that reservoir from an otherwise accurate stationary model can change the direction of geometric photon pumping."
+    ],
+    "equation": "I_{\\rm ss}^{(1)}(\\lambda)=I_{\\rm ss}^{(2)}(\\lambda),\\qquad Q_{\\rm ex}^{(1)}Q_{\\rm ex}^{(2)}<0",
+    "symbols": "Qₑₓ is the photon count over one control cycle after subtracting the integral of the instantaneous stationary flux Iₛₛ. For the same closed path in the controls λ, two reservoir models with identical stationary emission give opposite excess counts. The first time moment of the reservoir response recovers the leading slow-drive contribution."
+  },
+  {
+    "id": "TB-W110",
+    "verification": "unverified",
+    "title": "Passive filtering of nonadiabatic readout errors in exciton luminescence near an exceptional point",
+    "summary": "Two downstream filter cavities can reduce finite-speed errors in a polarization measurement of a driven exciton. Their frequencies and linewidths can be tuned without changing the exciton source.",
+    "question": "Can a passive receiver preserve the light signal associated with a closed control cycle while reducing the distortion caused by traversing that cycle at finite speed?",
+    "result": "For a driven valley-exciton model near an exceptional degeneracy, source relaxation and filter delay both enter the measured polarization counts. Along a curve of filter settings their leading finite-speed corrections cancel in a rate-balanced Stokes observable. The geometric signal remains finite while the leading error changes from quadratic to quartic in driving speed.",
+    "interpretation": [
+      "In the model, tuning the filter center frequency and bandwidth changes the relative signs and magnitudes of the exciton and receiver delays. Along a curve of receiver settings the leading error in the rate-balanced Stokes count cancels. The geometric contribution remains finite, and its error varies as the fourth power of driving speed where it would otherwise vary as the second.",
+      "The source Hamiltonian and its drive are the same throughout this comparison. The improvement is specific to the chosen count observable, so its practical value depends on how many photons survive the filters at the desired accuracy. Forward and reverse cycles together with transmitted counts distinguish improved convergence from a loss of usable light."
+    ],
+    "conditions": [
+      "A valley-exciton model with a structured photon environment and two passive downstream finite-bandwidth filters.",
+      "The cancellation is obtained for the specified polarization-count observable and receiver settings."
+    ],
+    "zh": {
+      "title": "无源滤波对非厄米简并点附近激子发光读出中非绝热误差的抑制",
+      "summary": "在激子光源之后放置两个滤波腔，调节其中心频率和线宽，就能降低有限驱动速度给偏振计数带来的误差，而不必改变光源的激发方式。",
+      "question": "周期性驱动激子时，能否保留与控制回路有关的光学信号，同时减弱驱动速度有限所造成的畸变？",
+      "result": "在接近非厄米简并的谷激子模型中，光源弛豫和滤波器延迟都会影响最终的偏振计数。沿滤波器参数空间中的一条曲线调节两座滤波腔，这两项效应对经速率平衡处理的斯托克斯计数的主导修正可以相消。几何信号保持有限，而测量误差对驱动速度的依赖由二次变为四次。",
+      "interpretation": [
+        "改变滤波器的中心频率和带宽，可以调节激子弛豫与探测延迟两部分修正的相对大小和符号。在一组连续的滤波参数上，经计数速率平衡的斯托克斯可观测量中，最低阶误差恰好抵消。几何信号保持有限，而误差由正比于驱动速度的平方改为正比于四次方。",
+        "比较过程中，光源的哈密顿量和驱动都保持相同。由于抵消针对选定的计数量，实际收益还取决于达到所需精度时有多少光子能通过滤波器。将正反向循环的差异与透射计数一并测量，可以区分读出精度的改善和可用光通量的损失。"
+      ],
+      "conditions": [
+        "具有结构化光子环境的谷激子模型，光源之后串接有限带宽的无源探测系统。",
+        "消差条件适用于规定的偏振计数方式和相应的滤波器参数。"
+      ],
+      "figureAlt": "出射光通过两个滤波腔，再进行偏振分辨的光子计数。",
+      "figureCaption": "出射光通过两个滤波腔，再进行偏振分辨的光子计数。",
+      "methodsText": "我们计算谷激子在循环驱动下的发光经过两个无源滤波腔后的信号。比较正向和反向循环，将测得的偏振光子计数差按驱动速度展开，再改变滤波腔参数，分别求出光源弛豫和滤波延迟的贡献。",
+      "context": [
+        "周期驱动绕过例外点时，沿相反方向运行可以引起不同的模式转换[1]。在受驱激子的发光中，一种相关测量是比较正向和反向循环积累的偏振光子数。提高驱动速度可以在单位时间内完成更多循环，但也会使测得的信号偏离慢驱动极限。",
+        "激子和探测光路都有各自的响应时间。我们考察置于谷激子下游的两个无源频率滤波器，研究能否利用滤波本身的延迟来抵消偏振计数的主导有限速率误差，同时保留循环带来的几何贡献。"
+      ],
+      "symbols": "在驱动速率 Ω 下，对正反向循环的计数作速率配平得到 Stokes 观测量，其相对误差为 εM。在滤波中心频率与带宽的一条曲线上，二次项抵消而几何信号保持有限。在每个滤波器保留三个能级并采用周期计数协方差的计算中，按带符号的 1% 误差边界在例外环上比较，调谐接收器的吞吐率为共振接收器的 2.66 倍。",
+      "benchmark": {
+        "caption": "Stokes 观测量带符号误差达 1% 时的接收器吞吐率",
+        "columns": [
+          "接收器",
+          "q/qc",
+          "驱动能量 ℏΩ（meV）",
+          "约化吞吐率（10⁻⁹）"
+        ],
+        "rows": [
+          [
+            "调谐",
+            "0.5306",
+            "0.31166",
+            "8.50016"
+          ],
+          [
+            "共振",
+            "0.5306",
+            "0.07862",
+            "3.19578"
+          ],
+          [
+            "调谐",
+            "0.5000",
+            "0.45947",
+            "17.74380"
+          ],
+          [
+            "共振",
+            "0.1400",
+            "0.05160",
+            "4.38256"
+          ]
+        ],
+        "note": "每个滤波器保留三个能级。吞吐率由周期计数协方差求得。前两行位于同一例外环，调谐与共振接收器的吞吐率比为 2.660。后两行比较所选的两个动量点，吞吐率比为 4.049。"
+      }
+    },
+    "highlightFigure": "figures/work-110.svg",
+    "figureAlt": "The emitted light is analyzed by two downstream filters before polarization-resolved photon counting.",
+    "figureCaption": "The emitted light is analyzed by two downstream filters before polarization-resolved photon counting.",
+    "methodsText": "We propagate the emission of a cyclically driven valley exciton through two passive filter cavities. By comparing forward and reversed cycles and expanding the measured polarization count difference in driving speed, we identify the contributions from source relaxation and filter delay as the filter settings vary.",
+    "references": [
+      {
+        "title": "Dynamically encircling an exceptional point for asymmetric mode switching",
+        "url": "https://doi.org/10.1038/nature18605"
+      }
+    ],
+    "context": [
+      "A cyclic drive that encircles an exceptional point can switch modes differently for opposite directions of traversal [1]. For optical emission from a driven exciton, a related measurement compares the polarizations accumulated over forward and reversed cycles. A faster cycle produces more repetitions per unit time but also drives the measured signal away from its slow-cycle limit.",
+      "The source and the receiver each have a response time. We ask whether two passive frequency filters placed downstream of a valley exciton can use their own delay to reduce the leading finite-speed error in the measured polarization counts, while preserving the geometric signal."
+    ],
+    "equation": "\\varepsilon_M(\\Omega)=a_2\\Omega^2+a_4\\Omega^4+\\cdots,\\qquad a_2=0,\\quad a_4\\ne0",
+    "symbols": "εM is the relative error in a rate-balanced Stokes count formed from forward and reversed cycles at driving speed Ω. On a curve of filter center frequencies and bandwidths, the quadratic coefficient vanishes while the geometric signal remains finite. With three levels retained per filter and the periodic count covariance, the tuned receiver gave 2.66 times the resonant throughput on the exceptional ring at a signed 1% error boundary.",
+    "benchmark": {
+      "caption": "Receiver throughput at the 1% signed Stokes-error boundary",
+      "columns": [
+        "Receiver",
+        "q/qc",
+        "Drive energy ℏΩ (meV)",
+        "Reduced throughput (10⁻⁹)"
+      ],
+      "rows": [
+        [
+          "Tuned",
+          "0.5306",
+          "0.31166",
+          "8.50016"
+        ],
+        [
+          "Resonant",
+          "0.5306",
+          "0.07862",
+          "3.19578"
+        ],
+        [
+          "Tuned",
+          "0.5000",
+          "0.45947",
+          "17.74380"
+        ],
+        [
+          "Resonant",
+          "0.1400",
+          "0.05160",
+          "4.38256"
+        ]
+      ],
+      "note": "Each filter retains three levels. The throughput uses periodic count covariance. The first two rows lie on the same exceptional ring and give a tuned-to-resonant ratio of 2.660. The other two rows compare selected momenta and give 4.049."
+    }
+  },
+  {
+    "id": "TB-W111",
+    "verification": "unverified",
+    "title": "Strain-response bounds on collective optical decay in solids",
+    "summary": "For two resonant emitters in a solid, static strain measurements can constrain both population transfer caused by phonons and the loss of radiative interference between the emitters.",
+    "question": "How much can slow or static measurements tell us about the lifetime of two collectively excited emitters inside the same acoustic environment?",
+    "result": "Given partial information about the spatial strain responses, the model bounds the phonon-induced transition spectrum from below within a defined acoustic band. Its value at the collective level splitting limits population transfer. Its integral restricts the loss of radiative interference in a stationary polaron model with a broad photon reservoir.",
+    "interpretation": [
+      "For same-sign couplings and positive, even strain-response profiles with bounded spatial covariance, the model gives a lower bound on the phonon transition spectrum over a specified acoustic band. Its value at the collective energy splitting constrains population transfer. Integrated over the band, the same bound limits the remaining radiative interference in a stationary polaron model with a broad photon reservoir. These two routes to a shorter lifetime sample different features of the acoustic spectrum.",
+      "A complementary optical measurement can determine the product of the two directional transfer rates from two photon time traces. It requires known initial populations, a common readout and two resolvable decay modes. Delaying the start of both counting windows reduces bias from spectral filtering, at the measurable cost of rejecting early photons."
+    ],
+    "conditions": [
+      "Resonant emitters in a common acoustic bath, same-sign coupling, and positive even response profiles with bounded covariance.",
+      "Inferring transfer from photon traces requires known pure preparations and a common readout with two resolvable decay modes."
+    ],
+    "zh": {
+      "title": "固体中应变响应对集体光学激发衰减的约束",
+      "summary": "固体中的两个共振发光体共享声子环境。静态应变响应中包含的信息，既能约束声子引起的布居转移，也能约束两个发光体之间辐射干涉的减弱。",
+      "question": "对于一对能够集体辐射的发光体，慢速或静态的应变测量能告诉我们多少关于集体激发寿命的信息？",
+      "result": "在已知部分空间应变响应的条件下，模型给出了指定声学频带内声子跃迁谱的下限。这个谱在集体能级劈裂处的值约束布居转移；在采用宽带光子储库的稳态极化子模型中，同一频带内的谱积分还约束辐射干涉的减弱。",
+      "interpretation": [
+        "当两个中心的耦合同号、应变响应的空间分布为正且具有偶对称性，并且空间协方差有界时，可以在给定声学频带内得到声子跃迁谱的下界。该谱在集体能级分裂处的值约束布居转移；它在频带内的积分则在平稳极化子模型和宽带光子环境下限制剩余的辐射干涉。两种机制都会缩短集体激发寿命，但取决于声学谱的不同特征。",
+        "另一种检验来自分别制备两个已知初始布居后记录的光子到达时间。若两次采用相同读出，并且可以分辨两个衰减模，两条时间曲线能确定正反向转移速率的乘积。将两个计数窗口的起点同时推迟，可减轻频谱滤波造成的偏差，代价是舍弃早到的光子。"
+      ],
+      "conditions": [
+        "两个共振发光体共享声子热浴，耦合取相同符号，空间响应分布为正、具有偶对称性且协方差有界。",
+        "用光子曲线提取速率时要求制备已知纯布居，且能通过同一通道分辨两个衰减模。"
+      ],
+      "figureAlt": "两个发光体同时耦合到共有的声子环境，发出的光场可以相互干涉。",
+      "figureCaption": "两个发光体同时耦合到共有的声子环境，发出的光场可以相互干涉。",
+      "methodsText": "我们利用两个发射体的空间应变响应，求声子诱导的跃迁谱所满足的界。在集体能级劈裂处取谱值以分析布居转移，并对谱作积分以分析辐射干涉。我们还比较从两种已知初始布居出发得到的光子计数时间曲线。",
+      "context": [
+        "两个发光中心向同一光场辐射时，干涉可使某个集体激发的衰减明显变慢。声学声子既可能在不同集体态之间转移布居，也可能携带有关哪个中心被激发的信息。已有双发射体计算表明，微观声子耦合与简单纯退相干模型对光子关联的预测可以不同[1]。",
+        "我们研究只掌握部分静态应变响应时，能对这种集体保护的损失作出什么判断。模型描述处于同一弹性环境中的两个共振中心，并考虑从已知初态辐射出的光中，怎样辨认集体态之间的布居转移。"
+      ],
+      "symbols": "在同号耦合、正且偶对称的应变响应分布和有界空间协方差下，两个共振发射体的跃迁谱在声学频带 ℬ 内有下包络 Jₘᵢₙ。明暗态劈裂频率 ωBD 落在 ℬ 内时，该界约束两态间的布居转移。在稳态极化子模型中，辐射干涉的损失则取决于该频带上的积分。"
+    },
+    "highlightFigure": "figures/work-111.svg",
+    "figureAlt": "Two emitters couple to a common acoustic environment and radiate into an overlapping optical field.",
+    "figureCaption": "Two emitters couple to a common acoustic environment and radiate into an overlapping optical field.",
+    "methodsText": "We use the spatial strain responses of two emitters to bound their phonon-induced transition spectrum. We evaluate this spectrum at the collective level splitting to study population transfer, and integrate it to study radiative interference. We also compare photon arrival traces from two known initial populations.",
+    "references": [
+      {
+        "title": "Phonon coupling versus pure dephasing in the photon statistics of cooperative emitters",
+        "url": "https://doi.org/10.1103/PhysRevResearch.5.013176"
+      }
+    ],
+    "context": [
+      "When two emitters radiate into the same optical field, interference can make a collective excitation decay slowly. Acoustic phonons can transfer population between collective states and can also carry information about which emitter was excited. Calculations of cooperative emitters show that microscopic phonon coupling and a simple pure-dephasing model can give different optical correlations [1].",
+      "We ask how much of this loss of collective protection can be inferred from partial static information about the emitters’ strain responses. The question concerns two resonant centers in a common elastic environment, including how their transfer dynamics might be identified from light emitted after known preparations."
+    ],
+    "equation": "J_{\\rm tr}(\\omega)\\ge J_{\\min}(\\omega)\\quad(\\omega\\in\\mathcal B),\\qquad \\omega_{BD}=|E_B-E_D|/\\hbar",
+    "symbols": "With same-sign coupling, positive even strain profiles and bounded spatial covariance, two resonant emitters have a lower envelope Jₘᵢₙ for their transition spectrum in band ℬ. Bright–dark transfer samples this bound when the splitting ωBD lies in ℬ. The loss of radiative interference instead depends on an integral over the band in the stationary polaron model."
+  },
+  {
+    "id": "TB-W112",
+    "verification": "unverified",
+    "highlightFigure": "figures/work-112.svg",
+    "title": "Thermodynamic limits on cavity control of finite-wave-vector polar order",
+    "summary": "A cavity can scatter light into many phonon momenta while having a vanishing effect on which material phase is favored in a large sample. The theory links a bulk free-energy shift to the fluctuations that couple differently in the competing phases.",
+    "question": "What separates observing a finite-wave-vector mode from using a cavity to change the equilibrium period or orientation of polar order?",
+    "result": "The bulk free-energy difference depends on the overlap of the cavity coupling with the difference in fluctuation covariances between phases. With bounded coupling and response, a single channel spread over many momenta produces a bias per unit volume that vanishes as the system grows. The number of momenta visible by itself cannot predict the thermodynamic effect.",
+    "interpretation": [
+      "If both the passive cavity coupling and material response remain bounded, a single coupling channel spread over many momenta produces a free-energy bias per unit volume that vanishes as the volume grows. A thermodynamic effect requires a sufficiently large overlap with the difference in the phases’ fluctuation covariances. Seeing many momenta through one channel need not supply that overlap.",
+      "When the dynamical coupling vanishes at zero frequency, a local quartic interaction can change the static mass and polarization axis at first order. For a single stripe whose polarization projector is independent of the radial wave number, a change of period first enters at second order. Measuring polarization pinning still leaves the ordering period and the possible survival of a ring of nearly soft modes to be determined."
+    ],
+    "conditions": [
+      "Passive, bounded cavity loading and bounded material response for the volume scaling.",
+      "The ordering-period result assumes a single-mode stripe, homogeneous local quartic interactions and a radially fixed polarization projector."
+    ],
+    "figureCaption": "A shell of low-energy modes can narrow to a ring when polarization is pinned. Further directional anisotropy can select isolated wave vectors.",
+    "figureAlt": "A shell of low-energy modes can narrow to a ring when polarization is pinned. Further directional anisotropy can select isolated wave vectors.",
+    "zh": {
+      "title": "光腔调控有限波矢极性有序的热力学限制",
+      "summary": "腔场可以耦合到许多不同波矢的晶格振动，但样品足够大时，这种耦合对哪一相更稳定的影响仍可趋于零。关键在于，竞争相中哪些涨落真正以不同的强度耦合到腔场。",
+      "question": "观测到有限波矢的振动模，与利用腔场改变极性有序的方向或周期，分别需要哪些条件？",
+      "result": "体相自由能之差取决于腔耦合对两个相的涨落协方差之差的加权结果。如果耦合和材料响应均有界，即使单一腔通道覆盖许多波矢，它对单位体积相间自由能差的贡献仍可随样品增大而趋于零。仅凭谱图中可见的波矢数目，无法确定热力学效应。",
+      "interpretation": [
+        "若无源腔耦合和材料响应都保持有界，将一个腔耦合通道分布到许多动量上，所得两相自由能差对单位体积的贡献会随体系增大而趋于零。要持续改变体相稳定性，腔的耦合分布必须与两相的涨落协方差之差有足够的重叠。一个通道在光谱上覆盖许多动量，并不足以保证这种重叠。",
+        "对于在零频处消失的动态腔耦合，局域四次相互作用可以在一阶改变静态质量项和极化轴。若只有单一条纹模式，且极化投影算符不随径向波数变化，条纹周期的修正则到二阶才出现。因此，即使检测到极化方向已经锁定，仍需测定调制周期，并判断动量空间中是否还保留一圈接近软化的模式。"
+      ],
+      "conditions": [
+        "体积标度的结论要求无源腔的耦合及材料响应有界。",
+        "周期的结论针对具有均匀局域四次相互作用、极化投影沿径向不变的单模条纹态。"
+      ],
+      "figureCaption": "固定极化轴后，动量空间中的低能软模球壳可缩减为圆环；沿环的额外各向异性能够进一步选定孤立的有序波矢。",
+      "figureAlt": "固定极化轴后，动量空间中的低能软模球壳可缩减为圆环；沿环的额外各向异性能够进一步选定孤立的有序波矢。",
+      "methodsText": "我们分别计算两个相的涨落协方差，按各模式与光腔的耦合加权，求光腔引起的自由能差及其对样品体积的依赖。对于条纹相，再按局域四次相互作用作微扰展开，分别考察极化方向与调制周期的变化。",
+      "context": [
+        "极性材料与腔内电磁模耦合，会改变材料中的极化涨落。理论研究已经指出，这种耦合在一定条件下能增强铁电相变[1]。对于具有空间调制的极化序，腔还可能使多个有限波矢的晶格振动出现在光谱中。然而，看到多少个波矢，无法直接衡量腔使体系的体自由能改变了多少。",
+        "我们比较两个候选相，计算随着样品体积增大，腔对两相极化涨落差异的加权作用。对于条纹相，还需分别考察极化方向是否被选定，以及条纹周期是否改变；两种现象分别对应软模分布的不同变化。"
+      ],
+      "symbols": "ΔF 是单个腔通道对两相自由能差的贡献。在通道耦合和材料响应有界时，即使它覆盖许多动量，热力学极限下的单位体积偏置仍趋于零。对单条纹，若动力学腔耦合在零频消失且极化投影沿径向固定，则有序波数 q* 对局域四次相互作用强度 u 的一阶修正为零。"
+    },
+    "methodsText": "We calculate how the cavity changes the free-energy difference between two phases by weighting their fluctuation covariances with the cavity coupling. We follow this difference as the sample grows. For a stripe phase, we also expand in the local quartic interaction to distinguish changes in polarization direction from changes in modulation period.",
+    "references": [
+      {
+        "title": "Quantum Electrodynamic Control of Matter: Cavity-Enhanced Ferroelectric Phase Transition",
+        "url": "https://doi.org/10.1103/PhysRevX.10.041027"
+      }
+    ],
+    "context": [
+      "Coupling a polar material to the electromagnetic modes of a cavity can alter its fluctuations. Theory has shown how such coupling could enhance a ferroelectric transition [1]. For spatially modulated order, a cavity can make finite-wave-vector lattice vibrations visible in a spectrum. The number of visible momenta alone gives little information about the change in bulk free energy.",
+      "We calculate how a cavity weights the difference in polar fluctuations between two candidate phases as sample volume increases. For a stripe phase, we ask separately whether coupling selects the direction of polarization or changes the spatial period of the stripe. These effects correspond to different changes in the distribution of soft modes."
+    ],
+    "equation": "\\lim_{V\\to\\infty}\\frac{\\Delta F_{\\rm cav}^{\\rm rank\\,1}(V)}{V}=0,\\qquad q_*(u)=q_*(0)+O(u^2)",
+    "symbols": "ΔF is the free-energy bias between phases from one cavity channel of bounded strength and material response. Spreading the channel over many momenta still gives zero bias per unit volume in the thermodynamic limit. For a single stripe, the ordering wave number q* has no linear shift in the local quartic strength u when the dynamical cavity coupling vanishes at zero frequency and the polarization projector is radially fixed."
+  },
+  {
+    "id": "TB-W113",
+    "verification": "unverified",
+    "highlightFigure": "figures/work-113.svg",
+    "title": "Phonon cross correlations and acoustic gain at fixed local vibrational spectra",
+    "summary": "Exchanging two auxiliary masses leaves every local force-projected phonon spectrum unchanged in a model lattice. The correlations between different sites change and can reverse whether a weakly damped mechanical mode grows or decays under illumination.",
+    "question": "Can local vibrational spectra and harmonic equilibrium measurements predict the acoustic effect of transferring an excitation between different centers?",
+    "result": "Two positive harmonic environments are constructed with identical local spectra, complete static reorganization matrices and the same set of mode frequencies. Their frequency-resolved spectra between sites differ. A collective electronic transition consequently has opposite gap sensitivities at the same relaxed energy gap.",
+    "interpretation": [
+      "Exchanging two auxiliary masses in the constructed system leaves all of those local and equilibrium measurements unchanged. The correlations between two force sites redistribute with frequency, however. Consequently the energy sensitivity of the same collective electronic transfer has opposite signs in the two environments at a shared relaxed energy gap.",
+      "Under identical pumping, this difference changes mechanical behavior in a four-center model. With weak phonon-assisted transfer and sufficiently small host loss, small oscillations decay about one relaxed equilibrium and grow about the other. The distinction identifies a specific missing measurement for a collective transition: how the force fluctuations at its two endpoints correlate at the relevant frequencies."
+    ],
+    "conditions": [
+      "Harmonic environments with local electronic forces. The mechanical example uses weak phonon-assisted transfer, reciprocal kinetics and sufficiently small host loss.",
+      "The pumped configurations are compared at their own relaxed equilibria."
+    ],
+    "figureCaption": "Exchanging two auxiliary masses preserves local spectra in the constructed pair. Correlations between the force sites distinguish the two environments.",
+    "figureAlt": "Exchanging two auxiliary masses preserves local spectra in the constructed pair. Correlations between the force sites distinguish the two environments.",
+    "zh": {
+      "title": "局域振动谱不变时声子交叉关联对声增益的影响",
+      "summary": "在一对模型晶格中，互换两个辅助质量后，每个局域电子力所探测的声子谱都保持不变，但不同位置之间振动的关联发生了变化。在弱耗散条件下，这种差别甚至能改变受光照机械振动的衰减或增长。",
+      "question": "已知各个中心的局域振动谱和谐振热力学性质，是否足以预测电子激发在不同中心之间转移时对声振动的影响？",
+      "result": "研究构造了两套稳定的谐振环境，二者有相同的局域声子谱、完整的静态重组矩阵和相同的一组本征频率。不同的是两个位置之间随频率变化的交叉谱。因此，在同一弛豫能隙处，集体电子跃迁对能隙的敏感性可以取相反符号。",
+      "interpretation": [
+        "在这一构造中，交换两个辅助质量不会改变上述任何一种局域测量或平衡量，却会使不同频率对两处受力位置的交叉关联作出不同贡献。结果是，在同一个弛豫后能隙处，同一集体电子转移的速率对能隙变化可以表现出相反的响应。",
+        "在四中心发光模型中，这种谱的差异产生可区分的力学后果：在相同泵浦、弱声子辅助转移和足够小的基质耗散下，两种环境分别在各自弛豫的平衡位置附近衰减和放大微小振动。要判断集体跃迁能否提供声增益，一项具体缺失的信息是与跃迁有关的频段内，两端受力位置的振动怎样关联。"
+      ],
+      "conditions": [
+        "谐振环境中的电子力是局域的。机械稳定性示例采用弱声子辅助转移、互易的布居动力学和足够小的宿主损耗。",
+        "两种受泵浦配置分别在各自的弛豫平衡位置比较。"
+      ],
+      "figureCaption": "在构造的两种环境中，互换辅助质量不改变局域谱；两个电子力作用位置之间的振动关联仍可不同。",
+      "figureAlt": "在构造的两种环境中，互换辅助质量不改变局域谱；两个电子力作用位置之间的振动关联仍可不同。",
+      "methodsText": "我们在构造的谐振晶格中交换两个辅助质量，使两种构型具有相同的振动频率、局域声子谱和静态重组能矩阵。先比较不同位置之间的声子关联，再将两种环境分别代入同一受泵浦的四中心模型，分析各自弛豫平衡位置附近的小振动。",
+      "context": [
+        "激发从一个位置转移到另一个位置时，起作用的是两处能量之差的涨落。若两处一起振动，各自的能量都可能明显起伏，而两者之差变化很小。以往对激子转移的研究已表明，环境涨落的空间关联会改变转移动力学[1]。那么，局域振动谱和平衡热力学测量能够确定其中多少信息？",
+        "我们为同一组局域电子力构造两种谐振环境，在相同的弛豫后跃迁能量处作比较。两者具有相同的振动本征频率、各位置的局域谱权重以及静态重组能矩阵，允许变化的是不同位置间的关联如何随频率分布。"
+      ],
+      "symbols": "J₋ 是位点 1 与 2 的力之差的谱。两个谐环境 A、B 具有相同的局域谱、模频率和静态重组矩阵，但交叉谱 J₁₂ 不同。因此在同一弛豫能隙 Δ 处，两环境中转移速率 k 对能隙的导数异号。"
+    },
+    "methodsText": "We exchange two auxiliary masses in a harmonic lattice chosen so that the mode frequencies, local phonon spectra and static reorganization matrices agree. We compare the remaining correlations between sites, then use the two environments in the same pumped four-center model and analyze small oscillations about each relaxed equilibrium.",
+    "references": [
+      {
+        "title": "The effect of correlated bath fluctuations on exciton transfer",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3064689/"
+      }
+    ],
+    "context": [
+      "Excitation transfer between two sites responds to fluctuations of the energy difference between them. Two sites displaced in concert can each fluctuate strongly while their energy difference fluctuates weakly. Studies of exciton transfer have shown explicitly that correlations of the bath can change the transfer dynamics [1]. How much of that information survives local vibrational measurements and equilibrium thermodynamics?",
+      "We construct two harmonic environments for the same local electronic forces and compare them at the same relaxed transition energy. The comparison fixes the mode frequencies, the local vibrational spectral weights and the static reorganization energies, while allowing the frequency-resolved correlations between sites to differ."
+    ],
+    "equation": "J_-=J_{11}+J_{22}-2\\operatorname{Re}J_{12},\\qquad (\\partial_{\\Delta}k_A)(\\partial_{\\Delta}k_B)<0",
+    "symbols": "J₋ is the spectrum of the difference between forces at sites 1 and 2. Two harmonic environments A and B have identical local spectra, mode frequencies and static reorganization matrices. Their cross spectra J₁₂ differ, giving opposite slopes of the same transfer rate k with respect to the relaxed energy gap Δ."
+  },
+  {
+    "id": "TB-W115",
+    "verification": "unverified",
+    "highlightFigure": "figures/work-115.svg",
+    "title": "Environmental preparation of exciton–photon quantum interfaces with unknown initial loading",
+    "summary": "An exciton may enter a solid-state light source in an unknown spatial state. Environmental relaxation can remove that uncertainty while allowing the emitted polarization to carry an independent qubit.",
+    "question": "Can a source forget where an exciton was loaded yet preserve its quantum information, including entanglement with an external reference?",
+    "result": "In a neutral-exciton model, capture and concurrent emission transfer the qubit to photon polarization with conditional fidelity above 0.997 and success probability above 0.892, even though a specified emitted photon has low temporal purity. Storing the excitation before allowing emission changes the accumulated exchange phase and can make some of that information inaccessible to the outgoing photon.",
+    "interpretation": [
+      "When capture and emission proceed concurrently, the model transfers the qubit to polarization with conditional fidelity above 0.997 and success probability above 0.892. For a specified emitted photon, temporal purity is only 0.047. A photon can thus carry accurate polarization information even when it occupies many temporal modes. Storing the exciton before allowing emission changes the exchange phase it acquires and can reduce the information recoverable in light.",
+      "A separate two-source example keeps total counts fixed while increasing the capture strength. Interference improves for a known initial loading, yet logical transfer degrades when loading is unknown. Which-path indistinguishability under a fixed preparation, total brightness and transfer of an unknown qubit therefore call for different measurements and different receiver specifications."
+    ],
+    "conditions": [
+      "Finite neutral-exciton source models, an initially independent qubit and arbitrary spatial loading.",
+      "The numerical benchmarks depend on the specified capture, emission and receiver operations."
+    ],
+    "figureCaption": "The environmental capture stage acts on the spatial loading. Polarization and temporal envelope are two different readouts of the emitted photon.",
+    "figureAlt": "The environmental capture stage acts on the spatial loading. Polarization and temporal envelope are two different readouts of the emitted photon.",
+    "zh": {
+      "title": "初始载入态未知时激子–光子量子接口的环境制备",
+      "summary": "固态光源中的激子可以从未知空间状态开始。环境弛豫有可能消除这种初态差异，同时仍让出射光子的偏振携带一个独立的量子比特。",
+      "question": "能否让光源忘记激子最初载入的位置，同时保留待发射的量子信息，包括它与外部参考系统的纠缠？",
+      "result": "在一个中性激子模型中，环境俘获和光发射同时发生时，量子比特转移到光子偏振的条件保真度超过 0.997，成功概率超过 0.892，即使模型中指定光子的时间模式纯度很低。如果先储存激发再允许其发光，交换作用积累的相位不同，出射光子就可能无法取得部分量子信息。",
+      "interpretation": [
+        "俘获与发射同时进行时，在这个模型中，偏振传输的条件保真度高于 0.997，成功概率高于 0.892；而对一个指定的发射光子，时间模式纯度仅为 0.047。这说明，光子即使分布在多个时间模式中，偏振仍可忠实携带量子信息。若先将激子储存一段时间再发射，它积累的交换相位会发生变化，从而减少光子中可以恢复的信息。",
+        "另一个双源模型中，提高俘获强度时，总光子计数保持不变。对于已知的初始装载，光子干涉可以改善；对于未知装载，量子态传输反而变差。因此，固定制备下的光子不可区分性、光源亮度，以及未知量子比特的传输质量，需要分别测量，并为相应任务明确接收条件。"
+      ],
+      "conditions": [
+        "采用有限的中性激子光源模型，空间载入状态任意，待传递的量子比特最初与空间自由度独立。",
+        "文中数值对应指定的俘获、发射和探测条件。"
+      ],
+      "figureCaption": "环境俘获作用于空间载入自由度；同一出射光子的偏振与时间包络对应两个不同的读出问题。",
+      "figureAlt": "环境俘获作用于空间载入自由度；同一出射光子的偏振与时间包络对应两个不同的读出问题。",
+      "methodsText": "我们独立制备量子比特，改变中性激子的初始空间态。分别计算俘获与发光同时进行、先存储激发再发光两种方案的偏振转移保真度和成功概率。我们还考察接收端选取指定光子时间包络时的表现。",
+      "context": [
+        "光子的偏振可以编码一个量子比特，时间或空间模式则承担其他功能。固态体系中已有将光子偏振态相干映射到自旋态的方案[1]。反过来从物质向光子传递量子态时，激子最初可能装载在不同位置。环境需要消除初始位置的影响，同时保留量子比特以及它与外部系统之间可能存在的纠缠。",
+        "我们在中性激子模型中从任意初始空间装载态出发，考察俘获与发射的全过程。一个接收任务只要求从偏振中恢复量子比特，另一个还要求光子具有指定的时间模式。两项任务使用同一束出射光，可以据此判断哪种制备更适合哪种用途。"
+      ],
+      "symbols": "在俘获和发射同时进行时，即使初始空间装载未知，模型仍能把独立制备的激子量子比特转移到光子偏振。F 为成功条件下的转移保真度，P 为成功概率。时间模式纯度 0.047 对应该算例中指定的一个发射光子。",
+      "benchmark": {
+        "caption": "2.5 ns 时中性激子的俘获与发射",
+        "columns": [
+          "观测量",
+          "模型结果"
+        ],
+        "rows": [
+          [
+            "最小成功概率",
+            "0.892721147"
+          ],
+          [
+            "成功条件下逻辑比特与参考系统的保真度",
+            "≥ 0.997205308"
+          ],
+          [
+            "间接激子装载、V 偏振时的时间模式纯度",
+            "0.04707736"
+          ]
+        ],
+        "note": "模型含一个激子，读出标定固定。前两项涵盖初始时与量子比特及其参考系统独立的任意直接或间接激子装载态。纯度取自指定的间接激子和垂直偏振。"
+      }
+    },
+    "methodsText": "We vary the spatial loading of a neutral exciton while preparing its qubit independently. We calculate the polarization-transfer fidelity and success probability for concurrent capture and emission and compare them with a protocol that stores the excitation first. A separate receiver calculation selects a prescribed photon temporal envelope.",
+    "references": [
+      {
+        "title": "A polarization encoded photon-to-spin interface",
+        "url": "https://doi.org/10.1038/s41534-020-00337-3"
+      }
+    ],
+    "context": [
+      "The polarization of a photon can encode a qubit while its spatial or temporal mode serves a different purpose. Proposals for coherent photon-to-spin transfer exploit this separation in solid-state interfaces [1]. For emission in the opposite direction, the initial position of an exciton can be uncertain. The environment must remove the effect of spatial loading without losing the qubit or its entanglement with an external system.",
+      "We test the complete capture-and-emission process in a neutral-exciton model with arbitrary initial spatial loading. Two receiver tasks are distinguished: recovering the qubit in polarization and also delivering it in a prescribed photon temporal mode. Their different demands can be compared for the same emitted light."
+    ],
+    "equation": "F_{\\rm pol|succ}>0.997,\\qquad P_{\\rm succ}>0.892,\\qquad \\operatorname{Tr}\\rho_t^2\\simeq0.047",
+    "symbols": "With capture and emission concurrent, the model transfers an independently prepared exciton qubit to photon polarization for arbitrary initial spatial loading. F is the conditional transfer fidelity and P the success probability. The temporal-mode purity 0.047 refers to one specified emitted photon in the benchmark.",
+    "benchmark": {
+      "caption": "Neutral-exciton capture and emission at 2.5 ns",
+      "columns": [
+        "Observable",
+        "Model result"
+      ],
+      "rows": [
+        [
+          "Minimum success probability",
+          "0.892721147"
+        ],
+        [
+          "Conditional logical–reference fidelity",
+          "≥ 0.997205308"
+        ],
+        [
+          "Temporal purity for indirect loading and V polarization",
+          "0.04707736"
+        ]
+      ],
+      "note": "For one exciton and fixed calibration, the success and fidelity bounds cover arbitrary direct/indirect loading initially independent of the qubit and its reference. The purity is for the specified indirect exciton and vertical polarization."
+    }
+  }
+]

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="316" viewBox="0 0 720 316" role="img" lang="en" aria-labelledby="title desc"><title id="title">Single-fermion coherence at a transition between collective screening phases</title><desc id="desc">Three rows identify the active angular modes in either phase and the two overlapping modes with finite one-fermion weight at criticality.</desc><defs><marker id="arrow" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 8 4 0 8z" fill="#587178"/></marker></defs><rect width="720" height="316" fill="#f9faf8"/><g font-family="Arial, Helvetica, sans-serif">
+<text x="30" y="44" text-anchor="start" font-size="23" fill="#183346" font-weight="500">Screening phase</text>
+<text x="470" y="44" text-anchor="middle" font-size="23" fill="#183346" font-weight="500">Angular mode</text>
+<path d="M30 59 L690 59" stroke="#d7e2e5" stroke-width="2" fill="none" />
+<text x="317" y="95" text-anchor="middle" font-size="21" fill="#183346" font-weight="500">−2</text>
+<text x="395" y="95" text-anchor="middle" font-size="21" fill="#183346" font-weight="500">−1</text>
+<text x="473" y="95" text-anchor="middle" font-size="21" fill="#183346" font-weight="500">0</text>
+<text x="551" y="95" text-anchor="middle" font-size="21" fill="#183346" font-weight="500">+1</text>
+<text x="629" y="95" text-anchor="middle" font-size="21" fill="#183346" font-weight="500">+2</text>
+<text x="30" y="149" text-anchor="start" font-size="21" fill="#183346" font-weight="500">Three active modes</text>
+<path d="M317 142 L629 142" stroke="#d7e2e5" stroke-width="3" fill="none" />
+<circle cx="317" cy="142" r="10" fill="#f9faf8" stroke="#96aaad" stroke-width="2"/>
+<circle cx="395" cy="142" r="10" fill="#25687d" stroke="#25687d" stroke-width="2"/>
+<circle cx="395" cy="142" r="16" fill="none" stroke="#183346" stroke-width="2"/>
+<circle cx="473" cy="142" r="10" fill="#25687d" stroke="#25687d" stroke-width="2"/>
+<circle cx="551" cy="142" r="10" fill="#25687d" stroke="#25687d" stroke-width="2"/>
+<circle cx="551" cy="142" r="16" fill="none" stroke="#183346" stroke-width="2"/>
+<circle cx="629" cy="142" r="10" fill="#f9faf8" stroke="#96aaad" stroke-width="2"/>
+<text x="30" y="212" text-anchor="start" font-size="21" fill="#183346" font-weight="500">Four active modes</text>
+<path d="M317 205 L629 205" stroke="#d7e2e5" stroke-width="3" fill="none" />
+<circle cx="317" cy="205" r="10" fill="#ab512a" stroke="#ab512a" stroke-width="2"/>
+<circle cx="395" cy="205" r="10" fill="#ab512a" stroke="#ab512a" stroke-width="2"/>
+<circle cx="395" cy="205" r="16" fill="none" stroke="#183346" stroke-width="2"/>
+<circle cx="473" cy="205" r="10" fill="#f9faf8" stroke="#96aaad" stroke-width="2"/>
+<circle cx="551" cy="205" r="10" fill="#ab512a" stroke="#ab512a" stroke-width="2"/>
+<circle cx="551" cy="205" r="16" fill="none" stroke="#183346" stroke-width="2"/>
+<circle cx="629" cy="205" r="10" fill="#ab512a" stroke="#ab512a" stroke-width="2"/>
+<path d="M30 248 L690 248" stroke="#d7e2e5" stroke-width="2" fill="none" />
+<circle cx="47" cy="280" r="10" fill="none" stroke="#183346" stroke-width="2"/>
+<text x="72" y="286" text-anchor="start" font-size="21" fill="#183346" font-weight="500">Coherent weight of the shared modes at criticality ≈ 0.583</text>
+</g></svg>

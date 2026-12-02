@@ -1,0 +1,211 @@
+[
+  {
+    "id": "condensed-matter-theory-and-quantum-many-body-physics",
+    "en": "Condensed Matter Theory and Quantum Many-Body Physics",
+    "zh": "凝聚态理论与量子多体",
+    "directions": [
+      {
+        "id": "lattice-and-optical-response",
+        "en": "Lattice dynamics and optical response",
+        "zh": "晶格动力学与光学响应",
+        "works": [
+          "TB-W010",
+          "TB-W011",
+          "TB-W100",
+          "TB-W101",
+          "TB-W104",
+          "TB-W105",
+          "TB-W106",
+          "TB-W113"
+        ]
+      },
+      {
+        "id": "correlated-electrons",
+        "en": "Correlated electrons",
+        "zh": "关联电子体系",
+        "works": [
+          "TB-W001",
+          "TB-W007",
+          "TB-W025",
+          "TB-W029"
+        ]
+      },
+      {
+        "id": "topological-matter",
+        "en": "Topological phases of matter",
+        "zh": "拓扑物态",
+        "works": [
+          "TB-W003",
+          "TB-W009",
+          "TB-W021",
+          "TB-W027"
+        ]
+      },
+      {
+        "id": "superconductivity",
+        "en": "Superconductivity",
+        "zh": "超导物理",
+        "works": [
+          "TB-W006",
+          "TB-W008",
+          "TB-W020"
+        ]
+      },
+      {
+        "id": "cavity-materials",
+        "en": "Materials in optical cavities",
+        "zh": "光腔中的材料",
+        "works": [
+          "TB-W012",
+          "TB-W013",
+          "TB-W112"
+        ]
+      },
+      {
+        "id": "quantum-magnetism",
+        "en": "Quantum magnetism",
+        "zh": "量子磁性",
+        "works": [
+          "TB-W023",
+          "TB-W024",
+          "TB-W026"
+        ]
+      },
+      {
+        "id": "elasticity",
+        "en": "Elasticity of solids",
+        "zh": "固体弹性理论",
+        "works": [
+          "TB-W102",
+          "TB-W103"
+        ]
+      },
+      {
+        "id": "ferroics",
+        "en": "Ferroic materials",
+        "zh": "铁性材料",
+        "works": [
+          "TB-W107"
+        ]
+      },
+      {
+        "id": "quantum-many-body-response",
+        "en": "Quantum many-body response",
+        "zh": "量子多体响应",
+        "works": [
+          "TB-W034"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "quantum-physics-information-and-foundations",
+    "en": "Quantum Physics, Quantum Information and Quantum Foundations",
+    "zh": "量子物理、量子信息与量子基础",
+    "directions": [
+      {
+        "id": "quantum-optics",
+        "en": "Quantum optics",
+        "zh": "量子光学",
+        "works": [
+          "TB-W002",
+          "TB-W004",
+          "TB-W031",
+          "TB-W109",
+          "TB-W110",
+          "TB-W111"
+        ]
+      },
+      {
+        "id": "quantum-information",
+        "en": "Quantum information",
+        "zh": "量子信息",
+        "works": [
+          "TB-W002",
+          "TB-W022",
+          "TB-W032",
+          "TB-W115"
+        ]
+      },
+      {
+        "id": "quantum-sensing",
+        "en": "Quantum sensing and metrology",
+        "zh": "量子传感与精密测量",
+        "works": [
+          "TB-W016",
+          "TB-W017"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "statistical-physics-and-complex-systems",
+    "en": "Statistical Physics and Complex Systems",
+    "zh": "统计物理与复杂系统",
+    "directions": [
+      {
+        "id": "equilibrium-statistical-physics",
+        "en": "Equilibrium statistical physics",
+        "zh": "平衡统计物理",
+        "works": [
+          "TB-W003",
+          "TB-W013"
+        ]
+      },
+      {
+        "id": "linear-response-theory",
+        "en": "Linear response theory",
+        "zh": "线性响应理论",
+        "works": [
+          "TB-W012"
+        ]
+      },
+      {
+        "id": "critical-phenomena",
+        "en": "Critical phenomena",
+        "zh": "临界现象",
+        "works": [
+          "TB-W033"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gravitation-relativity-and-cosmology",
+    "en": "Gravitation, Relativity and Cosmology",
+    "zh": "引力、相对论与宇宙学",
+    "directions": [
+      {
+        "id": "gravitational-radiation",
+        "en": "Gravitational radiation",
+        "zh": "引力辐射",
+        "works": [
+          "TB-W018"
+        ]
+      },
+      {
+        "id": "theoretical-cosmology",
+        "en": "Theoretical cosmology",
+        "zh": "理论宇宙学",
+        "works": [
+          "TB-W019"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "particle-physics-and-quantum-field-theory",
+    "en": "Particle Physics and Quantum Field Theory",
+    "zh": "粒子物理与量子场论",
+    "directions": [
+      {
+        "id": "neutrino-physics",
+        "en": "Neutrino physics",
+        "zh": "中微子物理",
+        "works": [
+          "TB-W005"
+        ]
+      }
+    ]
+  }
+]

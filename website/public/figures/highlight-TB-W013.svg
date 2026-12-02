@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="66" font-family="Arial, Helvetica, sans-serif" viewBox="3.25 3.25 93.50 65.50"><title>Dynamical selection of ferroic orientation</title><defs>
+    <marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L9 4.5 L0 9 Z" fill="#75889d"/>
+    </marker>
+  </defs>
+  <g id="artwork">
+      <rect x="12" y="12" width="76" height="48" rx="4" fill="#fff" stroke="#376ca5" stroke-width="1.5"/>
+      <path d="M50 13 V59 M13 36 H87" fill="none" stroke="#376ca5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M31 32 V17" fill="none" stroke="#376ca5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+      <path d="M56 25 H80" fill="none" stroke="#376ca5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+      <path d="M69 40 V55" fill="none" stroke="#376ca5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+      <path d="M43 49 H20" fill="none" stroke="#376ca5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+    </g>
+    </svg>

@@ -1,0 +1,9 @@
+---
+import katex from 'katex';
+import 'katex/dist/katex.min.css';
+const {expression,compact = false}=Astro.props;
+const markup = expression && katex.renderToString(expression, {
+  displayMode: !compact, output: 'htmlAndMathml', throwOnError: true, trust: false
+});
+---
+{markup && <div class={compact ? 'catalogue-formula' : 'equation'} set:html={markup}/>}

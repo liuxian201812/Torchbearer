@@ -1,0 +1,7 @@
+---
+const {work,lang} = Astro.props;
+// Keep charge labels, chemical formulae and other Latin-script identifiers together
+// while allowing the surrounding Chinese title to wrap at its natural break points.
+const pieces = lang === 'zh' ? work.title.split(/([A-Za-z0-9][A-Za-z0-9₀-₉⁰-⁹⁺⁻.+−–-]*)/u) : [work.title];
+---
+{pieces.map((piece,index)=>index % 2 ? <span class="zh-title-phrase">{piece}</span> : piece)}

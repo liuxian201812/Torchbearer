@@ -1,0 +1,13 @@
+---
+import Formula from './Formula.astro';
+import WorkTitle from './WorkTitle.astro';
+import {workUrl,verified,status,figureSrc,localWork,trailsFor} from '../lib/catalogue.js';
+const {record,lang}=Astro.props; const work=localWork(record,lang); const trails=trailsFor(record);
+---
+<article class="work-row" data-record data-work-id={record.id} data-paths={trails.map(trail=>trail.map(node=>node.id).join('/')).join(' ')} data-state={work.verification}>
+ <div class="work-copy"><div class="meta"><span class="id">{work.id}</span><span class:list={['status',{reviewed:verified(work)}]}>{status(work,lang)}</span></div>
+ <h4><a href={workUrl(work,lang)}><WorkTitle {work} {lang}/></a></h4><p>{work.summary}</p>
+ <Formula expression={work.equation} compact/>
+ </div>
+ {(work.figurePanel||work.highlightFigure)&&<a class="work-art" href={workUrl(work,lang)} aria-label={work.title}><img loading="lazy" src={figureSrc(work)} alt={work.figureAlt||work.title} /></a>}
+</article>

@@ -1,0 +1,20 @@
+/* Chinese uses the same page grid and controls as English. These rules
+   set type metrics and line breaks for Chinese and mixed-script text. */
+html:lang(zh) {
+  --serif: "Torchbearer Serif SC", "STIX Two Text Variable", "Noto Serif CJK SC", "Songti SC", serif;
+  --sans: "Torchbearer Sans SC", "Source Sans 3 Variable", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-family: var(--sans);
+  line-break: strict;
+  word-break: normal;
+}
+html:lang(zh) :is(h1,h2,h3,h4) { letter-spacing: 0; text-wrap: balance; }
+html:lang(zh) :is(p,li,figcaption) { text-wrap: pretty; }
+html:lang(zh) :is(.brand,.footer-name) { font-family: "STIX Two Text Variable",Georgia,serif; }
+html:lang(zh) :is(.overline,.hero-fig-label,.id) { letter-spacing: 0; }
+html:lang(zh) .hero h1 { font-size: clamp(2.6rem,4.8vw,4.45rem); line-height: 1.23; }
+html:lang(zh) :is(.hero-deck,.standfirst) { line-height: 1.75; }
+html:lang(zh) :is(.credit-note,.work-row p,.prose) { line-height: 1.85; }
+html:lang(zh) :is(.field-directory h3,.archive-heading,.archive-children h2,.prose h2,.catalogue-intro h2,.hero-figure figcaption a) { line-height: 1.46; }
+html:lang(zh) .doc-head h1 { font-size: clamp(1.65rem,3.65vw,3.5rem); line-height: 1.4; }
+html:lang(zh) .work-row h4 { font-size: clamp(1.25rem,1.8vw,1.65rem); line-height: 1.47; }
+html:lang(zh) .zh-title-phrase { display: inline-block; max-inline-size: 100%; vertical-align: baseline; }

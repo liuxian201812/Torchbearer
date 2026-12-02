@@ -1,0 +1,75 @@
+---
+import WorkTitle from '../components/WorkTitle.astro';
+import BenchmarkTable from '../components/BenchmarkTable.astro';
+import CitedText from '../components/CitedText.astro';
+import Formula from '../components/Formula.astro';
+import Page from '../layouts/Page.astro';
+import Crumbs from '../components/Crumbs.astro';
+import PaperFigure from '../components/PaperFigure.astro';
+import { href, url, tr, verified, status, trailsFor } from '../lib/catalogue.js';
+
+const { lang, path, work } = Astro.props;
+const t = (en, zh) => tr(lang, en, zh);
+const paragraphs = value => (Array.isArray(value) ? value : [value]).filter(Boolean);
+const introduction = paragraphs(work.context);
+const methods = paragraphs(work.methodsText);
+const assumptions = work.conditions || [];
+const details = work.publicDetails || [];
+const discussion = paragraphs(work.interpretation);
+const references = work.references || [];
+const labels = {
+  abstract:t('Abstract','摘要'),
+  introduction:t('Introduction','引言'),
+  methods:t('Model and methods','模型与方法'),
+  results:t('Results and significance','结果与意义'),
+  discussion:t('Physical significance','物理意义'),
+  references:t('References','参考文献')
+};
+const sections = [
+  {id:'abstract', title:labels.abstract, present:work.summary},
+  {id:'question', title:labels.introduction, present:introduction.length},
+  {id:'scope', title:labels.methods, present:methods.length || assumptions.length},
+  {id:'findings', title:labels.results, present:work.result || details.length || work.equation || work.highlightFigure || work.figurePanel},
+  {id:'references', title:labels.references, present:references.length}
+].filter(section => section.present);
+const secondaryFigure = work.additionalFigureSrc && href(work.additionalFigureSrc);
+---
+<Page {lang} {path} title={work.title} description={work.summary}>
+ <div class="shell document work-document">
+  <Crumbs {lang} trails={trailsFor(work)} />
+  <header class="doc-head">
+   <div class="meta"><span class="id">{t('Work','研究编号')} {work.id}</span><span class:list={['status',{reviewed:verified(work)}]}>{status(work,lang)}</span></div>
+   <h1><WorkTitle {work} {lang}/></h1>
+  </header>
+  <div class="doc-grid">
+   <aside class="doc-aside">
+    <nav class="contents" aria-label={t('On this page','本页目录')}>
+     <h2>{t('On this page','本页目录')}</h2>{sections.map(section => <a href={'#'+section.id}>{section.title}</a>)}
+    </nav>
+   </aside>
+   <article class="prose paper-text">
+    {work.summary && <section id="abstract"><h2>{labels.abstract}</h2><p>{work.summary}</p></section>}
+    {introduction.length > 0 && <section id="question"><h2>{labels.introduction}</h2>{introduction.map(text => <p><CitedText {text} {lang}/></p>)}</section>}
+    {(methods.length > 0 || assumptions.length > 0) && <section id="scope"><h2>{labels.methods}</h2>
+     {methods.map(text => <p>{text}</p>)}
+     {assumptions.length > 0 && <ul>{assumptions.map(condition => <li>{condition}</li>)}</ul>}
+    </section>}
+    {sections.some(section => section.id === 'findings') && <section id="findings">
+     <h2>{labels.results}</h2>{paragraphs(work.result).map(text => <p>{text}</p>)}
+     <Formula expression={work.equation}/>
+     {work.symbols && <p class="math-symbols">{work.symbols}</p>}
+     {work.benchmark && <BenchmarkTable benchmark={work.benchmark}/>}
+     <PaperFigure {work} {lang}/>
+     {discussion.length > 0 && <section id="discussion" class="result-detail"><h3>{labels.discussion}</h3>
+       {discussion.map(text => <p><CitedText {text} {lang}/></p>)}
+     </section>}
+     {details.map((part,index) => <section id={'detail-'+(index+1)} class="result-detail">
+       <h3>{part.heading}</h3><p>{part.text}</p>
+     </section>)}
+     {secondaryFigure && <figure class="paper-figure"><div class="figure-mat"><img lang="en" src={secondaryFigure} alt={work.additionalFigureAlt}/></div><figcaption>{work.additionalFigureCaption}</figcaption></figure>}
+    </section>}
+    {references.length > 0 && <section id="references"><h2>{labels.references}</h2><ol class="references">{references.map((reference, i)=><li id={'ref-'+(i+1)}><a href={reference.url}>{reference.title}</a></li>)}</ol></section>}
+   </article>
+  </div>
+ </div>
+</Page>

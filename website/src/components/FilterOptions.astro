@@ -1,0 +1,30 @@
+---
+import { categoryLabel, tr } from '../lib/catalogue.js';
+const {groups, topics, lang} = Astro.props;
+const t = (en, zh) => tr(lang, en, zh);
+const directions = groups.flatMap(({topic, directions}) =>
+  directions.map(direction => ({topic, direction}))
+).sort((a, b) => b.direction.count - a.direction.count);
+---
+<div class="field">
+  <label for="topic-filter">{t('Field','研究领域')}</label>
+  <select id="topic-filter">
+    <option value="">{t('All','全部')}</option>
+    {topics.map(topic => <option value={topic.id}>{categoryLabel(topic,lang)}</option>)}
+  </select>
+</div>
+<div class="field">
+  <label for="direction-filter">{t('Research area','细分方向')}</label>
+  <select id="direction-filter">
+    <option value="">{t('All','全部')}</option>
+    {directions.map(({topic,direction}) => <option value={topic.id+'/'+direction.id} data-topic={topic.id}>{categoryLabel(direction,lang)}</option>)}
+  </select>
+</div>
+<div class="field">
+  <label for="status-filter">{t('Human verification','人工核验')}</label>
+  <select id="status-filter">
+    <option value="">{t('All','全部')}</option>
+    <option value="human_verified">{t('Human-verified','已被人类核验')}</option>
+    <option value="unverified">{t('Unverified','未核验')}</option>
+  </select>
+</div>

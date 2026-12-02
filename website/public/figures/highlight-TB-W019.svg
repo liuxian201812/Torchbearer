@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="69" font-family="Arial, Helvetica, sans-serif" viewBox="1.40 -0.89 99.85 69.49"><title>Stability and response of cosmological perturbations</title><defs>
+    <marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L9 4.5 L0 9 Z" fill="#75889d"/>
+    </marker>
+  </defs>
+  <g id="artwork">
+      <path d="M10 58 H92 M12 60 V8" fill="none" stroke="#a46d1f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M14 53 Q43 45 61 23 T92 12" fill="none" stroke="#a46d1f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M14 53 Q43 47 61 32 T92 26" fill="none" stroke="#a46d1f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+    </g>
+    </svg>

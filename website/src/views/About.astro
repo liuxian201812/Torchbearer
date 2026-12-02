@@ -1,0 +1,18 @@
+---
+import CollaborationNote from '../components/CollaborationNote.astro';
+import Page from '../layouts/Page.astro';
+import {url,tr,repository,paperTitle} from '../lib/catalogue.js';
+const {lang,path}=Astro.props; const t=(en,zh)=>tr(lang,en,zh);
+---
+<Page {lang} {path} title={t('About Torchbearer','关于 Torchbearer')}><div class="shell document">
+ <header class="doc-head"><h1>{t('About Torchbearer','关于 Torchbearer')}</h1><p class="standfirst">{t('Torchbearer is a system for autonomous theoretical research. This catalogue presents selected results in theoretical physics.','Torchbearer 是一套开展自主理论研究的系统。这里收录了项目在理论物理领域取得的部分成果。')}</p></header>
+ <article class="prose about">
+  <h2>{t('How research proceeds','研究如何开展')}</h2><p>{t('The coordinator assigns work to researchers, independent verifiers and direction auditors. Researchers pursue each scientific question. When an important result is ready for review, an independent verifier checks it. The scientific memory graph preserves its assumptions, evidence and revisions for later work. The framework was designed for theoretical research across disciplines.','协调者向研究者、独立核验者和方向审查者分派任务。研究者持续推进课题，重要结论成熟后交由核验者独立检验。科学记忆图保存研究结论及其假设、证据和修订记录，供后续研究查考。我们希望这套框架也能用于其他学科的理论研究。')}</p>
+  <h2 id="manuscript">{t('The system paper','系统论文')}</h2><p>{t('Jiaxu Wen and Chang-Kui Duan describe the framework in ','Jiaxu Wen 和 Chang-Kui Duan 在论文 ')}<em lang="en">{paperTitle}</em>{t('.',' 中介绍了这套框架。')}</p>
+  <h2>{t('Independent research works','独立研究工作')}</h2><p>{t('Each entry presents one study, including its physical question, model, main results and scope. Browse by field or research area. A study listed in two areas opens the same work page from either entry. Use the TB-W reference when enquiring about a particular work.','每页介绍一项完整的研究，包括物理问题、模型、主要结果和适用条件。读者可以按领域和细分方向浏览。一项研究横跨两个方向时，从两处都能进入同一页。来信讨论具体工作时，可注明页面上的研究编号。')}</p>
+  <h2>{t('Human verification','人工核验')}</h2><p>{t('The status on a work page applies to the scientific results presented in that version. A human-verified status requires a documented human assessment of the results under their stated assumptions. The catalogue marks a work as unverified until that assessment is recorded.','核验状态对应页面当前版本展示的研究结果。研究者在文中给定的假设下核验结论并留下记录后，目录会标注“已被人类核验”。尚无这类记录的工作标为“未核验”。')}</p>
+  <h2 id="collaboration">{t('Collaboration and research materials','研究合作与资料索取')}</h2>
+  <CollaborationNote {lang}/>
+  <div class="about-actions"><a class="contact" href={url(lang,'#catalogue')}>{t('Browse the catalogue','浏览成果目录')}</a><a class="text-link" href={repository}>{t('Framework on GitHub','在 GitHub 查看项目框架')}</a></div>
+ </article>
+</div></Page>

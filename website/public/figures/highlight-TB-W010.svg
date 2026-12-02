@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="98" height="61" font-family="Arial, Helvetica, sans-serif" viewBox="-2.20 5.80 98.40 61.40"><title>Phonon control of electronic sidebands</title><defs>
+    <marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L9 4.5 L0 9 Z" fill="#75889d"/>
+    </marker>
+  </defs>
+  <g id="artwork">
+      <path d="M7 24 Q17 6 27 24 T47 24 T67 24 T87 24" fill="none" stroke="#376ca5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M7 49 Q17 67 27 49 T47 49 T67 49 T87 49" fill="none" stroke="#376ca5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="50" cy="36" r="4" fill="#376ca5" stroke="none" stroke-width="1.5"/>
+    </g>
+    </svg>

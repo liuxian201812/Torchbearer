@@ -1,0 +1,268 @@
+[
+  {
+    "id": "TB-W029",
+    "slug": "fermion-coherence-between-screening-phases",
+    "verification": "unverified",
+    "recordVersion": "1.0",
+    "highlightFigure": "figures/archive-TB-W029.svg",
+    "title": "Single-fermion coherence at a transition between collective screening phases",
+    "summary": "A normal-metal impurity can suppress coherent scattering of a single fermion in two different screening phases. The same scattering channel partly recovers at their boundary critical point.",
+    "question": "A metal usually carries charge in single-fermion excitations. At an impurity, electron correlations can instead preserve coherent scattering of composite excitations. What carries charge coherently when two such screening phases compete?",
+    "conditions": [
+      "A local doublet couples to five angular modes in a normal metal. The comparison retains the symmetries that protect both screening phases.",
+      "The proposed transition is reached within a controlled family of weak exchange couplings. The amplitudes refer to the low-energy limit."
+    ],
+    "result": "In one phase, three active modes support a coherent operator carrying three units of fermion charge. In the other, four active modes support coherent conversion between pairs. Two modes participate in both phases. Their coherent one-fermion scattering amplitude vanishes in each phase and reaches about 0.764 at the intervening critical point.",
+    "interpretation": [
+      "For a local doublet coupled to five angular modes, the two shared modes have vanishing coherent single-fermion amplitude in either stable phase. Within a controlled symmetry-preserving family of weak exchange couplings, that amplitude rises to about 0.764 at the boundary critical point. Its squared modulus, the coherent weight in the selected channel, is about 0.583.",
+      "The recovery is largest precisely where neither collective screening pattern describes the low-energy boundary by itself. Following a fixed incident channel through the transition would therefore distinguish competition between the two phases even though both endpoints suppress coherent one-fermion scattering. A zero single-fermion weight at an endpoint is compatible with many-body scattering carrying the conserved charge."
+    ],
+    "figureAlt": "Three rows identify the active angular modes in either phase and the two overlapping modes with finite one-fermion weight at criticality.",
+    "figureCaption": "The shared angular modes are marked by rings. In both stable phases they have zero coherent one-fermion weight. The weight at the critical point is about 0.583.",
+    "zh": {
+      "title": "集体屏蔽相之间临界点处的单费米子相干性",
+      "summary": "正常金属中的杂质可以有两种不同的屏蔽相。在两相共有的电子模式中，单个费米子都无法相干散射。把系统调到两相之间的边界临界点，相干散射却重新出现。",
+      "question": "在金属中，通常可以用单个费米子描述低能载流子。杂质附近的相互作用也可能使若干费米子组成的激发保持相干。两种依靠不同集体激发屏蔽杂质的相彼此竞争时，单个费米子的散射会发生什么变化？",
+      "conditions": [
+        "正常金属中五个不同角动量的电子模式与一个局域二重态耦合。讨论限于保护这两种屏蔽相的对称性。",
+        "在可控的一族弱交换耦合中调节接触强度，使系统经过临界点。所给振幅取低能极限。"
+      ],
+      "result": "在第一种相中，三个模式参与屏蔽，携带三单位费米子电荷的算符保持相干。在第二种相中，四个模式参与屏蔽，费米子对之间可以相干转换。两相共有两个模式。这两个模式的单费米子相干散射振幅在两个稳定相中均为零，在临界点则约为 0.764。",
+      "interpretation": [
+        "在局域二重态与五个角动量通道耦合的模型中，两个稳定相的共有通道都具有零单费米子相干散射振幅。沿保持相关对称性的受控弱交换耦合路径调到边界临界点，这个振幅升至约 0.764；其模平方约为 0.583，对应所选通道的相干散射权重。",
+        "两个稳定相都会抑制单费米子相干散射，它却在两种集体屏蔽方式相竞争时部分恢复。因此，在同一入射通道上跟踪相干散射权重，就能看到仅比较两个稳定相时看不到的临界特征。稳定相中该权重为零时，守恒电荷仍可由多体散射过程带走。"
+      ],
+      "figureAlt": "两行圆点标出两个稳定相各自参与屏蔽的角动量模式。两相共有的模式另用圆环标出。",
+      "figureCaption": "圆环标出两个稳定相共有的角动量模式。它们的单费米子相干权重在两个相中均为零，在临界点升至约 0.583。",
+      "methodsText": "我们考察一组保持模型对称性的交换耦合，比较两个屏蔽相及其间临界点的低能散射矩阵。对三个情形中共有的两个角动量模式，分别求入射费米子以单粒子形式相干散射的振幅。",
+      "context": [
+        "在金属杂质处，传导电子可以屏蔽局域自由度，使入射电子失去单粒子相干散射振幅。近藤模型的研究已表明，边界处的散射性质可以区分相互竞争的低能态[1]。当金属有多个角动量通道，且存在两种不同的集体屏蔽方式时，一个入射费米子的相干性在两相交界处会怎样变化？",
+        "我们在两个屏蔽相以及它们之间的临界点，始终考察同样的两个角动量通道。一相中可以相干传播的复合算符携带三单位费米子电荷，另一相则支持成对费米子在通道之间相干转换。我们关心的是，一个入射费米子能以多大振幅仍作为单个费米子相干地出射。"
+      ],
+      "symbols": "两个屏蔽相共有的角动量模式 m = ±1 在任一稳定相的相干单费米子振幅均为零。临界点的相干权重 |S|² = 0.582964…。交叉能标随无量纲临界失谐的 11/3 次幂变化。",
+      "benchmark": {
+        "caption": "两个共有角动量模式的相干单费米子散射",
+        "columns": [
+          "边界态",
+          "振幅 |S±₁|",
+          "权重 |S±₁|²"
+        ],
+        "rows": [
+          [
+            "内侧三重态（T）",
+            "0",
+            "0"
+          ],
+          [
+            "相互作用临界点（C）",
+            "0.763521",
+            "0.582964"
+          ],
+          [
+            "外侧两组双重态（D）",
+            "0",
+            "0"
+          ]
+        ],
+        "note": "数值对应 m = ±1 的红外固定点。表中小数由精确振幅 cos(5π/22)/cos(π/22) 及其平方计算得到，见式（11）与图 1(b)。"
+      }
+    },
+    "methodsText": "Within a symmetry-preserving family of exchange couplings, we compare the low-energy scattering matrices of the two screened phases and the critical point between them. We follow the same two angular modes throughout and calculate the amplitude for an incident fermion to emerge coherently as a single fermion.",
+    "references": [
+      {
+        "title": "Exact critical theory of the two-impurity Kondo model",
+        "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.68.1046"
+      }
+    ],
+    "context": [
+      "At a metallic impurity, conduction electrons can screen a local degree of freedom so strongly that an incoming electron loses its coherent one-particle scattering amplitude. Critical Kondo models have shown how boundary scattering distinguishes competing low-energy states [1]. An open question in a metal with several angular modes is what becomes of an elementary fermion when two distinct forms of collective screening compete.",
+      "We follow the same two angular modes across both screened phases and the intervening transition. In one phase the coherent object carries three units of fermion charge; in the other, pairs convert coherently between modes. The experimentally relevant distinction is whether a single incident fermion can emerge in a coherent one-fermion channel."
+    ],
+    "equation": "|S_{\\pm1}|_{\\rm crit}=\\frac{\\cos(5\\pi/22)}{\\cos(\\pi/22)}=0.763521\\ldots",
+    "symbols": "The shared angular modes m = ±1 have zero coherent single-fermion amplitude in both screened phases. Their critical coherent weight is |S|² = 0.582964…. The crossover scale varies as the 11/3 power of the dimensionless critical detuning.",
+    "benchmark": {
+      "caption": "Coherent one-fermion scattering in the two shared angular modes",
+      "columns": [
+        "Boundary state",
+        "Amplitude |S±₁|",
+        "Weight |S±₁|²"
+      ],
+      "rows": [
+        [
+          "Inner triplet (T)",
+          "0",
+          "0"
+        ],
+        [
+          "Interacting critical point (C)",
+          "0.763521",
+          "0.582964"
+        ],
+        [
+          "Two outer doublets (D)",
+          "0",
+          "0"
+        ]
+      ],
+      "note": "These are infrared fixed-point values for m = ±1. The decimals evaluate the exact amplitude cos(5π/22)/cos(π/22) and its square. See Eq. (11) and Fig. 1(b)."
+    }
+  },
+  {
+    "id": "TB-W031",
+    "slug": "when-emitted-light-reveals-source-oscillations",
+    "verification": "unverified",
+    "recordVersion": "1.0",
+    "highlightFigure": "figures/archive-TB-W031.svg",
+    "title": "Optical readout of persistent oscillations in finite-dimensional quantum emitters",
+    "summary": "A longer-lived source oscillation can become harder to read from its light, even at unchanged photon flux. The result depends on how long the receiver collects the field and which source resources can grow.",
+    "question": "Two preparations of an oscillating source can start at different phases. Can a receiver distinguish them using the emitted radiation alone? The total photon count and the lifetime of a source observable need not reveal the answer.",
+    "conditions": [
+      "The fixed-dimensional result assumes a Markov source on a common faithful recurrent support, fixed vacuum ports, and convergent source Hamiltonians and couplings.",
+      "The comparison fixes the collection duration as the selected nonzero-frequency modes approach persistent oscillations. The growing-source example supplies the receiver with a stable phase reference."
+    ],
+    "result": "For fixed source dimension under these assumptions, the normalized contrast associated with the selected oscillatory band disappears from the complete field collected during a bounded interval. The result holds uniformly over how long the receiver waits before collecting. In a two-qubit example the photon flux remains fixed even as the contrast falls.",
+    "interpretation": [
+      "For the finite-dimensional Markov sources considered here, the part of the normalized field contrast carried by a selected oscillatory mode of the source vanishes as that oscillation becomes persistent, for every waiting time and fixed collection duration. A two-qubit example maintains its photon flux throughout. Bright emission and a narrow internal decay rate can therefore coexist with little accessible information about the initial phase in a short observation.",
+      "A different limit is possible when the source dimension and the rate of internal shifts are allowed to grow. A receiver with a phase reference can then detect a rotating signal at fixed readout flux. Even in this example, discarding the shift outputs makes the remaining channel entanglement breaking at finite dimension. Reading an oscillation phase and transmitting an arbitrary quantum state require different capabilities."
+    ],
+    "figureAlt": "A stable reference is compared with the field emitted by the source in either a short or a longer collection interval.",
+    "figureCaption": "The two time windows represent different receiver resources. In the finite two-qubit example, collecting light for a duration comparable to the oscillation lifetime can retain contrast that falls in a fixed short window.",
+    "zh": {
+      "title": "有限维量子辐射源中持续振荡的光学读出",
+      "summary": "即使光子通量保持不变，振荡寿命越长，接收者在固定时段内也可能越难区分光源最初的相位。判断相位是否可读，还需要给出收光时间和光源可用的自由度。",
+      "question": "用不同初相位制备同一个光源，再让它独自演化。只收集一段出射光，接收者能否分辨两种制备？光子总数和光源自身的振荡寿命能提供哪些信息？",
+      "conditions": [
+        "固定维数的结果适用于马尔可夫光源。演化具有共同的常返子空间，其上存在满秩稳态。真空输出端口固定，哈密顿量和耦合算符均收敛。",
+        "考察选定非零频率的模式趋于持续振荡的极限，收光时长保持有界。讨论维数增大的相位源时，接收者配备稳定的相位参考。"
+      ],
+      "result": "在上述固定维数极限，对选定振荡模归一化后，两种制备在有限时段内出射的完整光场中留下的可区分度趋于零。无论接收者先等待多久，这个结论都成立。在一个双量子比特例子中，整个过程中光子通量保持不变。",
+      "interpretation": [
+        "对于所考察的有限维马尔可夫源，当选定的非零频率振荡越来越接近持续振荡时，在有限收光时长内，源的这一振荡模对归一化光场对比度的贡献趋于零；这一结论对开始收光前的等待时长一致成立。一个双量子比特例子中，光子通量始终保持不变。由此可见，稳定的亮度和很小的内部衰减率，可以与短时间记录中极弱的相位信息同时出现。",
+        "当允许源的维数及内部移位过程的速率同时增大时，结论可以不同：拥有相位参考的接收方能够在固定读出通量下检测到旋转信号。但在有限维模型中，若舍弃内部移位对应的输出，剩余读出通道会破坏与参考系的纠缠。读出振荡相位与传输任意量子态，对辐射通道的要求并不相同。"
+      ],
+      "figureAlt": "沿时间轴标出短、长两个收光时段；两种初相位制备的光场在同一时段内比较。",
+      "figureCaption": "收光时间是接收者可调的一项资源。在文中的双量子比特数值例子中，把收光时长增至振荡寿命的量级，可以保留固定短时段内逐渐消失的区分度。",
+      "methodsText": "我们用不同初相位制备光源，改变收光前的等待时间，比较在同样长的收集时段内得到的完整辐射场量子态。在双量子比特模型中固定光子通量，考察场态的可区分度。另用一个可增大光源维数的模型考察这一限制的作用。",
+      "context": [
+        "一个辐射源可以在内部长时间振荡，但向外发出的光未必携带足够的信息，让观察者分辨它的初始相位。对耗散时间晶体模型的连续监测研究已经展示了振荡如何出现在单次测量记录中[1]。这里我们问一个与探测方案无关的问题：即使接收方能利用固定时间内到达的整个光场，也能区分两个不同的初始相位吗？",
+        "我们比较不同相位制备产生的完整光场态，将开始收光前的等待时间和实际收光时长分开。固定后者，就能单独考察：当源的内部振荡寿命变得越来越长时，一个有限观测窗口能否持续读出它的相位。"
+      ],
+      "symbols": "γ 是所选非零频率振荡带的衰减率。固定源维数和采光时长 T，当 γ 趋于零时，该频带对出射场可辨对比度的归一化贡献对所有等待时间 tw 一致趋零。双量子比特算例中光子通量保持不变。"
+    },
+    "methodsText": "We prepare sources with different initial phases and compare the complete field states collected over the same time interval after a variable waiting time. A two-qubit source tests how this distinguishability changes at fixed photon flux. A separate model allows the source dimension to grow.",
+    "references": [
+      {
+        "title": "Quantum trajectories of dissipative time crystals",
+        "url": "https://journals.aps.org/pra/abstract/10.1103/PhysRevA.108.L041303"
+      }
+    ],
+    "context": [
+      "A source can sustain an oscillation for a long time without sending enough phase information into its radiation for an observer to recover it. Continuous monitoring of dissipative time-crystal models has shown how oscillations appear in individual measurement histories [1]. A different question concerns the best possible receiver: can it discriminate two initial source phases using all of the radiation arriving in a fixed interval?",
+      "We compare the complete optical field states produced by different phase preparations. The waiting time before collection and the duration of collection are independent resources. Keeping the latter fixed lets us ask whether an increasingly long-lived internal oscillation also gives an increasingly persistent external phase signal."
+    ],
+    "equation": "\\lim_{\\gamma\\to0^+}\\sup_{t_w\\ge0}C_{\\rm osc}(t_w,T)=0\\qquad(T\\;\\mathrm{fixed})",
+    "symbols": "γ is the decay rate of the selected nonzero-frequency oscillatory band. At fixed source dimension and collection time T, its normalized contribution to the outgoing field contrast vanishes uniformly over the waiting time tw. The two-qubit example keeps photon flux fixed."
+  },
+  {
+    "id": "TB-W032",
+    "slug": "communication-and-key-from-correlated-equilibrium-pairs",
+    "verification": "unverified",
+    "recordVersion": "1.0",
+    "highlightFigure": "figures/archive-TB-W032.svg",
+    "title": "Quantum communication and private-key generation with cooperative equilibrium sources",
+    "summary": "Every isolated pair in an equilibrium ladder is maximally mixed. Correlations between the Bell states of neighboring pairs nevertheless let a receiver prepare a quantum channel or extract a private classical key.",
+    "question": "Independent, locally uninformative pairs offer a poor communication resource. Can correlations established at thermal equilibrium give a receiver an operational advantage when temperature, qubit count and an interaction budget are held fixed?",
+    "conditions": [
+      "The field-free Gibbs ladder favors neighboring pairs with the same Bell-state label. A single pair has four equally probable labels.",
+      "The comparisons match temperature and qubit count. The quantum task uses either of two separately imposed interaction budgets. The private-key comparison uses the spectral-width budget. Receiver noise and decoding costs are specified separately for each task."
+    ],
+    "result": "In a 2,000-pair example, the receiver can announce readiness before admitting 1,990 arbitrary quantum inputs. At the noise level used for this task and a common 3% error target, the readiness probability is at least 0.3215 for the ladder, versus below 0.000504 for independent thermal dimers, even allowing an ideal collective receiver for the independent sources.",
+    "interpretation": [
+      "In a 2,000-pair example, the cooperative source can declare readiness to transmit 1,990 arbitrary inputs with probability at least 0.3215 at a common 3% error target. For the independent sources the probability is below 0.000504, even with an ideal collective receiver, under either of the two separately imposed interaction budgets. Testing the channel before admitting the inputs makes this advantage meaningful for quantum states that cannot simply be prepared again.",
+      "Under a separate noise model and a matched spectral-width budget, the key receiver achieves an asymptotic net rate of 0.98 bit per pair, above the independent-source ceiling of 0.938. Its classical decoding cost grows exponentially. Together the two comparisons identify a benefit of equilibrium correlations with explicit preparation costs, while giving distinct benchmarks for quantum transmission and for private classical bits."
+    ],
+    "figureAlt": "Neighboring rungs favor matching Bell labels. Separate receiver protocols use these correlations to prepare a ready quantum channel or extract a private key.",
+    "figureCaption": "Each rung represents a pair with a uniformly random Bell label when examined alone. Neighboring labels are correlated. The two arrows represent alternative uses of the same equilibrium source.",
+    "zh": {
+      "title": "协同平衡态源的量子通信与密钥生成",
+      "summary": "在一个热平衡的梯形系统中，单看任何一对量子比特，得到的都是完全混合态。相邻量子比特对的贝尔态标签却相互关联，接收者可以利用这种关联制备量子信道，也可以用另一套测量提取密钥。",
+      "question": "许多单独看来都没有提供纠缠的粒子对聚在一起，能带来多大的通信能力？要衡量相互作用的作用，需要同温度、同量子比特数，并在相同相互作用预算下与独立的热平衡粒子对比较。",
+      "conditions": [
+        "无外场梯形晶格中的四体相互作用偏好相邻粒子对取相同的贝尔态标签。单独检查一对时，四种标签等概率出现。",
+        "量子信道分别采用两种相互作用预算作对照。密钥率采用相互作用谱宽相同的对照。两项任务各自规定接收端噪声和解码成本。"
+      ],
+      "result": "在一个包含 2,000 对量子比特的例子中，接收者可以先宣布信道就绪，再接收 1,990 个任意量子输入。在文中指定的噪声下，若要求整条信道的误差低于 3%，梯形系统宣布就绪的概率至少为 0.3215。独立热平衡二聚体即便配备理想的集体接收操作，就绪概率仍低于 0.000504。",
+      "interpretation": [
+        "在含 2,000 对量子比特的算例中，以共同的 3% 误差为目标，协同热源能以至少 0.3215 的概率宣布信道已可接收 1,990 个任意量子输入。对两种分别施加的相互作用预算，独立热源的就绪概率都小于 0.000504，即便允许其采用理想集体接收操作也是如此。先判定信道是否就绪，再接入未知输入，使这个概率对于无法简单重新制备的量子态具有直接意义。",
+        "在另一组噪声条件下，以相同相互作用谱宽作比较，私钥接收方案的渐近净密钥率达到每对 0.98 比特，超过独立热源每对 0.938 比特的上界；相应的经典译码代价随规模指数增长。两个结果分别量化了协同平衡态对量子传输和私钥生成的帮助，所需接收操作及噪声条件也各自明确。"
+      ],
+      "figureAlt": "每根梯级代表一对量子比特。相邻梯级的贝尔态标签有关联，两套不同的接收程序分别制备量子信道和提取密钥。",
+      "figureCaption": "单看一根梯级，四种贝尔态标签等概率出现。接收者利用相邻梯级之间的关联，选择制备量子信道或提取密钥。",
+      "methodsText": "我们比较处于吉布斯态的梯形晶格与彼此独立的热平衡二聚体，保持温度和量子比特数相同，并在每组比较中采用相同的相互作用强度约束。对于量子传输，求给定误差要求下接收端准备就绪的概率界。对于密钥分发，另用相应的测量方案求密钥率。",
+      "context": [
+        "若单独取出的每一对量子比特都处于最大混合态，接收方仅凭这一对就无从确定其贝尔态标签。但不同对之间的标签可能相互关联。贝尔态关联能够产生可解锁纠缠[1]，带记忆的量子信道也揭示了多次使用之间的关联对通信的重要性[2]。这里的问题是，在给定的物理代价下，热平衡相互作用能否提供可用于通信的这种关联。",
+        "我们比较两种热源：一种梯状体系倾向于让相邻量子比特对具有同样的贝尔态标签，另一种由彼此独立的热平衡二聚体组成。比较固定温度、量子比特总数和给定的相互作用预算。第一个接收方案在未知量子输入到达前确认信道是否就绪；第二个方案则通过测量热源提取私钥。"
+      ],
+      "symbols": "用 2,000 对量子比特，在 3% 的目标误差下，接收器先宣告就绪，再接纳 1,990 个未知输入量子比特。这两个概率界分别对应协同吉布斯梯和相同资源约束下的独立热二聚体。",
+      "benchmark": {
+        "caption": "接纳 1,990 个任意输入量子比特前的就绪概率",
+        "columns": [
+          "热源",
+          "就绪概率",
+          "接受条件下的联合误差"
+        ],
+        "rows": [
+          [
+            "协同吉布斯梯",
+            "≥ 0.3215",
+            "< 0.02287"
+          ],
+          [
+            "独立吉布斯二聚体",
+            "< 0.000504",
+            "以 0.03 为误差上限"
+          ]
+        ],
+        "note": "两个界均取 2,000 对量子比特和 βJ = 2。梯模型在各指定故障位置的替换概率为 10⁻⁷。二聚体允许理想集体操作，其概率上界在两种分别匹配的相互作用预算下均成立。数值见原文表 I。"
+      }
+    },
+    "methodsText": "We compare a Gibbs-state ladder with independent thermal dimers at the same temperature and qubit count, matching the specified interaction budget for each comparison. For quantum transmission we bound the probability that the receiver is ready at a fixed error target. A separate measurement protocol gives the private-key rate.",
+    "references": [
+      {
+        "title": "Four-party unlockable bound entangled state",
+        "url": "https://doi.org/10.1103/PhysRevA.63.032306"
+      },
+      {
+        "title": "Quantum channels with a finite memory",
+        "url": "https://journals.aps.org/pra/abstract/10.1103/PhysRevA.69.012306"
+      }
+    ],
+    "context": [
+      "A receiver seeing each quantum pair in a maximally mixed state learns nothing about its Bell label from that pair alone. Yet agreement between hidden labels on different pairs can be useful: correlated Bell states underlie examples of unlockable entanglement [1], and channel models with memory show why correlations across uses matter for communication [2]. Can thermal equilibrium generate usable correlations at a fixed physical cost?",
+      "We compare a ladder in which neighboring pairs favor the same Bell label with independent thermal dimers, matching temperature, qubit count and a specified interaction budget. One receiver checks whether a channel is ready before the unknown quantum inputs arrive. A second receiver extracts a private key by measuring the source. Their performance is evaluated separately."
+    ],
+    "equation": "p_{\\rm ladder}\\ge0.3215,\\qquad p_{\\rm dimer}<0.000504",
+    "symbols": "With 2,000 pairs, the device announces readiness before accepting 1,990 unknown input qubits at 3% error. The bounds compare a cooperative Gibbs ladder with independent equilibrium dimers under the specified matched budgets.",
+    "benchmark": {
+      "caption": "Readiness before admitting 1,990 arbitrary input qubits",
+      "columns": [
+        "Thermal source",
+        "Readiness probability",
+        "Joint error on acceptance"
+      ],
+      "rows": [
+        [
+          "Cooperative Gibbs ladder",
+          "≥ 0.3215",
+          "< 0.02287"
+        ],
+        [
+          "Independent Gibbs dimers",
+          "< 0.000504",
+          "At 0.03 target"
+        ]
+      ],
+      "note": "Both bounds use 2,000 pairs at βJ = 2. The ladder has replacement probability 10⁻⁷ per specified fault location. The dimer upper bound permits ideal collective operations and applies under either of the two separately matched interaction budgets. Values are bounds from Table I."
+    }
+  }
+]

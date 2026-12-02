@@ -1,0 +1,65 @@
+---
+import Page from '../layouts/Page.astro';
+import WorkRow from '../components/WorkRow.astro';
+import WorkTitle from '../components/WorkTitle.astro';
+import FilterOptions from '../components/FilterOptions.astro';
+import {works,localWork,uniqueNodes,filterTrail,taxonomyPath,workUrl,figureSrc,tr,url,categoryLabel} from '../lib/catalogue.js';
+import {searchDocument} from '../lib/search-document.js';
+const {lang,path}=Astro.props;
+const t=(en,zh)=>tr(lang,en,zh);
+const topics=uniqueNodes(works,0);
+const featured=localWork(works.find(work=>work.figurePanel==='c'),lang);
+const browse=trail=>url(lang,taxonomyPath(trail));
+const groups=topics.map(topic=>({topic,directions:uniqueNodes(filterTrail(works,[topic]),1,[topic])}));
+const listed=[...works].sort((a,b)=>a.id.localeCompare(b.id));
+const indexJSON=JSON.stringify(listed.map(searchDocument)).replace(/</g,'\\u003c');
+---
+<Page {lang} {path} title={t('Research catalogue','研究成果目录')}>
+ <section class="hero">
+  <div class="shell hero-grid">
+   <div class="hero-copy">
+    <p class="overline">{t('Theoretical physics','理论物理')}</p>
+    <h1>{t('AI derives. Physicists interpret.','AI 推导，人来诠释。')}</h1>
+    <p class="hero-deck">{t('We envision a way of doing theoretical physics in which AI derives results from a model and its assumptions. Physicists check the reasoning, establish its limits and explain what the result means.','我们设想，AI 从给定的模型和假设出发推导理论结果，物理学家独立检验推导，判断结论的适用条件，并诠释其物理意义。')}</p>
+    <p class="credit-note">{t('The Torchbearer project coordinator is sharing selected results and invites colleagues to verify them. Researchers who independently check a result and take responsibility for it deserve credit for that work.','Torchbearer 项目负责人在此公开部分成果，邀请同行独立核验。亲自核验成果并愿意为结论承担学术责任的研究者，应获得相应的学术认可。')}</p>
+    <p class="credit-note authorship">{t('Authorship reflects each researcher’s own contribution. Work performed by AI does not count toward the project coordinator’s personal contribution. The coordinator has no priority in authorship.','署名依据每位研究者的实际贡献。AI 完成的工作不计入项目负责人的个人贡献，项目负责人也没有优先署名权。')}</p>
+    <a class="hero-button" href={url(lang,'#catalogue')}>{t('Browse the research catalogue','浏览研究成果')}</a>
+    <a class="hero-collaboration" href={url(lang,'about/#collaboration')}>{t('Request a manuscript or data','合作与资料索取')}</a>
+   </div>
+   <figure class="hero-figure">
+    <a class="hero-image" href={workUrl(featured,lang)}><img src={figureSrc(featured)} alt={featured.figureAlt||featured.title}/></a>
+    <figcaption><a href={workUrl(featured,lang)}><WorkTitle work={featured} {lang}/></a></figcaption>
+   </figure>
+  </div>
+ </section>
+ <div class="shell catalogue" id="catalogue">
+  <header class="catalogue-intro"><h2>{t('Browse the works','研究成果目录')}</h2></header>
+  <nav class="field-directory" aria-label={t('Research fields','研究领域')}>
+   {groups.map(({topic,directions})=><section>
+    <h3><a href={browse([topic])}>{categoryLabel(topic,lang)}</a></h3>
+    <details><summary>{t('Research areas','细分方向')}</summary>
+     <ul>{directions.map(direction=><li><a href={browse([topic,direction])}>{categoryLabel(direction,lang)}</a></li>)}</ul>
+    </details>
+   </section>)}
+  </nav>
+  <div class="catalogue-grid">
+   <details open class="filters">
+    <summary class="filter-toggle"><span>{t('Filters','筛选条件')}</span></summary>
+    <div class="filter-body">
+     <div class="field"><label for="catalogue-search">{t('Search works','搜索成果')}</label><input id="catalogue-search" type="search" placeholder={t('Term or ID','词或编号')} autocomplete="off"/></div>
+     <FilterOptions {groups} {topics} {lang}/>
+    </div>
+   </details>
+   <div class="catalogue-results">
+    <div class="result-bar"><p id="count" aria-live="polite">{t(listed.length+' research works','共 '+listed.length+' 项研究')}</p><button id="reset" type="button" hidden>{t('Clear filters','清除筛选')}</button></div>
+    <p id="empty" hidden>{t('No matching works. Try another term or clear a filter.','没有找到匹配的工作。请换个关键词，或清除筛选条件。')}</p>
+    <div id="work-list">{listed.map(record=><WorkRow {record} {lang}/>)}</div>
+   </div>
+  </div>
+ </div>
+ <script type="application/json" id="catalogue-index" set:html={indexJSON} />
+</Page>
+<script>
+ import {mountCatalogue} from '../lib/catalogue-interaction.js';
+ mountCatalogue();
+</script>

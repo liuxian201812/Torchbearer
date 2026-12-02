@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="172" height="85" font-family="Arial, Helvetica, sans-serif" viewBox="-8.65 -6.65 171.50 85.30"><title>Critical detuning sensitivity of parametric amplifiers with an unknown phase reference</title><defs>
+    <marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L9 4.5 L0 9 Z" fill="#75889d"/>
+    </marker>
+  </defs>
+  <g id="artwork">
+      <rect x="0" y="2" width="88" height="26" rx="4" fill="#f1eafa" stroke="#74569e" stroke-width="1.3"/>
+      <rect x="0" y="44" width="88" height="26" rx="4" fill="#f1eafa" stroke="#74569e" stroke-width="1.3"/>
+      <text x="44" y="19" text-anchor="middle" font-size="11" fill="#172b43">Known phase</text>
+      <text x="44" y="61" text-anchor="middle" font-size="11" fill="#172b43">Unknown phase</text>
+      <path d="M91 15 H153 M148 11 L154 15 L148 19 M91 57 H153 M148 53 L154 57 L148 61" fill="none" stroke="#74569e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="121" y="9" text-anchor="middle" font-size="10" fill="#74569e">enhanced</text>
+      <text x="122" y="48" text-anchor="middle" font-size="10" fill="#74569e">recovered</text>
+    </g>
+    </svg>

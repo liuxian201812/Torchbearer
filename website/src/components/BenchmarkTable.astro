@@ -1,0 +1,34 @@
+---
+const { benchmark } = Astro.props;
+---
+<div class="benchmark-data">
+  <table>
+    <caption>{benchmark.caption}</caption>
+    <thead>
+      <tr>{benchmark.columns.map(column => <th scope="col">{column}</th>)}</tr>
+    </thead>
+    <tbody>
+      {benchmark.rows.map(([label, ...values]) => <tr>
+        <th scope="row">{label}</th>
+        {values.map(value => <td>{value}</td>)}
+      </tr>)}
+    </tbody>
+  </table>
+  <p>{benchmark.note}</p>
+</div>
+<style is:inline>
+  .benchmark-data { margin-block: 1.3rem 1.65rem; overflow-x: auto; }
+  .benchmark-data table { width: 100%; border-collapse: collapse; font: .96rem/1.45 var(--sans); font-variant-numeric: tabular-nums; }
+  .benchmark-data caption { text-align: start; color: var(--ink); padding-block: 0 .62rem; font-weight: 650; }
+  .benchmark-data th, .benchmark-data td { padding: .5rem .55rem; text-align: end; vertical-align: top; border-bottom: 1px solid var(--line); }
+  .benchmark-data thead th { font-size: .89rem; border-block: 1px solid var(--line); background: var(--soft); }
+  .benchmark-data th:first-child { text-align: start; }
+  .benchmark-data tbody th { font-weight: 450; }
+  .benchmark-data td { white-space: nowrap; }
+  .benchmark-data p { margin: .65rem 0 0; font-size: .94rem; color: var(--muted); }
+  @media (max-width: 530px) {
+    .benchmark-data th, .benchmark-data td { padding: .44rem .25rem; }
+    .benchmark-data table { font-size: .88rem; }
+    .benchmark-data thead th { font-size: .82rem; }
+  }
+</style>

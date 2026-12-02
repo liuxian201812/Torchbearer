@@ -1,0 +1,8 @@
+---
+import {figureSrc} from '../lib/catalogue.js';
+const {work}=Astro.props;
+---
+{(work.figurePanel || work.highlightFigure) && <figure class="paper-figure">
+  <div class="figure-mat"><img alt={work.figureAlt || work.title} src={figureSrc(work)} /></div>
+  <figcaption>{work.figureCaption || work.figureAlt || work.title}</figcaption>
+</figure>}

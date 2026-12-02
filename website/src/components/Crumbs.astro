@@ -1,0 +1,7 @@
+---
+import {url, tr, taxonomyPath, categoryLabel} from '../lib/catalogue.js';
+const {lang, trail=[], trails=[trail]} = Astro.props;
+---
+<nav class="crumbs" aria-label={tr(lang,'Field navigation','研究领域导航')}>
+ {trails.map(nodes => <div class="crumb-line"><a href={url(lang,'#catalogue')}>{tr(lang,'Catalogue','成果目录')}</a>{nodes.map((node,i)=><><span aria-hidden="true">/</span><a href={url(lang,taxonomyPath(nodes.slice(0,i+1)))}>{categoryLabel(node,lang)}</a></>)}</div>)}
+</nav>

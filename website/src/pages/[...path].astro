@@ -1,0 +1,21 @@
+---
+import Home from '../views/Home.astro';
+import About from '../views/About.astro';
+import Work from '../views/Work.astro';
+import Redirect from '../views/Redirect.astro';
+import Archive from '../views/Archive.astro';
+import { languages, pageEntries, localWork } from '../lib/catalogue.js';
+export function getStaticPaths() {
+  return pageEntries().flatMap(entry => languages.map(lang => ({
+    params:{path:((lang==='zh'?'zh/':'')+entry.path).replace(/\/$/,'') || undefined},
+    props:{...entry,lang}
+  })));
+}
+const {view,lang,path,record,records,trail,destination}=Astro.props;
+const props={lang,path,work:record && localWork(record,lang),records,trail};
+---
+{view==='home' && <Home {...props} />}
+{view==='about' && <About {...props} />}
+{view==='work' && <Work {...props} />}
+{view==='redirect' && <Redirect {lang} {path} {destination} />}
+{view==='archive' && <Archive {...props} />}

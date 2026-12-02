@@ -1,0 +1,9 @@
+---
+const { text, lang } = Astro.props;
+const parts = text.split(/(\[\d+(?:\s*,\s*\d+)*\])/g);
+---
+{parts.map(part => {
+  if (!/^\[\d/.test(part)) return part;
+  const numbers = part.slice(1, -1).split(',').map(value => value.trim());
+  return <span class="citation">[{numbers.map((n, index) => <>{index > 0 && ', '}<a href={'#ref-' + n} aria-label={lang === 'zh' ? '参考文献 ' + n : 'Reference ' + n}>{n}</a></>)}]</span>;
+})}

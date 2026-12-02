@@ -1,0 +1,8 @@
+---
+import {tr,contactEmail} from '../lib/catalogue.js';
+const {lang,workId}=Astro.props;
+const t=(en,zh)=>tr(lang,en,zh);
+const subject=workId ? 'Torchbearer · '+workId : 'Torchbearer';
+const mailto='mailto:'+contactEmail+'?subject='+encodeURIComponent(subject);
+---
+<p class="collaboration-note">{t('If you are interested in collaborating, email the project contact to request a manuscript or additional data for a particular study. Please introduce yourself or your team and describe the collaboration you have in mind.','如有合作意向，可发邮件向项目联络人索取具体研究的手稿或其他数据。请在邮件中简要介绍您或您的团队，并说明希望开展的合作。')} <a href={mailto}>{t('Email the project contact','给项目联络人发邮件')}</a></p>

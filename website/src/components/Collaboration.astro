@@ -1,0 +1,72 @@
+---
+import CollaborationNote from './CollaborationNote.astro';
+import { contactEmail, tr } from '../lib/catalogue.js';
+const { lang, workId } = Astro.props;
+const t = (en, zh) => tr(lang, en, zh);
+---
+<details class="contact-menu" id="project-contact">
+  <summary aria-label={t('Project email and copy options', '查看并复制项目邮箱')} title={t('Project email', '项目邮箱')}>
+    <svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="2.75" y="5.25" width="18.5" height="13.5" rx="2.3"/><path d="m4 7 8 6 8-6"/>
+    </svg>
+    <span class="contact-address-preview" dir="ltr">{contactEmail}</span>
+  </summary>
+  <div class="contact-popover">
+    <label for="project-email">{t('Project email', '项目邮箱')}</label>
+    <input id="project-email" type="text" readonly dir="ltr" value={contactEmail} spellcheck="false"/>
+    {workId && <p class="contact-work-note">{t('Work reference', '当前工作编号')} <bdi>{workId}</bdi></p>}
+    <CollaborationNote {lang} {workId}/>
+    <button type="button" class="copy-email" data-copy-email hidden
+      data-success={t('Email address copied.', '已复制邮箱地址。')}
+      data-failure={t('Address selected. Use your keyboard or touch menu to copy it.', '已选中地址，可用键盘或长按菜单复制。')}>
+      <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6">
+        <rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h3"/>
+      </svg>
+      {t('Copy email', '复制邮箱')}
+    </button>
+    <p class="contact-feedback" role="status" aria-live="polite"></p>
+  </div>
+</details>
+<script is:inline>
+  (() => {
+    const contact = document.querySelector('#project-contact');
+    const trigger = contact.querySelector('summary');
+    const button = contact.querySelector('[data-copy-email]');
+    const address = contact.querySelector('input');
+    const feedback = contact.querySelector('[role="status"]');
+    button.hidden = false;
+    address.addEventListener('focus', () => address.select());
+    button.addEventListener('click', async () => {
+      let copied = false;
+      if (navigator.clipboard?.writeText) {
+        try {
+          await navigator.clipboard.writeText(address.value);
+          copied = true;
+        } catch {}
+      }
+      if (!copied) {
+        address.focus();
+        address.select();
+        address.setSelectionRange(0, address.value.length);
+        try { copied = document.execCommand('copy'); } catch {}
+        if (copied) button.focus();
+      }
+      feedback.textContent = copied ? button.dataset.success : button.dataset.failure;
+    });
+    contact.addEventListener('toggle', () => {
+      if (!contact.open) feedback.textContent = '';
+    });
+    contact.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && contact.open) {
+        contact.open = false;
+        trigger.focus();
+      }
+    });
+    document.addEventListener('pointerdown', event => {
+      if (contact.open && !contact.contains(event.target)) contact.open = false;
+    });
+    document.addEventListener('focusin', event => {
+      if (contact.open && !contact.contains(event.target)) contact.open = false;
+    });
+  })();
+</script>

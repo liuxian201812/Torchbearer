@@ -1,0 +1,22 @@
+{
+  "claim/TB-C001/": "TB-W001",
+  "claim/TB-C002/": "TB-W002",
+  "claim/TB-C003/": "TB-W003",
+  "claim/TB-C004/": "TB-W004",
+  "claim/TB-C005/": "TB-W005",
+  "claim/TB-C006/": "TB-W006",
+  "claim/TB-C007/": "TB-W007",
+  "claim/TB-C008/": "TB-W008",
+  "claim/TB-C009/": "TB-W009",
+  "claim/TB-C010/": "TB-W010",
+  "claim/TB-C011/": "TB-W011",
+  "claim/TB-C012/": "TB-W012",
+  "claim/TB-C013/": "TB-W013",
+  "claim/TB-C015/": "TB-W002",
+  "claim/TB-C016/": "TB-W016",
+  "claim/TB-C017/": "TB-W017",
+  "claim/TB-C018/": "TB-W018",
+  "claim/TB-C019/": "TB-W019",
+  "work/TB-W015/": "TB-W002",
+  "work/TB-W108/": "TB-W101"
+}

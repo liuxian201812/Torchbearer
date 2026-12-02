@@ -1,0 +1,835 @@
+[
+  {
+    "id": "TB-W001",
+    "slug": "coherent-impurity-contacts",
+    "topic": "Condensed matter physics",
+    "direction": "Quantum impurity physics",
+    "title": "Symmetry-preserving hybridization of a four-component Anderson impurity through two coherent contacts",
+    "summary": "Two contacts that each favor particular impurity states can together couple all four internal states equally to a common reservoir. The resulting hybridization preserves the internal symmetry of the isolated interacting impurity.",
+    "question": "Can contacts that each favor particular impurity states preserve the full internal symmetry of the coupled device? The question can be asked directly in an interacting Anderson model, before reducing it to a low-energy Kondo Hamiltonian.",
+    "result": "Two coherent contacts connect the same four-component impurity to different positions in a common reservoir. With this pair of complementary contact matrices, a unitary change of reservoir basis makes the hybridization identical for all four components. The local interactions remain intact. If the isolated impurity has Sp(4) symmetry, the coupled model retains it at arbitrary tunnelling strength.",
+    "conditions": [
+      "The model contains one interacting four-component Anderson impurity and a common, noninteracting reservoir with degenerate internal components.",
+      "The two tunnelling matrices are V₊ = v(I₄ + A) and V₋ = v(I₄ − A). The matrix A is Hermitian and A² = a² I₄ for a scalar a."
+    ],
+    "references": [
+      {
+        "title": "Lotem et al. (2024). Relevance of anisotropy in the Kondo effect: Lessons from the symplectic case.",
+        "url": "https://doi.org/10.1103/PhysRevB.110.235122"
+      },
+      {
+        "title": "Ren, König & Tsvelik (2024). Topological quantum computation on a chiral Kondo chain.",
+        "url": "https://doi.org/10.1103/PhysRevB.109.075145"
+      }
+    ],
+    "verification": "unverified",
+    "figurePanel": "a",
+    "equation": "\\Delta(z)=\\Delta_s(z)\\mathbf{1}_4",
+    "symbols": "Δ(z) is the four-by-four hybridization matrix at complex frequency z. Δₛ(z) is the same scalar function for all four impurity states. I₄ denotes the identity in their internal space, and v sets the tunnelling amplitude.",
+    "figureAlt": "Two differently patterned contact pads connect one interacting impurity to a common reservoir.",
+    "recordVersion": "1.0",
+    "context": [
+      "A quantum impurity can acquire much of its low-temperature behavior from the electrons that screen it. In a proposed class of Kondo devices, symplectic symmetry allows the impurity and conduction electrons to form an unusual non-Fermi-liquid state. Unequal coupling to different leads can destabilize that state [1]. The sensitivity matters for proposals that use fusion channels in a chain of these impurities to encode quantum information [2].",
+      "The four internal states of an Anderson impurity need not tunnel into a reservoir with equal amplitudes. Any imbalance that survives in the hybridization can break the symmetry of the isolated impurity. We examine whether two contacts with complementary tunnelling matrices can cancel this imbalance at every energy when electrons propagate coherently between the two contact points in the same reservoir."
+    ],
+    "interpretation": [
+      "In the specified geometry the reservoir gives all four impurity components the same hybridization function at every frequency. Consequently, an energy-dependent feature in the reservoir shifts and broadens all four components equally. The cancellation holds at arbitrary tunnelling strength. If the isolated impurity has Sp(4) symmetry, coupling it to this reservoir preserves that symmetry in the full interacting model.",
+      "This gives a microscopic criterion for deciding whether contacts themselves break the symmetry needed in a proposed device. Equal linewidths at one measured energy test only part of the criterion: a state-dependent energy shift, mixing of two internal states, or a difference elsewhere in the spectrum would also matter. Once the full matrix is proportional to the identity, the impurity charge state and the reservoir spectrum can be examined separately to determine which low-energy screening regime is accessible."
+    ],
+    "zh": {
+      "title": "四分量安德森杂质中保持对称性的双接触杂化",
+      "summary": "一个接触对四个杂质态的隧穿振幅各不相同。再接入一个与它互补的接触，两个接触若通向同一电子库，就能让四个态具有完全相同的杂化函数。这个结果在强隧穿时仍成立。",
+      "context": [
+        "量子杂质与周围传导电子之间的屏蔽作用，可以决定体系在低温下呈现何种物态。在一类具有辛对称性的近藤器件中，杂质与传导电子可形成非费米液体态，而各引线与杂质的耦合强度不均足以使该态失稳[1]。已有方案提出利用这类杂质构成链，以任意子的融合通道编码量子信息[2]。器件能否保持所需对称性，因而取决于电子怎样进入和离开杂质。",
+        "在安德森杂质模型中，四个内部态与电子库之间的隧穿振幅可以不同。这种差异若保留在杂化矩阵中，就可能破坏孤立杂质的对称性。我们考察两个隧穿矩阵互补的接触点，研究它们与同一电子库发生相干隧穿时，能否在所有能量上同时抵消杂化的不均匀性。"
+      ],
+      "question": "在安德森杂质模型中，能否从接触的几何与隧穿矩阵入手，消除引线引入的各向异性？",
+      "result": "我们让一个有四个内部态的相互作用杂质，通过两个接触点耦合到同一个电子库。两个隧穿矩阵含有大小相同、符号相反的各向异性项。对电子库的态作酉变换后，杂化矩阵在每个频率上都是单位矩阵的标量倍数，杂质自身的相互作用保持原样。",
+      "interpretation": [
+        "在所研究的几何构型下，四个杂质分量在每个频率上都具有相同的杂化函数。即使电子库的谱结构使能级移动和线宽都随能量显著变化，这些变化对四个分量也完全相同。该结论适用于任意隧穿强度。若孤立杂质具有 Sp(4) 对称性，与电子库耦合后的相互作用模型也保留这一对称性。",
+        "这一结果给出了从器件模型判断接触是否破坏对称性的方法。在某个能量处观察到相同线宽，只检验了杂化矩阵的一部分；不同的能级移动、分量间的混合以及其他能量处的线宽差异，都可能使对称性降低。当整个杂化矩阵在每个频率上均正比于单位矩阵时，便能把接触引入的各向异性排除在外，进而根据杂质电荷态和电子库能谱判断低能屏蔽行为。"
+      ],
+      "conditions": [
+        "四分量安德森杂质与同一个无相互作用电子库相干耦合。电子库在每个动量上具有简并的内部态。",
+        "两个隧穿矩阵分别为 V₊ = v(I₄ + A) 和 V₋ = v(I₄ − A)。A 是厄米矩阵，满足 A² = a² I₄，其中 a 为标量。"
+      ],
+      "symbols": "z 为复频率。Δ(z) 是杂质四维内部空间中的杂化矩阵，Δₛ(z) 是四个态共有的杂化函数，I₄ 是四阶单位矩阵。v 为隧穿振幅。",
+      "figureAlt": "四态杂质通过两个隧穿振幅互补的接触点，连接到同一个电子库。",
+      "publicDetails": [
+        {
+          "heading": "能移与谱线展宽",
+          "text": "推迟杂化函数的实部给出接触引起的能移，虚部决定杂化展宽。四个态在同一能量处有相同的能移和展宽。若电子库的态密度随能量起伏，这两个量也可以随能量显著变化。"
+        },
+        {
+          "heading": "如何检查一种接触设计",
+          "text": "在每个频率上取四个对角元的平均值，再从杂化矩阵中扣除这个平均值乘以单位矩阵。模型预言余下的矩阵处处为零。这样既能发现内部态之间的混合，也能发现对角元的差异。只测平均线宽会漏掉这两种效应。"
+        }
+      ],
+      "methodsText": "比较两个接触点的隧穿矩阵，在杂质的四维内部空间中计算电子库引起的能级移动与线宽。",
+      "benchmark": {
+        "caption": "总电荷为 3 时的多体谱对照",
+        "columns": [
+          "物理量",
+          "数值"
+        ],
+        "rows": [
+          [
+            "参与比较的多体能级数",
+            "736"
+          ],
+          [
+            "参考接触参数下的最大能级差",
+            "2.35 × 10⁻¹⁴"
+          ],
+          [
+            "另外五组检验中各组最大能级差的范围",
+            "1.69 × 10⁻¹⁴ 至 2.27 × 10⁻¹⁴"
+          ]
+        ],
+        "note": "将矩阵接触哈密顿量与映射后的标量哈密顿量逐能级比较，能量均采用同一单位。参考算例保留两个热浴动量，隧穿振幅为 0.38。见附录式（S39）和图 S1(b)。"
+      }
+    },
+    "publicDetails": [
+      {
+        "heading": "Energy shifts and linewidths",
+        "text": "For the retarded hybridization, the real part describes the contact-induced energy shift and the imaginary part sets the hybridization linewidth. Both are identical across the four internal components at a given energy. They may vary strongly with energy if the reservoir has a structured spectrum."
+      },
+      {
+        "heading": "A matrix test for a proposed contact",
+        "text": "For a model of a candidate device, subtract one quarter of the trace of its hybridization matrix times the identity from the matrix itself. The claim predicts a zero residual at each frequency. This test detects unequal diagonal entries and mixing between internal states, either of which could be missed by measuring only an average linewidth."
+      }
+    ],
+    "methodsText": "We compare the two impurity–reservoir tunnelling matrices and evaluate the reservoir-induced energy shifts and linewidths in the four-dimensional impurity space.",
+    "benchmark": {
+      "caption": "Spectral agreement in the charge-three sector",
+      "columns": [
+        "Quantity",
+        "Value"
+      ],
+      "rows": [
+        [
+          "Interacting many-body levels",
+          "736"
+        ],
+        [
+          "Largest level difference, reference contacts",
+          "2.35 × 10⁻¹⁴"
+        ],
+        [
+          "Largest level differences, five further tests",
+          "1.69 × 10⁻¹⁴ to 2.27 × 10⁻¹⁴"
+        ]
+      ],
+      "note": "The calculation compares the matrix-contact Hamiltonian with its scalar image, level by level in the common energy unit. The reference uses two bath momenta and tunnelling amplitude 0.38. See Appendix, Eq. (S39) and Fig. S1(b)."
+    }
+  },
+  {
+    "id": "TB-W002",
+    "slug": "temporal-modes-for-state-recovery",
+    "topic": "Quantum science",
+    "direction": "Quantum optics",
+    "title": "Temporal-mode requirements for recovering a qubit from collective emission",
+    "summary": "How much of an emitted light field does a receiver need to recover an encoded qubit? The study answers two parts of this question: the mode count required for a pair of atoms in a cavity, and the information that remains accessible when the receiver collects only part of a pulse.",
+    "question": "A sender encodes an unknown qubit in a superposition of the vacuum and a photon pair. How many temporal modes must a receiver choose before the light arrives to recover the qubit to a prescribed accuracy, including when it is entangled with another system?",
+    "result": "For fixed finite coupling and cavity decay, the minimum mode count grows as ε to the power −1/7 in the high-accuracy limit. Eliminating the cavity before taking that limit gives an exponent of −1/3. The change persists even though the weights of any fixed number of leading modes converge in the elimination limit. Thus the leading modes alone do not determine the resources needed for increasingly accurate recovery.",
+    "conditions": [
+      "Two identical emitters are resonant with the cavity. The emitter–cavity coupling and cavity decay rate are finite, positive and held fixed as ε approaches zero.",
+      "The vacuum–two-photon qubit is released coherently and completely into the sole output channel, initially in vacuum. The receiver knows the phase and timing.",
+      "The receiver makes a fixed, input-independent passive choice of modes and decodes deterministically. The squared fidelity must reach 1 − ε for every input, including inputs entangled with a reference.",
+      "The separate three-wave-packet example compares deterministic recovery with one or two retained modes in the limit specified for that code. Its limiting fidelities refer to this encoding."
+    ],
+    "references": [
+      {
+        "title": "Mlynek et al. (2014). Observation of Dicke superradiance for two artificial atoms in a cavity with high decay rate.",
+        "url": "https://doi.org/10.1038/ncomms6186"
+      },
+      {
+        "title": "Law & Lee (2007). Dynamic photon-mode selection in Dicke superradiance.",
+        "url": "https://doi.org/10.1103/PhysRevA.75.033813"
+      }
+    ],
+    "verification": "unverified",
+    "figurePanel": "b",
+    "equation": "m_{\\mathrm{dec}}(\\varepsilon)=\\Theta(\\varepsilon^{-1/7}),\n\\qquad \\varepsilon\\to0",
+    "symbols": "ε is the allowed worst-case squared-fidelity error. m_dec(ε) is the least number of accessible modes achieving that tolerance. Θ means that upper and lower bounds have the same power of ε up to constant factors.",
+    "figureAlt": "A cavity containing two emitters has one output. A magnified view shows temporal modes of that same output and the receiver’s fixed mode selection.",
+    "recordVersion": "2.0",
+    "context": [
+      "A quantum link that transmits a superposition of vacuum and a photon pair has to preserve the relative phase of the two components. An experiment with two artificial atoms in a leaky cavity observed a coherent contribution between the vacuum and two-photon sectors of the emitted field [1]. Collective emission can populate several temporal modes even through one output channel. Earlier work showed how to select the pulse shapes that carry the largest photon populations [2].",
+      "A receiver designed around those dominant modes may collect almost all the radiated energy. The unresolved question is how many modes it needs to recover an unknown qubit at a prescribed fidelity, including its entanglement with a distant reference. We consider two resonant emitters in a cavity with a single output, and a receiver that selects its modes before emission and decodes without discarding trials. We compare the finite-cavity dynamics with the description obtained by eliminating the cavity."
+    ],
+    "interpretation": [
+      "At fixed positive emitter–cavity coupling and cavity decay rate, the minimum number of accessible temporal modes grows in proportion to the inverse seventh root of the tolerated error, up to constant factors. Eliminating the cavity before taking the high-accuracy limit gives an inverse cube root instead. For a fixed large number of accessible modes, the two predictions correspond to optimum errors of order m⁻⁷ and m⁻³, respectively.",
+      "The discrepancy can persist even when the weights in any fixed set of leading modes agree in the elimination limit. Progressively stricter fidelities probe ever weaker modes farther down the spectrum. If the field left outside the receiver carries information about which component was emitted, some coherence with the reference is lost. Thus a few accurately reproduced pulse shapes can suffice for predicting intensity while the full tail of mode weights determines the asymptotic cost of preserving a qubit. At a finite target error the prefactors and the onset of the asymptotic regime also enter the comparison."
+    ],
+    "zh": {
+      "title": "从集体辐射中恢复量子比特所需的时间模式",
+      "summary": "接收器通常只能收集辐射光场的一部分。这项工作计算了恢复两个原子发出的量子比特所需的最少时间模式数，并研究了另一个问题：即使未能收齐光子，在什么条件下还能读回编码的量子信息？",
+      "context": [
+        "用真空态与双光子态的叠加来传输量子比特，接收端必须保留两者的相对相位。在由两个人工原子和一个泄漏腔组成的实验中，出射场的真空分量与双光子分量之间已观测到相干性[1]。即使只有一个输出通道，集体辐射也可以占据多个时间模式。已有理论给出了如何选取光子占据数最大的脉冲模式[2]。",
+        "收集到绝大部分辐射能量后，接收端还可能丢失多少量子信息？我们考察两个与腔共振的发射体，要求接收端在辐射开始前选定一组时间模式，并对每次输入都执行解码。所问的是，要按给定保真度恢复任意输入量子比特，包括它与远端参考系统的纠缠，最少需要多少个模式。为此，我们比较了保留腔动力学和先消去腔自由度这两种描述。"
+      ],
+      "question": "接收器预先选定一组时间模式。如果输入量子比特事先未知，还可能与外部参考系统纠缠，要达到给定的恢复精度，至少需要多少个模式？",
+      "result": "固定发射体与腔的耦合强度和腔衰减率，让允许误差 ε 趋于零，最少模式数的渐近标度为 ε 的 −1/7 次幂。如果先绝热消去腔，再提高目标精度，同一恢复任务的标度变为 ε 的 −1/3 次幂。",
+      "interpretation": [
+        "当发射体与腔的耦合强度和腔衰减率都固定且为正时，允许误差越小，所需的最少时间模式数越多，其渐近标度为误差的负七分之一次方。若先消去腔自由度，再取高精度极限，所得标度变为误差的负三分之一次方。反过来，在可收集的模式数 m 足够大时，两种模型预言的最优误差分别按 m⁻⁷ 和 m⁻³ 衰减。",
+        "即使两种模型对前几个主要模式给出的权重十分接近，它们对高精度传输的预测也可能相差很大。保真度要求越高，权重越小的模式也会参与决定误差。只要未被收集的光场仍能区分真空与双光子这两个编码分量，量子比特与参考系统之间就会损失一部分相干性。因此，预测总光强所需的模式分辨率，与预测量子信息损失所需的分辨率可以相差很远。对于实际给定的误差容限，还需考虑标度关系的前因子及其适用范围。"
+      ],
+      "conditions": [
+        "两个相同的发射体与腔共振。取高精度极限时，发射体与腔的耦合强度及腔衰减率都取固定的有限正值。",
+        "只有一个输出通道，初态为真空。量子态完整、相干地释放到该通道，接收器已知相位和发射时刻。",
+        "接收器预先以无源方式选定模式，采用确定性解码。对每个输入，包括与参考系统纠缠的输入，平方保真度都至少为 1 − ε。",
+        "三波包例子使用另一种编码，比较一模和两模接收时的确定性解码。文中给出的两个极限保真度仅适用于该编码及其规定的渐近极限。"
+      ],
+      "symbols": "ε 表示最坏输入所允许的平方保真度误差。m_dec(ε) 是达到目标所需的最少模式数。Θ 表示在小误差极限下，上、下界具有相同的幂次。",
+      "figureAlt": "两个发射体位于同一腔内。腔的唯一输出可分解成多个时间模式，接收端只能访问选定的一组。",
+      "publicDetails": [
+        {
+          "heading": "怎样检验恢复的相干性",
+          "text": "单独制备双光子分量并计数，可以表征光源。还可以让真空和双光子分量分别与两个正交的参考态纠缠，再检验解码后的联合态。接收器即使正确还原了两个分量的概率，也可能损失它们与参考系统的相干性。这里的保真度把这种损失也计入误差，两个分量共用同一组接收模式。"
+        },
+        {
+          "heading": "丢失的是能量，还是区分逻辑态的线索？",
+          "text": "若两种逻辑输入在未接收模式中留下相同的光场，环境就无法借此区分它们，即便这些模式中确有光子。反过来，若环境留下了能区分输入的记录，接收器仅凭手中的光场便难以恢复两者之间的相干性。"
+        },
+        {
+          "heading": "多收一个模式可能改变什么？",
+          "text": "在文中分析的三波包编码及其渐近极限下，若只保留一个时间模式，即使优化确定性解码，最坏输入的参考系统保真度也趋于 1/2；保留两个模式时，该保真度可趋于 1。比较的两个数都是极限值，具体取决于编码和接收的模式。"
+        }
+      ],
+      "additionalFigureAlt": "辐射场分成接收器能够收集的模式和留在环境中的模式。",
+      "additionalFigureCaption": "接收器只能操作选定的模式。其余模式中的光可能携带区分逻辑态的信息。",
+      "methodsText": "计算跟踪量子态向共同输出光场的转移，考察接收端只能收集有限个时间模式时能保留多少编码信息，并比较保留腔动力学和绝热消去腔两种处理。",
+      "benchmark": {
+        "caption": "只保留一个时间模式的两种接收器",
+        "columns": [
+          "保留的模式",
+          "完整光子对捕获概率",
+          "最优逻辑保真度"
+        ],
+        "rows": [
+          [
+            "u",
+            "1/2",
+            "0.630225…"
+          ],
+          [
+            "[u + exp(iπ/4)v]/√2",
+            "1/4",
+            "2/3"
+          ]
+        ],
+        "note": "对激发码字，两种接收器平均都收集到一个光子。第二种接收器利用单光子记录辨认激发分支。这里采用平方保真度，并计入所有测量结果。见式（12）和图 2。"
+      }
+    },
+    "publicDetails": [
+      {
+        "heading": "An input that tests coherence",
+        "text": "A photon counter can characterize a source prepared in its two-photon branch. A more demanding input entangles the vacuum and pair branches with two orthogonal reference states. Its two branch probabilities may be recovered even when some coherence with the reference has been lost. The fidelity criterion in this work includes that loss and uses the same choice of modes for both branches."
+      },
+      {
+        "heading": "Lost energy and leaked information",
+        "text": "If two logical inputs leave the same state in the uncollected field, that field carries no record distinguishing them, even if it contains photons. When it does carry such a record, restoring coherence between the inputs becomes harder using only the field available to the receiver."
+      },
+      {
+        "heading": "When one additional mode changes the answer",
+        "text": "In the asymptotic regime of the three-wave-packet code example, the best deterministic decoder with a single retained temporal mode has worst-case reference fidelity tending to 1/2. With two retained modes, that fidelity can tend to 1. These are limiting values for the specified code and optical access."
+      }
+    ],
+    "additionalFigureSrc": "figures/highlight-TB-W015.svg",
+    "additionalFigureAlt": "Collected and discarded light illustrate the division of access between receiver and environment.",
+    "additionalFigureCaption": "The receiver has access to selected modes. Light in the remaining modes can carry information about the encoded state.",
+    "methodsText": "The calculation follows emission into a common output field and asks how well a receiver restricted to a fixed number of temporal modes preserves an encoded state. It compares the finite-cavity dynamics with an adiabatically eliminated cavity.",
+    "benchmark": {
+      "caption": "Two receivers retaining one temporal mode",
+      "columns": [
+        "Retained mode",
+        "Intact-pair probability",
+        "Optimal logical fidelity"
+      ],
+      "rows": [
+        [
+          "u",
+          "1/2",
+          "0.630225…"
+        ],
+        [
+          "[u + exp(iπ/4)v]/√2",
+          "1/4",
+          "2/3"
+        ]
+      ],
+      "note": "On the excited codeword, both receivers collect one photon on average. The second receiver uses single-photon outcomes to identify that branch. Fidelities are squared and include every outcome. See Eq. (12) and Fig. 2."
+    }
+  },
+  {
+    "id": "TB-W003",
+    "slug": "thermal-entanglement-in-three-dimensions",
+    "topic": "Quantum science",
+    "direction": "Quantum many-body entanglement",
+    "title": "Stability of thermal long-range entanglement in the three-dimensional fermionic toric code",
+    "summary": "Weak finite-range interactions can break symmetries of the three-dimensional fermionic toric code while preserving its thermal long-range entanglement. Over a finite temperature interval, even a classical mixture of local circuits whose depth and gate range grow as fixed powers of the logarithm of system size has vanishing fidelity with the equilibrium state in the large-system limit.",
+    "question": "Does the thermal long-range entanglement found in the exactly solvable three-dimensional fermionic toric code persist when generic weak local interactions are added, including terms that break its exact symmetries?",
+    "result": "In a strictly positive interval of temperatures, the maximum squared fidelity between the perturbed Gibbs state and any mixture of states prepared by local circuits of polylogarithmic depth and gate range decays faster than every inverse power of system size. One bound on the local perturbation strength applies throughout the interval, independently of system size. This identifies an open region of Hamiltonians with thermal long-range entanglement.",
+    "conditions": [
+      "Qubits occupy lattice links in the three-dimensional fermionic toric code. The Hamiltonian is H_L(g) = H₀,L + gV_L, where H₀,L is the unperturbed Hamiltonian.",
+      "The perturbation has finite range and sufficiently weak bounded local strength. Symmetry-breaking terms are allowed.",
+      "For each fixed k, the comparison states are mixtures of states obtained from product states by local qubit circuits with depth and gate diameter both at most (log L)ᵏ."
+    ],
+    "references": [
+      {
+        "title": "Zhou et al. (2025). Finite-temperature quantum topological order in three dimensions.",
+        "url": "https://doi.org/10.1103/n9sq-8cxw"
+      }
+    ],
+    "verification": "unverified",
+    "figurePanel": "c",
+    "equation": "\\sup_{\\sigma\\in\\mathcal S_k(L)}\n F(\\rho_{\\beta,g,L},\\sigma)=O(L^{-\\infty})",
+    "symbols": "L is the linear size. ρ is the Gibbs state at inverse temperature β and perturbation strength g. F is squared Uhlmann fidelity. The supremum ranges over the comparison states in Sₖ(L). O(L⁻∞) means faster decay than L⁻ᵖ for every fixed p > 0.",
+    "figureAlt": "Qubits lie on links of a cubic lattice. Shaded patches and a magnified set of neighboring links show the finite spatial support of local Hamiltonian terms.",
+    "recordVersion": "1.0",
+    "context": [
+      "A thermal state is a mixture, so correlations extending across a sample need not by themselves certify entanglement. One way to test for long-range quantum entanglement is to permit a classical mixture of short local preparations and ask how well its output approximates the equilibrium state. Zhou and coauthors found long-range entanglement at nonzero temperature in the three-dimensional fermionic toric code, an exactly solvable spin model with emergent pointlike fermions [1].",
+      "Exact solvability leaves a physical question open. In a material or an analog simulator, weak additional interactions can occur near every lattice link and can break an exact symmetry of the solvable Hamiltonian. Does the entanglement persist over an interval of nonzero temperatures when the same perturbation is kept as the lattice grows? We address this by bounding the fidelity of the perturbed thermal state with mixtures prepared by local circuits."
+    ],
+    "interpretation": [
+      "Throughout a finite interval of positive temperatures, sufficiently weak finite-range perturbations leave the Gibbs state separated from this entire preparation class. For every fixed power of log L, circuits whose depth and gate range are both bounded by that power have vanishing overlap with the thermal state as the linear size L grows: even the best squared fidelity decreases faster than every inverse power of L. Classical randomization among the allowed circuits is included.",
+      "The temperature interval and the allowed local perturbation strength can be chosen independently of lattice size. A perturbation may therefore act near every link, even when the total number of perturbed terms grows with the volume. One can fix a temperature and a local interaction strength first, then increase the sample size while retaining the obstruction to preparation. This identifies a neighborhood of Hamiltonians with thermal long-range entanglement and makes precise the sense in which the property survives imperfections of the solvable model."
+    ],
+    "zh": {
+      "title": "三维费米子环面码中热态长程纠缠的稳定性",
+      "summary": "在三维费米子环面码中，弱的有限程相互作用可以破坏原模型的对称性，而低温热态仍保有长程纠缠。在一段有限温度区间内，即使让局域电路的深度和量子门的作用范围随系统尺寸的对数按固定次幂增长，这些电路所制备状态的任意经典混合与平衡态的保真度仍随系统增大而趋于零。",
+      "context": [
+        "热平衡态是混合态，横跨样品的关联可能含有经典涨落的贡献。判断其中是否还存在长程量子纠缠，一种办法是允许用经典随机数选择不同的局域制备电路，考察这些电路输出的混合态最接近热态能到什么程度。Zhou 等人已在三维费米子环面码中发现非零温度下的长程纠缠。这个可精确求解的自旋模型具有涌现的点状费米子激发[1]。",
+        "若在每条晶格边附近都加入一个弱相互作用，精确可解性及模型原有的对称性都可能消失。即使每个有限尺寸样品都能容忍一定扰动，也仍需知道这种容限会不会随样品长大而趋于零。我们考察一段严格高于零的温度区间，在保持局域扰动强度不变时增大晶格尺寸，并估计局域电路混合态与受扰热态之间的最大保真度。"
+      ],
+      "question": "给晶格加上有限程的弱相互作用后，低温吉布斯态还能与浅层局域电路制备的所有态保持多大差别？",
+      "result": "我们以平方保真度比较微扰后的吉布斯态和电路制备的态。允许电路深度及每个量子门的作用直径都按晶格边长的对数幂增长，也允许对不同电路的输出作概率混合。即使选取最接近吉布斯态的混合态，保真度仍比晶格边长的任何固定负幂都更快地趋于零。",
+      "interpretation": [
+        "在这段温度区间内，只要有限程扰动的局域强度足够小，所得吉布斯态就始终难以用局域电路制备。设 L 为晶格的线性尺寸，即使电路深度和每个量子门的作用范围都允许按 log L 的任意固定次幂增长，全部这类电路输出的任意经典混合与目标热态之间的最大平方保真度，仍比 L 的任意负幂更快地趋于零。",
+        "这里的温度区间和允许的扰动强度可统一选取，与系统尺寸无关。受到扰动的晶格边数可以随体积增加，只需每一处的相互作用足够弱。因而可以先固定温度和一组局域相互作用，再逐步增大样品，制备热态的困难仍然存在。这将精确可解点上的长程纠缠推广到其周围一片哈密顿量参数区域，其中也包括破坏原有对称性的扰动。"
+      ],
+      "conditions": [
+        "量子比特分布在三维晶格的边上。哈密顿量写为 H_L(g) = H₀,L + gV_L，其中 H₀,L 表示未扰动的费米子环面码。",
+        "温度处在给定的正温区间内。微扰的作用范围有限，局域强度有界且足够小，可以破坏未扰动模型的对称性。",
+        "比较态从乘积态出发制备。对任意固定的 k，电路深度和门的作用直径均不超过 (log L)ᵏ。不同电路的输出可按任意概率混合。"
+      ],
+      "symbols": "L 是晶格的线性尺寸，ρ 是逆温度 β、微扰强度 g 下的吉布斯态。F 是平方 Uhlmann 保真度。上确界取遍规定电路可制备的全部混合态。O(L⁻∞) 表示对每个固定的正数 p，保真度都比 L⁻ᵖ 更快地趋于零。",
+      "figureAlt": "量子比特位于立方晶格的边上。放大图标出一个局域微扰能够同时作用的相邻晶格边。",
+      "publicDetails": [
+        {
+          "heading": "比较对象能用多强的电路？",
+          "text": "比较对象可以随着晶格变大而使用更多资源。例如，可以让电路深度和门的作用直径都增长到晶格边长对数的平方。制备时还可以按经典概率选用不同电路。只要对数的幂次在增大晶格时保持固定，这些办法都在保真度上界所覆盖的范围内。"
+        },
+        {
+          "heading": "为什么要把微扰强度固定下来？",
+          "text": "假设每种尺寸的晶格都能承受一点微扰，但晶格每扩大一次，可承受的强度就减半。这样的有限尺寸结果仍可能只在热力学极限的可解点上成立。本工作的次序是先在给定温区中选定温度，再选定一个非零、足够小的局域微扰，随后在相同的物理参数下增大晶格。"
+        }
+      ],
+      "methodsText": "用平方保真度衡量热态与局域电路可制备态的混合之间的接近程度，考察晶格增大时温度、局域微扰强度和电路规模对界限的影响。",
+      "benchmark": {
+        "caption": "3 × 2 × 2 个顶点的盒中格点通量回路",
+        "columns": [
+          "计数对象",
+          "数目"
+        ],
+        "rows": [
+          [
+            "整个循环空间中的回路",
+            "512"
+          ],
+          [
+            "含四度交点的回路",
+            "188"
+          ],
+          [
+            "具有多个连通分量的回路",
+            "98"
+          ],
+          [
+            "逐一核对填充边界的连通分量",
+            "614"
+          ]
+        ],
+        "note": "含四度交点与具有多个连通分量的两类回路可以重叠。逐分量填充和整回路填充均复现了指定的边界。该有限尺寸枚举检验了有限温证明所用的填充构造。见附录第 X.B.4 节。"
+      }
+    },
+    "publicDetails": [
+      {
+        "heading": "Which operations are allowed in the comparison?",
+        "text": "A circuit of constant depth is just one candidate. The comparison also allows, for example, circuits whose depth and gate diameter grow as the square of the logarithm of the lattice size, as well as a classical lottery over their outputs. The exponent defining the circuit class is fixed while the lattice grows. The result therefore constrains preparations that gain both time and spatial reach with increasing system size."
+      },
+      {
+        "heading": "Why the two bounds must be uniform",
+        "text": "Suppose a finite-lattice calculation found a nonzero perturbation tolerance at every size, but the tolerance halved each time the lattice was enlarged. That observation would still be compatible with stability only at the solvable point in the infinite system. Here a fixed nonzero local perturbation and a fixed temperature in the stated interval can be chosen first. The lattice can then grow at those same physical parameters."
+      }
+    ],
+    "methodsText": "Squared fidelity measures the overlap of the thermal state with mixtures of states generated by local circuits. The bounds track temperature, the strength of local perturbations and circuit size as the lattice grows.",
+    "benchmark": {
+      "caption": "Flux cycles in a box with 3 × 2 × 2 vertices",
+      "columns": [
+        "Counted object",
+        "Count"
+      ],
+      "rows": [
+        [
+          "Cycles in the full cycle space",
+          "512"
+        ],
+        [
+          "Cycles with a degree-four intersection",
+          "188"
+        ],
+        [
+          "Cycles with multiple connected components",
+          "98"
+        ],
+        [
+          "Individual component fillings checked",
+          "614"
+        ]
+      ],
+      "note": "The intersection and multicomponent counts can overlap. Every component filling and every full-cycle filling reproduced its prescribed boundary. This finite check tests the construction used in the thermal argument. See Appendix, Sec. X.B.4."
+    }
+  },
+  {
+    "id": "TB-W004",
+    "slug": "bound-states-in-two-fusion-channels",
+    "topic": "Quantum science",
+    "direction": "Waveguide quantum electrodynamics",
+    "title": "Fusion-channel splitting of bound states in the continuum in a four-contact waveguide",
+    "summary": "A four-contact model supports a bound state in the continuum in each of two fusion channels. Both radiative linewidths vanish at the same setting, while the two mode frequencies remain distinct.",
+    "question": "Can interference prevent radiation in two fusion channels at the same control setting, yet leave the channels at different frequencies? That combination would let a channel label enter the spectrum even when both modes are dark.",
+    "result": "The two nodes couple to one waveguide at four interleaved contacts. For the selected exchange branch, outgoing waves cancel in both channels at a delay set by the channel overlaps and harmonic separation, with the common bare frequency tuned self-consistently. The field is confined between the outer contacts. The difference in dressed frequencies is proportional to the difference between the two channel overlaps.",
+    "conditions": [
+      "The result concerns a projected linear model with a shared waveguide and finite propagation time between adjacent contacts.",
+      "The normalized channel overlaps are c₀ = qλ₁ and c₂ = qλτ, with c₀ > c₂. The two dark harmonics belong to the selected exchange branch and differ by a positive integer m.",
+      "The delay and common bare frequency must satisfy the two bound-state conditions together."
+    ],
+    "references": [
+      {
+        "title": "Ren, König & Tsvelik (2024). Topological quantum computation on a chiral Kondo chain.",
+        "url": "https://doi.org/10.1103/PhysRevB.109.075145"
+      },
+      {
+        "title": "Guo et al. (2020). Oscillating bound states for a giant atom.",
+        "url": "https://doi.org/10.1103/PhysRevResearch.2.043014"
+      }
+    ],
+    "verification": "unverified",
+    "figurePanel": "d",
+    "equation": "\\gamma\\tau_d=\\frac{m\\pi}{q(1-\\lambda_\\tau)},\\qquad \\Delta\\omega\\,\\tau_d=m\\pi",
+    "symbols": "The Fibonacci channels have coefficients λ₁ = 1 and λτ = (√5 − 3)/2. Their frequency splitting is Δω = q(1 − λτ)γ, where q is the boundary coherence and γ is the coupling rate at one contact. At a commensurate travel time τd, both radiative linewidths vanish. Odd m assigns the channels opposite receiver parities.",
+    "figureAlt": "Two nodes A and B couple at four alternating positions along a shared waveguide. The sketch shows the confined field and cancellation of outgoing waves.",
+    "recordVersion": "1.0",
+    "context": [
+      "When two non-Abelian anyons fuse, their total topological charge can take several values. Distinguishing these outcomes is a readout problem in quantum computing. Ren and coauthors proposed probing the fusion channel of a chiral Kondo chain through a finite-frequency conductance measurement [1]. A different ingredient comes from waveguide quantum electrodynamics: waves emitted by an extended emitter at separated contacts can interfere, creating several bound modes at energies where the waveguide supports propagating waves [2].",
+      "A dark mode can store an excitation, but interpreting its frequency as a channel label requires more than suppressing radiation in one channel at a time. We ask whether both channels can have zero radiative linewidth at a single setting of the device and still have different frequencies. The projected model has two nodes coupled to the same waveguide at four alternating contacts, with a finite travel time between neighboring contacts."
+    ],
+    "interpretation": [
+      "For a selected exchange branch, the common delay and bare frequency can be tuned so that the outgoing waves vanish in both fusion channels. The two bound fields are confined between the outer contacts. Their dressed frequencies nevertheless differ by the single-contact coupling rate times the difference in channel overlaps. Consequently the same external settings give two distinct mode energies at zero radiative linewidth.",
+      "The model ties the separation of the two spectral lines to a second physical scale. Their angular-frequency difference multiplied by the travel time between neighboring contacts is an integer multiple of π. On a fixed harmonic branch, making the channel overlaps closer together reduces the splitting and increases the delay needed for cancellation. The frequency difference and the two linewidths therefore offer independent quantities with which to identify the predicted modes. Coupling these bound modes to a practical readout would require a specification of the probe."
+    ],
+    "zh": {
+      "title": "四接触点波导中连续谱束缚态的融合通道劈裂",
+      "summary": "两个融合通道耦合到同一条波导。四个耦合点的出射波可以在两个通道中各自相消，使两个模式都没有辐射线宽，同时保留非零频差。",
+      "context": [
+        "两个非阿贝尔任意子融合时，其总拓扑荷可以有多种取值。如何区分这些融合结果，是拓扑量子计算中的读出问题。Ren 等人提出，可用有限频率电导探测手性近藤链中的融合通道[1]。另一方面，波导量子电动力学研究表明，空间上分离的多个接触点发出的波能够相互干涉，使同一发射体在波导传播频带内支持多个束缚模式[2]。",
+        "若要用模式频率区分两个融合通道，需要在同一组器件参数下比较它们。如果必须逐个通道重新调谐，频率差就同时含有外部调节的影响。我们考虑两个节点通过四个交替排列的接触点耦合到同一波导，保留相邻接触点间的传播时间，研究能否在同一裸频率和同一延时下同时消除两个通道的辐射，又使其模式频率可区分。"
+      ],
+      "question": "如果两个通道必须使用同一个裸频率和同一段传播延迟，能否同时抑制辐射衰减，又让它们在频谱上保持可区分？",
+      "result": "在投影后的线性四点耦合模型中，我们找到一组共同的裸频率和传播延迟。选定交换对称性分支后，通道 0 和通道 2 的辐射线宽都为零。两者的角频率差等于单点耦合率乘以两个通道重叠系数之差。",
+      "interpretation": [
+        "在选定的交换分支上，可以找到一组共同的延时和裸频率，使两个融合通道的出射波均相消，束缚态的场局限在两端接触点之间。两个通道的辐射线宽同时为零，但它们与波导耦合后的本征频率仍有差别。这个劈裂等于单接触点的耦合速率乘以两个通道重叠系数之差。",
+        "模式劈裂还与几何延时直接相关。两模的角频率差与相邻接触点间传播时间的乘积，等于 π 的整数倍。在给定的谐波分支上，两个通道的重叠系数越接近，频率劈裂越小，同时实现辐射相消所需的延时越长。因而在辨认这两个束缚模式时，可以分别考察频率差和各自的辐射线宽。若要通过外部探针读出融合通道，还需具体给出探针与束缚态的耦合。"
+      ],
+      "conditions": [
+        "采用投影后的线性波导模型，两个通道共用同一波导，相邻耦合点之间的传播时间有限。",
+        "归一化通道重叠系数为 c₀ = qλ₁ 和 c₂ = qλτ，满足 c₀ > c₂。两个暗态位于指定的交换对称性分支，谐波序号相差正整数 m。",
+        "两个通道共享同一裸频率和传播延迟，这组参数需同时满足两条束缚态条件。"
+      ],
+      "symbols": "两个 Fibonacci 融合通道的系数为 λ₁ = 1 和 λτ = (√5 − 3)/2。其角频率劈裂为 Δω = q(1 − λτ)γ，其中 q 为边界相干度，γ 为单个接触点的耦合率。当相邻接触点之间的传播时间 τd 满足上式时，两个通道的辐射线宽同时为零。m 为奇数时，两通道对应相反的接收端宇称。",
+      "figureAlt": "A、B 两个节点在同一波导的四个位置交替耦合。各点向外发出的波相消，耦合区域内部仍留有束缚场。",
+      "publicDetails": [
+        {
+          "heading": "改变两个谐波的序号差",
+          "text": "固定两个重叠系数和单点耦合率，比较两组允许的暗态谐波。由公式可见，若谐波序号差 m 增大一倍，共同调谐所需的传播时间也增大一倍，而模式频差不变。每组谐波都须采用满足自身束缚态条件的裸频率。"
+        }
+      ],
+      "methodsText": "计算保留波导四个耦合点之间的传播延迟。在相同的裸频率和延迟下，分别求出两个融合通道的出射场及相应模式的能量。",
+      "benchmark": {
+        "caption": "两个暗谐波调谐点的接收器装载概率",
+        "columns": [
+          "谐波间隔 m",
+          "调谐值 γτ",
+          "匹配宇称 Z",
+          "单节点 Z/2"
+        ],
+        "rows": [
+          [
+            "1",
+            "3.03104",
+            "0.141601",
+            "0.070801"
+          ],
+          [
+            "2",
+            "6.06207",
+            "0.076195",
+            "0.038098"
+          ]
+        ],
+        "note": "宽带模型取边界相干度 q = 3/4，在表列延迟处两个融合通道的辐射线宽均为零。极点留数 Z = 1/(1 + 2γτ) 给出宇称匹配的接收态装载束缚态的概率。τ 为相邻接触点之间的传播时间。见式（8）至（10）。"
+      }
+    },
+    "publicDetails": [
+      {
+        "heading": "Changing the harmonic separation",
+        "text": "Keeping the overlaps and the single-contact rate fixed, the formula permits a useful comparison between branches with different allowed harmonic separations. Doubling m doubles the required propagation time, while the predicted frequency difference stays fixed. Each comparison uses the bare frequency selected for that pair of dark harmonics."
+      }
+    ],
+    "methodsText": "The calculation retains the propagation delays between four waveguide contacts. In each fusion channel it evaluates the outgoing field and the energy of the corresponding mode at the same bare frequency and delay.",
+    "benchmark": {
+      "caption": "Receiver loading at two exact dark-harmonic tunings",
+      "columns": [
+        "Harmonic spacing m",
+        "γτ at tuning",
+        "Matched parity, Z",
+        "Single node, Z/2"
+      ],
+      "rows": [
+        [
+          "1",
+          "3.03104",
+          "0.141601",
+          "0.070801"
+        ],
+        [
+          "2",
+          "6.06207",
+          "0.076195",
+          "0.038098"
+        ]
+      ],
+      "note": "For boundary coherence q = 3/4 in the wide-band model, both radiative linewidths vanish at the tuned delays. The pole residue Z = 1/(1 + 2γτ) gives the loading probability for matched receiver parity. Here τ is the travel time between adjacent contacts. See Eqs. (8)–(10)."
+    }
+  },
+  {
+    "id": "TB-W005",
+    "slug": "quantum-triggered-neutrino-flavor-conversion",
+    "topic": "Particle physics",
+    "direction": "Neutrino flavor evolution",
+    "title": "A finite-time bound on quantum-seeded fast neutrino flavor conversion in a two-cone model",
+    "summary": "For neutrinos moving within two opposed narrow cones, the total flavor conversion seeded by quantum fluctuations has a finite-time upper bound. The bound gives a sufficient initial coherent seed strength for comparison.",
+    "question": "A flavor instability can amplify both quantum fluctuations and a small coherent perturbation of the neutrino field. During early amplification, how large must an initial coherent seed be to outweigh the total conversion that fluctuations could produce across the unstable wavevectors?",
+    "result": "For a pair of uniformly occupied transverse-velocity disks, the study identifies the complete unstable wavevector band and bounds the quantum-triggered population there. The count includes all angular modes and the population redistributed by free streaming. If the initial per-cone fraction f₀ in a coherent displacement of the fastest-growing mode is much larger than D_𝒰/(4n), that displacement dominates the quantum contribution from this band throughout early amplification.",
+    "conditions": [
+      "The two initially flavor-polarized neutrino populations are prepared independently. Their velocities occupy opposed narrow cones with uniform transverse-velocity disks.",
+      "The calculation uses the quadratic small-angle model in its early-time regime, with ℏ = c = 1.",
+      "The converted fraction is restricted to the complete unstable spatial wavevector band and is summed over its angular modes."
+    ],
+    "references": [
+      {
+        "title": "Wu & Tamborra (2017). Fast neutrino conversions: Ubiquitous in compact binary merger remnants.",
+        "url": "https://doi.org/10.1103/PhysRevD.95.103007"
+      },
+      {
+        "title": "Fiorillo & Raffelt (2025). Collective flavor conversions are interactions of neutrinos with quantized flavor waves.",
+        "url": "https://doi.org/10.1103/PhysRevLett.134.211003"
+      }
+    ],
+    "verification": "unverified",
+    "figurePanel": "e",
+    "equation": "\\begin{aligned}\nf_{\\mathrm{q},\\mathcal U}(t)&\\leq\n\\frac{D_{\\mathcal U}}{n}\\sinh^2(\\kappa t),\\\\\nD_{\\mathcal U}&=\\frac{3\\kappa^3}{2\\pi^2\\delta^2}.\n\\end{aligned}",
+    "symbols": "t is time, κ is the maximum linear growth rate, n is the density per cone and δ is the transverse-velocity disk radius. D_𝒰 counts unstable spatial pair blocks per unit volume. The subscript q,𝒰 denotes conversion seeded by quantum fluctuations in that unstable band.",
+    "figureAlt": "Two angular cones share an origin in velocity space and point in opposite directions. Their end disks represent the uniformly occupied transverse velocities.",
+    "recordVersion": "1.0",
+    "context": [
+      "In dense neutrino gases, coherent forward scattering couples the flavor evolution of neutrinos travelling in different directions. For suitable angular distributions, small flavor perturbations can grow rapidly. Calculations of the neutrino fields above compact-merger accretion disks identify conditions for such fast conversion [1]. A coherent initial disturbance can seed this instability. So can the spontaneous emission of flavor-wave quanta, whose subsequent stimulated emission amplifies the disturbance [2].",
+      "A growth rate gives the amplification of a particular disturbance. To compare two possible seeds one also needs the total population that quantum fluctuations can generate across the unstable wavevectors by a given time. We consider two opposed narrow cones with a uniform distribution of transverse velocities in each. For this geometry we determine the complete unstable wavevector band and compare its quantum contribution with a coherent seed placed in the fastest-growing mode."
+    ],
+    "interpretation": [
+      "During early amplification the fraction converted by quantum fluctuations in the unstable band is bounded by a time-dependent envelope. Its temporal growth is set by the maximum growth rate, while its prefactor counts the unstable spatial mode pairs per unit volume relative to the neutrino density in each cone. The count includes all angular modes within the band, including population redistributed among them by free streaming.",
+      "The distinction matters when comparing seeds. Two cones can have the same maximum growth rate but different numbers of unstable modes. At fixed growth rate and neutrino density, halving the transverse-velocity radius multiplies the prefactor by four. The resulting upper bound yields a sufficient coherent seed fraction for the fastest mode to dominate the entire unstable band during early amplification. For a smaller seed, its relative weight requires the actual mode populations. The estimate applies before nonlinear saturation in the stipulated angular distribution."
+    ],
+    "zh": {
+      "title": "双锥模型中量子涨落所触发的中微子快速味转换的有限时间上界",
+      "summary": "两束初始味极化的中微子迎面传播。不稳定性能够放大量子涨落，也能放大初态中微弱的相干扰动。我们给出量子涨落在整个不稳定波矢区内所能引起的转换比例上界，并据此估算相干扰动何时占主导。",
+      "context": [
+        "在致密中微子气体中，相干前向散射使沿不同方向传播的中微子的味演化相互耦合。当中微子具有适当的角分布时，微小的味扰动可以迅速放大。致密天体并合后吸积盘上方的中微子场计算已给出这种快速味转换的条件[1]。进入不稳定区后，初始相干扰动可以被放大；即使没有这种扰动，味波量子的自发发射也能提供初始涨落，随后由受激发射将其放大[2]。",
+        "给定某个不稳定模的增长率，还不足以比较这两类初始扰动。相干扰动可以集中于增长最快的模式，量子涨落却会在一整段不稳定波矢中积累。我们考虑两束方向相反、张角很小的中微子，每束的横向速度均匀分布在一个圆盘内。对这个模型，我们求出完整的不稳定波矢区域，并比较有限时间内整个区域中由量子涨落产生的味转换与最快模中相干扰动产生的味转换。"
+      ],
+      "question": "初态中最快增长模式的相干扰动要有多大，才能在早期放大阶段始终超过量子涨落在整个不稳定波矢区内引起的转换？",
+      "result": "在横向速度均匀分布于圆盘的双锥模型中，我们确定了完整的不稳定波矢区，并对区内所有传播方向的粒子求和。量子涨落引起的转换比例，以增长因子 sinh²(κt) 乘以不稳定模式数密度与中微子数密度之比为上界。若最快增长模式的相干扰动在每束中微子里对应的初始转换比例远大于这个密度比的四分之一，则该扰动在早期放大阶段占主导。",
+      "interpretation": [
+        "在放大初期，量子涨落在不稳定波矢区间内引起的总味转换比例受一个随时间增长的上界约束。上界的时间尺度由最大增长率决定，其前因子则取决于单位体积内不稳定空间模对的数目与每束中微子数密度之比。这里计入了该波矢区域内所有角向模式，以及自由传播引起的模式间粒子数重新分布。",
+        "由此可以看出，最大增长率相同的两组中微子束，其量子涨落贡献仍可能不同。在增长率和中微子密度给定时，若横向速度圆盘的半径减半，上界的前因子会增大为四倍。利用这个上界，可以给出一项充分条件，判断最快模中的相干扰动何时足以超过整个不稳定波矢区域的量子涨落贡献。相干种子更弱时，两者的大小关系需由实际模式占据数决定。这个判断适用于上述角分布进入非线性饱和之前的阶段。"
+      ],
+      "conditions": [
+        "两束中微子独立制备，初始均为味极化态。两束粒子的速度分别限于方向相反的两个窄锥，各自的横向速度在圆盘内均匀分布。",
+        "使用小角度二次模型，考察早期放大阶段，取自然单位 ℏ = c = 1。",
+        "空间波矢取遍整个不稳定区。对每个波矢都计入全部角向模式，包括自由传播使角向占据重新分布后的贡献。"
+      ],
+      "symbols": "n 是每束中微子的数密度，δ 是横向速度圆盘的半径，κ 是最大的线性增长率，t 是时间。D_U 表示不稳定波矢区内单位体积所含的空间配对模式数。f 是该区内由量子涨落触发的转换比例。",
+      "figureAlt": "速度空间中，两束中微子沿方向相反的窄锥传播。锥端的圆盘表示横向速度的均匀分布。",
+      "publicDetails": [
+        {
+          "heading": "放大刚开始时应比较什么量？",
+          "text": "当 t 远小于 1/κ 时，展开上界中的双曲正弦，首项为 (D_U/n)κ²t²。这里约束的是截至 t 时刻已经发生转换的粒子比例。在独立计算中，可以取相同的波矢范围，对全部传播方向求和，直接比较这个累积比例。"
+        },
+        {
+          "heading": "怎样理解相干种子的判据？",
+          "text": "D_U 是模式数密度，n 是粒子数密度，两者之比没有量纲。判据的一边是一个特定增长模式中的相干扰动，另一边则计入了整个不稳定波矢区的量子贡献。若初始相干扰动低于这一充分条件，要判断哪一项更大，就需要进一步计算实际的模式占据。"
+        }
+      ],
+      "methodsText": "对两束相向传播的中微子味演化作线性化，确定不稳定波矢的范围，再对整个不稳定带内量子涨落的贡献求和。",
+      "benchmark": {
+        "caption": "两个能量壳层内的相干增长与真空涨落上界",
+        "columns": [
+          "制备参数或可观测量",
+          "15–30 MeV",
+          "9–24 MeV"
+        ],
+        "rows": [
+          [
+            "横向速度圆盘半径 δ",
+            "0.20",
+            "0.13"
+          ],
+          [
+            "初始相干旋转角 θ（rad）",
+            "10⁻¹⁰",
+            "3 × 10⁻¹¹"
+          ],
+          [
+            "目标转换比例",
+            "10⁻³",
+            "2 × 10⁻⁴"
+          ],
+          [
+            "相干增长达到目标的时间（ps）",
+            "107.61",
+            "1,076.31"
+          ],
+          [
+            "同一时刻真空涨落引发转换的上界",
+            "1.926 × 10⁻¹³",
+            "1.053 × 10⁻¹⁴"
+          ],
+          [
+            "真空涨落达到目标的必要时间（ps）",
+            "≥ 167.0",
+            "≥ 1,692.6"
+          ]
+        ],
+        "note": "相干种子与最快增长模匹配。真空上界对近轴双锥二次模型内所有不稳定模式求和。最后一行为单靠真空涨落达到目标所需时间的下界。数据见 reproduced_cases.csv。"
+      }
+    },
+    "publicDetails": [
+      {
+        "heading": "The start of amplification",
+        "text": "At times short compared with 1/κ, the upper envelope grows quadratically in time, with leading coefficient (D_U/n)κ². The expression bounds a converted fraction accumulated by time t. It can therefore be compared directly with an early-time population computed in another treatment, provided the angular modes and unstable spatial band are counted in the same way."
+      },
+      {
+        "heading": "How to read the seed criterion",
+        "text": "Both D_U and n count objects per unit volume, so their ratio is dimensionless. The sufficient seed condition compares a population fraction in a particular growing mode with a bound summed over an entire band. A smaller initial seed leaves its relative importance undecided by this bound; determining the competition in that case requires the actual mode populations."
+      }
+    ],
+    "methodsText": "The analysis linearizes the flavor dynamics for two opposed beams, identifies the unstable wavevectors and sums the contributions of quantum fluctuations across this band.",
+    "benchmark": {
+      "caption": "Coherent growth and the vacuum bound in two energy shells",
+      "columns": [
+        "Preparation or observable",
+        "15–30 MeV",
+        "9–24 MeV"
+      ],
+      "rows": [
+        [
+          "Disk radius δ",
+          "0.20",
+          "0.13"
+        ],
+        [
+          "Initial coherent rotation θ (rad)",
+          "10⁻¹⁰",
+          "3 × 10⁻¹¹"
+        ],
+        [
+          "Target converted fraction",
+          "10⁻³",
+          "2 × 10⁻⁴"
+        ],
+        [
+          "Coherent time to target (ps)",
+          "107.61",
+          "1,076.31"
+        ],
+        [
+          "Vacuum upper bound at that time",
+          "1.926 × 10⁻¹³",
+          "1.053 × 10⁻¹⁴"
+        ],
+        [
+          "Necessary vacuum time to target (ps)",
+          "≥ 167.0",
+          "≥ 1,692.6"
+        ]
+      ],
+      "note": "The seed is matched to the fastest growing mode. The vacuum bound sums the unstable modes in the quadratic, paraxial two-cone model. The last row is a lower bound on the time needed to attain the target by vacuum growth. See reproduced_cases.csv."
+    }
+  },
+  {
+    "id": "TB-W006",
+    "slug": "thermal-hall-jumps-in-gapless-superconductors",
+    "topic": "Condensed matter physics",
+    "direction": "Topological superconductivity",
+    "title": "Quantized thermal Hall jumps in gapless superconductors",
+    "summary": "A clean two-dimensional superconductor can retain remote zero-energy pockets across a band inversion and still exhibit a jump of one Majorana quantum between two noninteger thermal Hall responses.",
+    "question": "In a gapless two-dimensional superconductor, occupied states can give a noninteger intrinsic thermal Hall response. Under what local conditions can a band inversion still change that response by exactly one Majorana thermal Hall quantum?",
+    "result": "The jump from the inversion depends on its local Berry charge, the tilt of the crossing and how the crossing energy drifts as the control parameter varies. At a particle–hole-invariant momentum, symmetry sets the drift to zero. For subcritical tilt and positive unit charge the jump is one Majorana quantum. In the lattice examples, remote zero-energy pockets contribute continuously through the inversion, so the responses on both sides can themselves be noninteger.",
+    "conditions": [
+      "The system is a clean two-dimensional superconductor with an isolated linear inversion at zero energy. The result concerns intrinsic thermal Hall transport.",
+      "The temperature approaches zero at fixed offset from the inversion before the control parameter approaches its critical value from either side.",
+      "For the unit positive jump described here, the crossing is at a particle–hole-invariant momentum, Q_D = +1 and the dimensionless tilt is below one. The remote pockets stay separated from the inversion."
+    ],
+    "references": [
+      {
+        "title": "Sumiyoshi & Fujimoto (2013). Quantum Thermal Hall Effect in a Time-Reversal-Symmetry-Broken Topological Superconductor in Two Dimensions: Approach from Bulk Calculations.",
+        "url": "https://doi.org/10.7566/JPSJ.82.023602"
+      },
+      {
+        "title": "Ying & Kamenev (2018). Symmetry-protected topological metals.",
+        "url": "https://doi.org/10.1103/PhysRevLett.121.086810"
+      }
+    ],
+    "verification": "unverified",
+    "figurePanel": "f",
+    "equation": "\\Delta\\bar\\kappa_D=\n \\frac{Q_D}{\\max\\!\\left\\{1,\\sqrt{\\beta_{\\mathrm{t}}^{\\,2}+\\eta^2}\\right\\}}",
+    "symbols": "κ̄ is (κ_xy/T) in units of πk_B²/(12ℏ). Δκ̄_D is the contribution of the isolated inversion to its jump. Q_D = ±1 is the local Berry charge. β_t is the magnitude of momentum tilt in units of the cone velocities. η is the crossing-energy drift divided by the mass-opening slope along the control path.",
+    "figureAlt": "Three sketches show the local gap before inversion, at the touching point and after reopening. Orbital character is exchanged while two remote zero-energy pockets persist.",
+    "recordVersion": "1.0",
+    "context": [
+      "Superconducting quasiparticles carry energy even when their charge is not well defined. In a fully gapped two-dimensional topological superconductor, the low-temperature limit of the transverse thermal conductivity divided by temperature, κ_xy/T, is quantized in units set by a chiral Majorana mode [1]. A gapless band leaves some quasiparticle states occupied and others empty, so the measured response can also depend on the occupied portion of the band. Ying and Kamenev found a sharp Hall discontinuity of noninteger size at a transition between gapless states [2].",
+      "This raises a distinct question about what sets the size of a jump. If extended zero-energy pockets survive on both sides of a transition, can a single band inversion still add one full Majorana unit to the thermal Hall response? We isolate a linear inversion in a clean two-dimensional superconductor and separate the Berry curvature near the crossing from the contribution of the distant pockets. The analysis follows both the tilt of the cone in momentum and the motion of the crossing energy as the tuning parameter changes."
+    ],
+    "interpretation": [
+      "The local jump retains the full signed Berry charge when the sum of the squared dimensionless tilt and energy drift is at most one. Beyond that threshold its magnitude decreases continuously. At a particle–hole-invariant momentum, symmetry pins the drift to zero. With subcritical tilt and positive unit charge the inversion then contributes exactly one Majorana thermal Hall quantum. The lattice examples retain remote zero-energy pockets whose contribution varies continuously through the transition.",
+      "The absolute thermal Hall response and the discontinuity across the inversion therefore contain different information. Each one-sided value can be noninteger because of the pockets, yet their difference isolates an integer transfer at the crossing. The comparison requires taking the zero-temperature limit separately at fixed parameter values on either side and then approaching the transition. With that order of limits one can use the jump to characterize a local inversion even when the system lacks a global quasiparticle gap."
+    ],
+    "zh": {
+      "title": "无能隙超导体中热霍尔响应的量子化跃变",
+      "summary": "在一个二维超导体中，动量空间的一处能带可以发生反转，别处仍有零能费米口袋。我们给出一个局域判据，说明在什么条件下，两侧本来都不量子化的热霍尔响应仍会恰好相差一个量子。",
+      "context": [
+        "超导准粒子即使没有确定的电荷，也能携带能量。在有完整能隙的二维拓扑超导体中，横向热导率与温度之比 κ_xy/T 在零温极限以手性马约拉纳模对应的单位量子化[1]。若能带无能隙，准粒子带的占据范围还会随参数变化，进而影响霍尔响应。Ying 和 Kamenev 已发现，无能隙态之间的转变可以产生跃变量为非整数的霍尔响应[2]。",
+        "这一差别提出了一个更具体的问题：当转变前后都存在远离能带反转点的零能口袋时，一次局域反转还能否在热霍尔响应中留下一个完整的马约拉纳量子？我们考察洁净二维超导体中的孤立线性能带反转，区分交叉点附近的贝里曲率和远处口袋对热输运的贡献，并追踪锥体在动量空间中的倾斜以及交叉能量随调控参数的漂移。"
+      ],
+      "question": "能带在某一点反转时，哪些局域条件能让它对热霍尔跃变贡献整整一个量子？远处的零能费米口袋又会影响哪个可测量的量？",
+      "result": "我们求出孤立线性交叉对热霍尔跃变的贡献。它取决于局域贝里荷、能带锥的倾斜，以及调参时交叉点能量的漂移。若反转发生在粒子–空穴对称的不变动量处，对称性使漂移为零。此时只要倾斜低于临界值，贝里荷为 +1 的反转便贡献一个正的马约拉纳热霍尔量子。",
+      "interpretation": [
+        "将锥体倾斜和交叉能量漂移分别无量纲化后，若二者的平方和不超过一，局域跃变量就等于带符号的贝里荷；跨过这一界限，其绝对值连续减小。在粒子–空穴不变动量处，对称性使能量漂移为零。当倾斜低于临界值且贝里荷为正一时，能带反转恰好贡献一个马约拉纳热霍尔量子。在所考察的晶格模型中，远离反转点的零能口袋仍然存在，它们的贡献在转变处连续。",
+        "这给出了在无全局能隙时解读热霍尔信号的方法。零能口袋可以使转变两侧的热霍尔系数分别取非整数值，而它们的差仍可反映一次局域反转所转移的整数贝里荷。计算这个差值时，先在转变两侧各自固定调控参数并取零温极限，再让参数从两侧趋近临界值。按这个顺序得到的跃变量，可以表征被无能隙背景掩盖的局域拓扑变化。"
+      ],
+      "conditions": [
+        "系统为洁净的二维超导体，零能处发生孤立的线性能带反转。考察本征热霍尔响应。",
+        "在临界点两侧分别固定控制参数并取零温极限，再让控制参数从两侧趋近临界值。",
+        "给出正单位跃变的例子中，局域贝里荷 Q_D = +1，反转点位于粒子–空穴不变动量，无量纲倾斜小于 1。远处的零能费米口袋始终与反转点分离。"
+      ],
+      "symbols": "κ̄ 表示以 πk_B²/(12ℏ) 为单位的 κ_xy/T。Δκ̄_D 是该孤立反转贡献的跃变量，Q_D = ±1 为局域贝里荷。β_t 是用锥速度归一化的倾斜程度。η 是沿调参路径交叉点能量的变化率与质量项变化率之比。",
+      "figureAlt": "反转前后，局域能隙先闭合再打开，两支能带交换轨道成分。远处的零能费米口袋在整个过程中都存在。",
+      "publicDetails": [
+        {
+          "heading": "哪些参数对应完整的热霍尔量子？",
+          "text": "由局域公式可知，在 β_t² + η² ≤ 1 的整个区域内，跃变量都等于带符号的贝里荷。越过这个边界，跃变量的大小连续减小。例如，若锥没有倾斜，交叉点的无量纲漂移 |η| = 2，单位贝里荷只贡献半个热霍尔量子。"
+        },
+        {
+          "heading": "远处费米轮廓的两种形状",
+          "text": "在周期性布里渊区内，有的零能费米轮廓可以连续收缩到一点，有的则沿周期方向绕行一周。研究中的晶格例子涵盖这两种情形。只要这些轮廓与反转点分离，例子中它们对热霍尔响应的贡献都随反转连续变化，局域的单位跃变得以保留。"
+        }
+      ],
+      "methodsText": "低能计算单独求出线性交叉点的贝里曲率贡献。分别在能带反转两侧计算低温霍尔响应，从连续背景中分离出跃变量。",
+      "benchmark": {
+        "caption": "晶格模型跨越能带反转的热霍尔跃变",
+        "columns": [
+          "倾斜参数 b",
+          "口袋参数 A",
+          "有限偏移 Δκ̄",
+          "极限值"
+        ],
+        "rows": [
+          [
+            "0.4",
+            "2",
+            "0.999715",
+            "1"
+          ],
+          [
+            "0.4",
+            "5",
+            "0.999483",
+            "1"
+          ],
+          [
+            "1.5",
+            "2",
+            "0.666533",
+            "2/3"
+          ],
+          [
+            "1.5",
+            "5",
+            "0.666413",
+            "2/3"
+          ]
+        ],
+        "note": "取 T = 0 和 ε = 0.000625，计算差值 κ̄(+ε) − κ̄(−ε)。此反转的贝里荷为 +1，交叉点能量漂移为零。极限跃变为 1/max(1, |b|)，单位是一个马约拉纳热霍尔量子。见附录表 SI。"
+      }
+    },
+    "publicDetails": [
+      {
+        "heading": "The boundary for a full quantum",
+        "text": "The local formula retains the full signed Berry charge throughout the disk β_t² + η² ≤ 1. Outside the disk the magnitude falls continuously. For example, a hypothetical inversion with no tilt and a dimensionless drift of magnitude 2 has a local jump of half a quantum when its Berry charge has magnitude one. This example follows by substitution and illustrates how a moving crossing can reduce the jump even for an untilted cone."
+      },
+      {
+        "heading": "Different Fermi contours give the same local transfer",
+        "text": "The lattice examples distinguish a closed zero-energy contour that can be shrunk to a point in the Brillouin zone from a contour that winds around its periodic boundary. Both can coexist with a well-separated inversion. In each example the remote contour contributes to the absolute thermal Hall response and its contribution remains continuous at the inversion. The same local unit jump survives in either case."
+      }
+    ],
+    "methodsText": "The low-energy calculation isolates the Berry-curvature contribution of a linear crossing. Evaluating the low-temperature Hall response on both sides of the inversion separates the jump from the continuous background.",
+    "benchmark": {
+      "caption": "Thermal Hall jump across the lattice inversion",
+      "columns": [
+        "Tilt b",
+        "Pocket parameter A",
+        "Finite-offset Δκ̄",
+        "Limit"
+      ],
+      "rows": [
+        [
+          "0.4",
+          "2",
+          "0.999715",
+          "1"
+        ],
+        [
+          "0.4",
+          "5",
+          "0.999483",
+          "1"
+        ],
+        [
+          "1.5",
+          "2",
+          "0.666533",
+          "2/3"
+        ],
+        [
+          "1.5",
+          "5",
+          "0.666413",
+          "2/3"
+        ]
+      ],
+      "note": "At T = 0 the numerical difference is κ̄(+ε) − κ̄(−ε), with ε = 0.000625. For this inversion the Berry charge is +1 and the crossing-energy drift vanishes. The limit is 1/max(1, |b|) in Majorana thermal Hall units. See Appendix, Table SI."
+    }
+  }
+]

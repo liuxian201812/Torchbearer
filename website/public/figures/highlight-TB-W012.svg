@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="76" font-family="Arial, Helvetica, sans-serif" viewBox="8.00 -4.10 84.00 76.10"><title>Equilibrium response at imaginary frequency</title><defs>
+    <marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L9 4.5 L0 9 Z" fill="#75889d"/>
+    </marker>
+  </defs>
+  <g id="artwork">
+      <path d="M18 7 V62 M82 7 V62" fill="none" stroke="#376ca5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M23 36 Q30 11 38 36 T54 36 T70 36 T78 36" fill="none" stroke="#376ca5" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M50 5 V19" fill="none" stroke="#376ca5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+    </g>
+    </svg>

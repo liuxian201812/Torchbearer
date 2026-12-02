@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="316" viewBox="0 0 720 316" role="img" lang="en" aria-labelledby="title desc"><title id="title">Quantum communication and private-key generation with cooperative equilibrium sources</title><desc id="desc">Neighboring rungs favor matching Bell labels. Separate receiver protocols use these correlations to prepare a ready quantum channel or extract a private key.</desc><defs><marker id="arrow" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 8 4 0 8z" fill="#587178"/></marker></defs><rect width="720" height="316" fill="#f9faf8"/><g font-family="Arial, Helvetica, sans-serif">
+<text x="30" y="44" text-anchor="start" font-size="24" fill="#183346" font-weight="500">Correlated Bell labels</text>
+<path d="M30 62 L690 62" stroke="#d7e2e5" stroke-width="2" fill="none" />
+<path d="M62 110 L62 211" stroke="#25687d" stroke-width="4" fill="none" />
+<circle cx="62" cy="110" r="8" fill="#25687d" stroke="#25687d" stroke-width="2"/>
+<circle cx="62" cy="211" r="8" fill="#25687d" stroke="#25687d" stroke-width="2"/>
+<rect x="46" y="143" width="32" height="35" fill="#f9faf8" stroke="none" rx="5"/>
+<text x="62" y="167" text-anchor="middle" font-size="21" fill="#25687d" font-weight="500">α</text>
+<path d="M62 110 L125 110" stroke="#587178" stroke-width="2" fill="none" />
+<path d="M62 211 L125 211" stroke="#587178" stroke-width="2" fill="none" />
+<path d="M125 110 L125 211" stroke="#25687d" stroke-width="4" fill="none" />
+<circle cx="125" cy="110" r="8" fill="#25687d" stroke="#25687d" stroke-width="2"/>
+<circle cx="125" cy="211" r="8" fill="#25687d" stroke="#25687d" stroke-width="2"/>
+<rect x="109" y="143" width="32" height="35" fill="#f9faf8" stroke="none" rx="5"/>
+<text x="125" y="167" text-anchor="middle" font-size="21" fill="#25687d" font-weight="500">α</text>
+<path d="M125 110 L188 110" stroke="#587178" stroke-width="2" fill="none" />
+<path d="M125 211 L188 211" stroke="#587178" stroke-width="2" fill="none" />
+<path d="M188 110 L188 211" stroke="#25687d" stroke-width="4" fill="none" />
+<circle cx="188" cy="110" r="8" fill="#25687d" stroke="#25687d" stroke-width="2"/>
+<circle cx="188" cy="211" r="8" fill="#25687d" stroke="#25687d" stroke-width="2"/>
+<rect x="172" y="143" width="32" height="35" fill="#f9faf8" stroke="none" rx="5"/>
+<text x="188" y="167" text-anchor="middle" font-size="21" fill="#25687d" font-weight="500">α</text>
+<path d="M188 110 L251 110" stroke="#587178" stroke-width="2" fill="none" />
+<path d="M188 211 L251 211" stroke="#587178" stroke-width="2" fill="none" />
+<path d="M251 110 L251 211" stroke="#ab512a" stroke-width="4" fill="none" />
+<circle cx="251" cy="110" r="8" fill="#ab512a" stroke="#ab512a" stroke-width="2"/>
+<circle cx="251" cy="211" r="8" fill="#ab512a" stroke="#ab512a" stroke-width="2"/>
+<rect x="235" y="143" width="32" height="35" fill="#f9faf8" stroke="none" rx="5"/>
+<text x="251" y="167" text-anchor="middle" font-size="21" fill="#ab512a" font-weight="500">β</text>
+<path d="M251 110 L314 110" stroke="#587178" stroke-width="2" fill="none" />
+<path d="M251 211 L314 211" stroke="#587178" stroke-width="2" fill="none" />
+<path d="M314 110 L314 211" stroke="#ab512a" stroke-width="4" fill="none" />
+<circle cx="314" cy="110" r="8" fill="#ab512a" stroke="#ab512a" stroke-width="2"/>
+<circle cx="314" cy="211" r="8" fill="#ab512a" stroke="#ab512a" stroke-width="2"/>
+<rect x="298" y="143" width="32" height="35" fill="#f9faf8" stroke="none" rx="5"/>
+<text x="314" y="167" text-anchor="middle" font-size="21" fill="#ab512a" font-weight="500">β</text>
+<path d="M355 150 L436 108" stroke="#587178" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M355 166 L436 207" stroke="#587178" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="451" y="82" width="239" height="52" fill="#e7eff0" stroke="none" rx="5"/>
+<rect x="451" y="180" width="239" height="52" fill="#f3e8df" stroke="none" rx="5"/>
+<text x="570" y="114" text-anchor="middle" font-size="21" fill="#183346" font-weight="500">Quantum channel</text>
+<text x="570" y="213" text-anchor="middle" font-size="21" fill="#183346" font-weight="500">Private key</text>
+<path d="M30 251 L690 251" stroke="#d7e2e5" stroke-width="2" fill="none" />
+<text x="30" y="285" text-anchor="start" font-size="20" fill="#183346" font-weight="500">Each isolated pair is maximally mixed.</text>
+</g></svg>

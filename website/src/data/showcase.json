@@ -1,0 +1,766 @@
+[
+  {
+    "id": "TB-W007",
+    "slug": "single-particle-decay-and-electrical-transport",
+    "topic": "Condensed matter physics",
+    "direction": "Electronic transport",
+    "title": "Inequivalent charge and Hall transport at identical single-particle decay rates",
+    "summary": "Can a map of electron lifetimes predict electrical transport? The comparison fixes the rate at which electrons scatter out of each state, yet yields different rates of current relaxation and different Hall coefficients.",
+    "question": "If two systems have the same single-particle linewidth throughout the Fermi surface, which part of their electrical response can still distinguish them?",
+    "result": "In a kinetic description the comparison uses positive scattering rates that obey reciprocity. Two choices give the same total rate out of every initial state. They nevertheless redistribute carriers differently, producing unequal longitudinal current relaxation and, in a weak magnetic field, unequal Hall coefficients.",
+    "conditions": [
+      "The compared collision models use the same electronic band and pointwise decay rates.",
+      "The transverse quantity is the electrical Hall response in a weak field."
+    ],
+    "verification": "unverified",
+    "recordVersion": "1.2",
+    "references": [
+      {
+        "title": "Anisotropic scattering and anomalous normal-state transport in a high-temperature superconductor",
+        "url": "https://doi.org/10.1038/nphys449"
+      }
+    ],
+    "highlightFigure": "figures/highlight-TB-W007.svg",
+    "context": [
+      "A linewidth measures the rate at which an excitation leaves a given electronic state. In a metal, current decay also depends on where that excitation goes. Momentum-resolved measurements in an overdoped cuprate found that the scattering rate varies around the Fermi surface, placing constraints on explanations of its anomalous transport [1].",
+      "Suppose spectroscopy could determine the outgoing rate at every point, with the band dispersion already known. Would that information fix the conductivity and the Hall coefficient? We hold the complete map of outgoing rates fixed and vary how scattering connects states of different velocities."
+    ],
+    "interpretation": [
+      "Two electrons can leave their respective initial states at the same rate while having very different chances of reversing their velocity. On the two-sheet Fermi surface, transferring probability between sheets changes how often current along the measured axis is reversed. This accounts for the large difference in longitudinal relaxation even though the single-particle lifetimes agree everywhere.",
+      "The Hall response supplies a second constraint because a weak magnetic field couples different patterns of current around the Fermi surface. A theory fitted to linewidths can therefore be tested with both longitudinal and transverse transport on the same band. The size of either discrepancy depends on the scattering geometry and filling."
+    ],
+    "figureAlt": "A schematic comparison of scattering in two systems with matching decay rates.",
+    "zh": {
+      "title": "相同单粒子衰减率下的纵向输运与霍尔响应差异",
+      "summary": "电子从一个动量态散射出去后，原来的单粒子激发就会衰减。但若末态速度仍沿原方向，电流可以几乎不变。我们构造了谱线宽处处相同、输运行为却迥异的散射模型。",
+      "context": [
+        "单粒子谱线的宽度反映电子离开某个量子态的速率。电流会衰减多少，则取决于电子散射后去了哪里。在过掺杂铜氧化物中，实验发现散射率沿费米面显著变化，这为解释其反常输运提供了约束[1]。",
+        "假设能谱测量已经给出了费米面上每一点的散射率，能带色散也已知，这些信息能否唯一确定电导率和霍尔系数？我们固定逐点测得的出散射率，改变速度方向不同的电子态之间发生散射的概率。"
+      ],
+      "question": "给定同一条能带，甚至给定整个费米面上的单粒子衰减率，纵向电导和弱场霍尔系数还有多大的变化余地？",
+      "result": "比较的两个模型均满足散射互易性。从每个初态出发，把通往全部末态的散射率加起来，两模型给出同一数值。改变这些散射事件在末态之间的分配，纵向电流的衰减速度随之改变；另一组弱场计算还得到大小不同的霍尔系数。",
+      "interpretation": [
+        "两套模型里电子离开初态的速率处处相同，散射后速度反向的概率却可以相差很大。在有两张费米面的模型中，两张面沿测量方向的速度符号相反。增加面间散射所占的比例，就能大幅加快电流衰减，同时保持单粒子寿命不变。",
+        "弱磁场会耦合费米面上不同的电流分布，因而霍尔响应还能提供一项独立约束。对同一条能带，同时比较能谱、纵向电导和霍尔响应，可以检验一个散射模型是否正确描述了末态的分布。差异的大小取决于费米面的几何形状和填充。"
+      ],
+      "conditions": [
+        "同一次比较采用相同的能带，从每个费米面初态到所有末态的总散射率逐点相同。",
+        "霍尔系数取弱磁场极限；纵向与霍尔结果来自各自给出的模型例子。"
+      ],
+      "figureAlt": "示意两个散射模型。各初态上的总散射率相同，散射到的末态分布不同。",
+      "publicDetails": [
+        {
+          "heading": "相同寿命可以对应多大的输运差异？",
+          "text": "在一个费米面分成两片的晶格模型中，两片上的电子沿 x 轴运动的方向相反。当主导散射从片内转为片间时，x 方向电流的弛豫率增大到原来的约 4.5 万倍。这个数字衡量的是该例子中电流衰减的差距；单粒子衰减率在比较中逐点相等。"
+        },
+        {
+          "heading": "弱场霍尔测量多提供了什么信息？",
+          "text": "弱磁场会耦合不同的电流弛豫模式。模型分析发现，单个孤立的实慢模不足以在霍尔响应中产生二阶极点。在另一个偏离半填充的例子中，即使逐点匹配了从每个初态出发的总散射率，霍尔系数的绝对值也能相差约 1,300 倍。"
+        }
+      ],
+      "methodsText": "在相同能带上固定每个初态的总散射率，改变散射到各个末态的概率分布，再用动力学方程比较纵向输运与弱场霍尔响应。",
+      "symbols": "ΓJₓ 为纵向电流衰减率。在每个动量处保持单粒子衰减率相同，把散射从费米面片内转向片间，电流衰减率可相差约 4.5 万倍。另一组填充下，霍尔系数的绝对值相差约 1,300 倍。",
+      "benchmark": {
+        "caption": "逐动量匹配单粒子寿命后的输运比值",
+        "columns": [
+          "有限能带计算",
+          "比较的物理量",
+          "较大值 / 较小值"
+        ],
+        "rows": [
+          [
+            "两张开放费米面片",
+            "x 向电流有效衰减率",
+            "45,045.886"
+          ],
+          [
+            "偏离半填充",
+            "x 向电流有效衰减率",
+            "43,893"
+          ],
+          [
+            "同一偏离半填充算例",
+            "弱场霍尔系数绝对值",
+            "1,277.5"
+          ]
+        ],
+        "note": "每个比值比较同一能带、同一填充下的两个散射核，两者在每个初始动量处的总出射率相等。第一行与后两行来自两个独立的模型计算。"
+      }
+    },
+    "publicDetails": [
+      {
+        "heading": "How large can the transport difference be?",
+        "text": "In one two-sheet lattice example, moving most scattering from within a Fermi-surface sheet to between sheets raises the current-relaxation rate along x by a factor of about 45,000. The x velocities on the two sheets have opposite signs. This figure compares current decay in that model, with the single-particle decay rate matched point by point."
+      },
+      {
+        "heading": "What does the Hall measurement add?",
+        "text": "A weak magnetic field couples current-relaxation modes. In the analysis, an isolated real slow mode cannot produce a double pole in the Hall response. A separate example away from half filling, with outgoing rates again matched, gives Hall coefficients differing in magnitude by a factor of about 1,300."
+      }
+    ],
+    "methodsText": "The kinetic calculation holds the band and the total scattering rate fixed at every initial state. It varies the distribution over final states and compares longitudinal and weak-field Hall transport.",
+    "equation": "\\frac{\\Gamma_{J_x}^{(2)}}{\\Gamma_{J_x}^{(1)}}\\simeq4.5\\times10^4",
+    "symbols": "ΓJₓ is the longitudinal current decay rate. Switching from predominantly intra-sheet to inter-sheet scattering gives this ratio even with identical single-particle decay at every momentum. A separate filling gives a 1,300-fold difference in Hall-coefficient magnitude.",
+    "benchmark": {
+      "caption": "Transport ratios for kernels with matched single-particle lifetimes",
+      "columns": [
+        "Finite-band calculation",
+        "Quantity compared",
+        "Larger / smaller"
+      ],
+      "rows": [
+        [
+          "Two open Fermi sheets",
+          "Effective x-current decay rate",
+          "45,045.886"
+        ],
+        [
+          "Detuned filling",
+          "Effective x-current decay rate",
+          "43,893"
+        ],
+        [
+          "Same detuned filling",
+          "Weak-field |Hall coefficient|",
+          "1,277.5"
+        ]
+      ],
+      "note": "Each ratio compares two scattering kernels on the same band at the same filling with equal outgoing rates at every initial momentum. The first row and the last two rows are separate calculations. Values are reported model results."
+    }
+  },
+  {
+    "id": "TB-W008",
+    "slug": "fractional-flux-periods-in-superconductors",
+    "topic": "Condensed matter physics",
+    "direction": "Unconventional superconductivity",
+    "title": "Exact fractional flux periods from projective holonomy in charge-2e superconducting rings",
+    "summary": "The usual superconducting flux quantum is h/(2e). In a multicomponent ring, the equilibrium response can repeat at a fraction of this flux while the condensed pairs still carry charge 2e.",
+    "question": "When a ring exhibits a period shorter than h/(2e), what does the oscillation establish about the superconducting order parameter?",
+    "result": "The ring model admits an exact shorter period of its equilibrium response under stated symmetries of the internal channels. All channels still describe ordinary charge-2e pairs. Thus a subperiod can arise within a theory whose elementary pair charge is already fixed.",
+    "conditions": [
+      "The result concerns equilibrium flux dependence in a multicomponent ring with symmetry-related internal channels.",
+      "The elementary pair charge is 2e throughout the model."
+    ],
+    "verification": "unverified",
+    "recordVersion": "1.2",
+    "references": [
+      {
+        "title": "Superconducting wires and fractional flux",
+        "url": "https://doi.org/10.1103/PhysRevB.53.12276"
+      },
+      {
+        "title": "Observation of Quantum Periodicity in the Transition Temperature of a Superconducting Cylinder",
+        "url": "https://doi.org/10.1103/PhysRevLett.9.9"
+      }
+    ],
+    "highlightFigure": "figures/highlight-TB-W008.svg",
+    "context": [
+      "Magnetic flux provides a phase reference for a condensate encircling a ring. The Little–Parks experiment established flux periodicity as a probe of superconducting coherence [2]. Ring geometry can already change an observed period, as in the multiply wound wire analyzed in earlier work [1].",
+      "Here the freedom is internal to the condensate. Circulation around the ring can exchange symmetry-related components of a charge-2e order parameter. We ask when that exchange makes the entire equilibrium response repeat at a fraction of the conventional flux quantum, and which feature of the trace would identify the symmetry responsible."
+    ],
+    "interpretation": [
+      "An exact fractional period constrains every harmonic of the equilibrium trace. For a half period, all odd harmonics vanish together. The observation of a strong second harmonic alone imposes a much weaker constraint and leaves the fundamental period unresolved.",
+      "The channel-exchange mechanism makes a further prediction. Detuning the channels permits previously forbidden harmonics to return even though the carriers still have charge 2e. Following their reappearance provides a way to examine the internal structure of the order parameter alongside any inference about charge."
+    ],
+    "figureAlt": "Concentric paths depict flux threading a superconducting ring.",
+    "zh": {
+      "title": "电荷 2e 超导环中射影和乐产生的精确分数磁通周期",
+      "summary": "如果超导环的响应每隔半个常规磁通量子就重复一次，能否据此认定凝聚载流子带有 4e 电荷？在本文的环模型中，普通的 2e 配对就能给出这样的周期。",
+      "context": [
+        "磁通为绕环传播的凝聚态提供了相位参照。利特尔–帕克斯实验利用超导转变温度的磁通振荡探测宏观相干性[2]。环的绕制方式也会影响测得的周期，多匝超导线便是一个已有的例子[1]。",
+        "我们考察的是序参量本身具有多个分量的超导环。电荷为 2e 的库珀对绕行一周时，其内部态可以在对称性等价的分量间交换。问题在于，这种交换何时能使整个平衡响应以分数磁通量子为周期，以及如何从振荡曲线识别它所依赖的对称性。"
+      ],
+      "question": "保持配对电荷不变，能否缩短完整平衡响应的周期？在实验中如何将这一效应和高电荷凝聚区分开来？",
+      "result": "在模型中，增加分数个磁通量子会交换若干内部通道。若交换前后各态的统计权重相同，配分函数便恢复原值。研究给出了在有限周长、有限温度下具有严格半周期和三分之一周期的相互作用模型。",
+      "interpretation": [
+        "精确的分数周期会约束整条曲线的谐波。以半周期为例，所有奇次谐波都必须消失。仅凭二次谐波很强，还无法判断其他奇次谐波是否存在，也就难以确定基本周期。",
+        "内部通道交换还给出了一项可检验的结果。破坏两个通道的等价性后，原先被禁止的谐波可以重新出现，而配对电荷始终为 2e。追踪这些谐波随失谐的变化，可以在判断配对电荷之外进一步探测序参量的内部结构。"
+      ],
+      "conditions": [
+        "所考察的超导环处于热平衡，内部通道满足相应的交换对称性。",
+        "各通道的配对电荷均为 2e。"
+      ],
+      "figureAlt": "磁通穿过超导环，环上有多个内部通道。",
+      "publicDetails": [
+        {
+          "heading": "用通道失谐区分两种解释",
+          "text": "在通道交换保护周期的模型中，稍微破坏通道等价性，原本被禁止的谐波便可出现。作为对照，在单分量高电荷转子模型中，仅仅改变刚度不会产生这些谐波。这样的对照对判断配对电荷尤其有用。"
+        }
+      ],
+      "methodsText": "改变穿过超导环的磁通，跟踪内部通道怎样交换，并比较整个磁通周期内的平衡响应。",
+      "symbols": "在具有通道交换对称性的半周期算例中，每个库珀对的电荷均为 2e，平衡自由能却每隔 h/(4e) 重复。相对于 Φ₀ 的奇次谐波全部消失，通道失谐后可重新出现。"
+    },
+    "publicDetails": [
+      {
+        "heading": "Distinguishing channel exchange from a higher pair charge",
+        "text": "Relative detuning of the channels permits harmonics that were forbidden in the exchange-symmetric ring. In a minimal single-phase, higher-charge rotor, changing the stiffness alone leaves those harmonics absent. The contrasting response to a controlled perturbation offers a test beyond the period itself."
+      }
+    ],
+    "methodsText": "The calculation follows the internal channels of a superconducting ring as the magnetic flux is varied. It compares the equilibrium response over an entire flux cycle and tracks how the channels are exchanged.",
+    "equation": "F(\\Phi+\\Phi_0/2)=F(\\Phi),\\qquad \\Phi_0=h/(2e)",
+    "symbols": "In the channel-exchange-symmetric half-period example, equilibrium free energy repeats at h/(4e) although every pair has charge 2e. All odd harmonics in Φ/Φ₀ vanish. Detuning the channels allows them to reappear."
+  },
+  {
+    "id": "TB-W009",
+    "slug": "electrically-silent-interfaces-in-moire-fractional-hall-states",
+    "topic": "Condensed matter physics",
+    "direction": "Fractional quantum Hall physics",
+    "title": "Chiral neutral modes at interfaces between high-Chern moiré fractional Hall states",
+    "summary": "Two candidate fractional Hall states can agree on charge transport and differ in the neutral excitations they support. Their interface offers a place to look for the difference through the propagation of energy.",
+    "question": "If an electrical measurement sees the same fractional Hall plateau on both sides of a domain wall, what can still propagate along it?",
+    "result": "The analysis compares candidate states for a high-Chern-number moiré system with the same Hall conductance. The interface theory permits a chiral neutral mode after charged degrees of freedom at the wall are gapped. Energy can then propagate along a boundary that adds no corresponding electrical channel.",
+    "conditions": [
+      "The comparison is between specified candidate fractional Hall orders in two dimensions.",
+      "It concerns low-energy propagation at their interface under the assumed charge-sector gap."
+    ],
+    "verification": "unverified",
+    "recordVersion": "1.2",
+    "references": [
+      {
+        "title": "Observation of neutral modes in the fractional quantum Hall regime",
+        "url": "https://doi.org/10.1038/nature09277"
+      },
+      {
+        "title": "Local thermometry of neutral modes on the quantum Hall edge",
+        "url": "https://doi.org/10.1038/nphys2384"
+      }
+    ],
+    "highlightFigure": "figures/highlight-TB-W009.svg",
+    "context": [
+      "Fractional Hall states are usually identified first by their electrical Hall plateau. A plateau measures charge transport, while a neutral excitation can carry energy along a boundary and escape that measurement. Experiments in conventional fractional quantum Hall systems have detected neutral modes and resolved heat propagation along an edge [1,2].",
+      "An internal interface in a high-Chern moiré band raises a different question. Two candidate topological orders on its sides have the same electrical Hall response. We compare their low-energy interface modes to find whether a directional energy channel can survive after the charge sector at the interface is gapped."
+    ],
+    "interpretation": [
+      "The interface can be electrically quiet and still support a chiral channel for energy. Its location matters as much as its direction. A signal that follows the internal wall downstream from a local heat source would probe information about the difference between the two orders that their bulk electrical plateaux do not contain.",
+      "The physical comparison is between specified candidate states. Testing that interpretation in a material requires identifying a wall between the relevant domains and distinguishing energy carried along it from heat reaching the detector through the bulk or the outer edge."
+    ],
+    "figureAlt": "Two Hall regions meet along a boundary that carries a neutral excitation.",
+    "zh": {
+      "title": "高陈数莫尔分数量子霍尔态界面上的手征中性模式",
+      "summary": "两个畴落在同一个电霍尔平台上，交界处仍可能出现沿一个方向传播的中性激发。这里研究的是二维莫尔体系中两种候选分数量子霍尔态的界面。",
+      "context": [
+        "分数量子霍尔态常以电霍尔电导平台加以识别。平台反映电荷输运，中性激发却可以沿边界传递能量。传统分数量子霍尔体系的实验已经探测到中性模，并通过局域测温分辨出沿边缘传播的热流[1,2]。",
+        "高陈数莫尔能带中的内部畴壁提供了另一种情形。畴壁两侧的候选拓扑序具有相同的电霍尔电导。我们比较二者在界面处的低能自由度，考察带电模式打开能隙后，界面是否仍能沿特定方向输运能量。"
+      ],
+      "question": "如果畴壁上的带电模式已经打开能隙，还能否留下沿畴壁传播的低能模式？",
+      "result": "对选定的一对高陈数莫尔候选态，界面理论允许带电自由度打开能隙，同时保留手性中性模式。因而沿壁可有定向能流，而电输运中没有由该模式产生的新导电通道。",
+      "interpretation": [
+        "界面带电模式打开能隙后，仍可以留下一条单向传播的中性能量通道。它出现在哪里、热量往哪个方向传播，构成了同一个物理特征。如果在畴壁上局部加热，只沿畴壁下游看到响应，就能探测两侧体相具有相同电霍尔平台时仍然存在的拓扑差异。",
+        "这项推断针对特定的两种候选态。要在材料中检验它，需要先定位相应畴区之间的界面，再区分沿畴壁传输的热流、经过体内扩散的热量以及沿样品外边缘传播的信号。"
+      ],
+      "conditions": [
+        "结果针对指定的二维分数量子霍尔候选态及其界面。",
+        "讨论的是畴壁电荷激发有能隙时，中性激发的低能传播。"
+      ],
+      "figureAlt": "两个霍尔畴的交界处有中性模式沿畴壁传播。",
+      "publicDetails": [],
+      "methodsText": "对电霍尔电导相同的两种候选分数量子霍尔态建立界面理论，分析边界模式之间允许的耦合，以及哪些模式仍然能够导热。",
+      "symbols": "两种候选 7/3 霍尔态的电霍尔电导相等，界面净手性为 3。在无耗散弹性散射下，向右与向左的热导之差恰为三个热导量子。"
+    },
+    "publicDetails": [],
+    "methodsText": "An interface theory compares two candidate fractional Hall states with the same electrical Hall conductance. The analysis identifies the allowed couplings between boundary modes and which modes can still carry heat.",
+    "equation": "G_{R\\leftarrow L}-G_{L\\leftarrow R}=3\\kappa_0 T,\\qquad \\kappa_0=\\frac{\\pi^2k_B^2}{3h}",
+    "symbols": "The two candidate 7/3 Hall fluids have the same electrical Hall conductance. At their wall the net chirality is three. With elastic, lossless scattering, subtracting left-going from right-going heat conductance isolates three thermal quanta."
+  },
+  {
+    "id": "TB-W010",
+    "slug": "phonon-control-of-electronic-sidebands",
+    "topic": "Condensed matter physics",
+    "direction": "Lattice dynamics",
+    "title": "Helicity control of electronic Raman sidebands by mixed-phonon interference",
+    "summary": "In an electronic Raman response driven by two lattice vibrations, the sum- and difference-frequency sidebands are separately observable. Changing the handedness of the coherent vibration can favor different electronic transitions.",
+    "question": "When both sidebands are allowed by energy conservation, what determines which electronic channel receives most of the Raman signal?",
+    "result": "For the mixed-phonon coupling considered here, the electronic response resolves a preference among output channels that can be switched by the helicity of the driven vibration. Sideband frequencies alone would miss this redistribution.",
+    "conditions": [
+      "The comparison concerns coherent excitation and a mixed two-phonon electronic Raman response.",
+      "The predicted contrast is defined for specified final electronic channels."
+    ],
+    "verification": "unverified",
+    "recordVersion": "1.2",
+    "references": [
+      {
+        "title": "Raman optical activity and helicity-dependent phonon splitting in chiral CoSi",
+        "url": "https://doi.org/10.1103/tkkv-qm1v"
+      },
+      {
+        "title": "Nonlinear phononics as an ultrafast route to lattice control",
+        "url": "https://doi.org/10.1038/nphys2055"
+      }
+    ],
+    "highlightFigure": "figures/highlight-TB-W010.svg",
+    "context": [
+      "Coherent lattice motion provides a way to control electronic and structural degrees of freedom on the time scale of a vibration. Nonlinear phononics established that driving one vibration can excite another through lattice anharmonicity [2]. Polarization-resolved Raman studies also show that intensity contrast and phonon frequency splitting can have different physical origins [1].",
+      "We consider an electronic transition driven by the mixed coupling to two coherent phonon coordinates. Their frequencies determine the positions of the sum and difference sidebands. We ask what sets the electronic state reached at each sideband when the relative phase of the vibrations reverses the handedness of the lattice motion."
+    ],
+    "interpretation": [
+      "Several amplitudes can lead to the same final electronic state. Reversing the lattice helicity changes their interference, allowing the sidebands to exchange weight between electronic channels even at fixed combination frequencies. The electronic final state therefore carries information about the phase relation between the driven lattice coordinates.",
+      "A spectrum integrated over final states may lose much of that contrast. Resolving the final channels and comparing their relative intensities at the same sideband isolates the predicted redistribution. This gives a more direct test of mixed-phonon interference than tracking the positions of the two peaks."
+    ],
+    "figureAlt": "Two lattice vibrations couple to electronic sidebands at different frequencies.",
+    "zh": {
+      "title": "混合声子干涉下电子拉曼边带的旋向调控",
+      "summary": "两支声子共同参与跃迁时，电子谱中可出现和频与差频边带。我们的计算关注边带强度流向哪些电子末态，以及这种分配如何随晶格振动的旋向改变。",
+      "context": [
+        "相干晶格振动可在一个振动周期的时间尺度上调控材料。非线性声子学实验表明，驱动一种振动可通过晶格非谐性激发另一种振动[2]。偏振分辨拉曼实验也揭示，左右圆偏振下的强度差和声子频率劈裂可以有不同的物理起源[1]。",
+        "这里研究两种相干声子的混合耦合如何驱动电子跃迁。两个声子频率决定和频、差频边带的位置，却不能单凭峰位判断电子最终进入哪个态。我们改变两种振动的相对相位，使晶格运动的旋向反转，考察各电子末态的跃迁强度如何变化。"
+      ],
+      "question": "让频率保持不变，只调换驱动振动的左右旋向，哪一条电子跃迁会增强？",
+      "result": "在所研究的混合声子耦合模型中，反转旋向可以使另一电子通道占优。这一变化体现为不同末态的边带权重重新分配，边带的位置本身不足以辨认它。",
+      "interpretation": [
+        "若多条跃迁路径通向同一电子末态，改变晶格旋向就会改变各路径振幅的干涉。即使和频与差频的峰位不动，不同电子通道的边带强度也会重新分配。因此，电子末态的布居携带了两种晶格振动之间的相位信息。",
+        "把所有末态的信号相加，可能会掩盖一个通道增强而另一个通道减弱的效应。在同一边带比较不同末态的强度，再观察这种对比是否随旋向反转，比单纯追踪两个峰的位置更能检验这里的混合声子干涉。"
+      ],
+      "conditions": [
+        "两种声子坐标参与相干驱动下的电子拉曼过程。",
+        "通道指计算中指定的电子末态，比较时须采用相同的探测选择。"
+      ],
+      "figureAlt": "两种晶格振动参与电子跃迁，在谱中产生不同频率的边带。",
+      "publicDetails": [],
+      "methodsText": "将混合双声子拉曼过程按电子末态通道分解，比较晶格振动取相反旋向时各通道的边带强度。",
+      "symbols": "在分辨出的电子跃迁中，混合拉曼耦合振幅是 M± 的矩阵元。驱动手性 h = ±1 反转 Gₓ、Gᵧ 两个耦合通道间的干涉项，和频与差频边带的位置保持不变。"
+    },
+    "publicDetails": [],
+    "methodsText": "The analysis separates the electronic final channels of a mixed two-phonon Raman process and compares the sideband intensities for opposite helicities of the driven vibration.",
+    "equation": "M_{\\pm}=A_xG_x\\pm i h A_yG_y,\\qquad \\omega_{\\pm}=\\omega_m\\pm\\omega_g",
+    "symbols": "For a resolved transition, the mixed Raman coupling amplitude is the matrix element of M±. Gate helicity h = ±1 reverses the interference term between couplings Gₓ and Gᵧ, while the two sideband frequencies stay fixed."
+  },
+  {
+    "id": "TB-W011",
+    "slug": "distinguishing-electron-phonon-geometry-from-local-fields",
+    "topic": "Condensed matter physics",
+    "direction": "Electron–phonon interactions",
+    "title": "Distinguishing non-Abelian electron–phonon geometry from phonon-induced local fields",
+    "summary": "Driving a lattice along two closed paths in different orders can rotate a degenerate group of electronic states differently. A phonon-induced local field can imitate that signature. The study identifies a way to tell the two contributions apart.",
+    "question": "Does an electronic signal that changes when the order of phonon paths is reversed establish non-Abelian geometric transport?",
+    "result": "For the electronic manifold and polar lattice modes studied, the two mechanisms predict different dependences on the size of the lattice path under controlled changes in its traversal. The comparison retains the order-sensitive optical signal and confronts the local-field alternative in the same model.",
+    "conditions": [
+      "The theoretical example uses a degenerate electronic quartet coupled to polar lattice displacements.",
+      "The discrimination applies to the specified geometric response and phonon-induced local fields within the model."
+    ],
+    "verification": "unverified",
+    "recordVersion": "1.2",
+    "references": [
+      {
+        "title": "Appearance of Gauge Structure in Simple Dynamical Systems",
+        "url": "https://doi.org/10.1103/PhysRevLett.52.2111"
+      },
+      {
+        "title": "Phonon Inverse Faraday Effect from Electron–Phonon Coupling",
+        "url": "https://doi.org/10.1103/PhysRevLett.133.266702"
+      }
+    ],
+    "highlightFigure": "figures/highlight-TB-W011.svg",
+    "context": [
+      "Adiabatic evolution around a closed path can rotate a degenerate manifold of quantum states, and rotations from different paths can depend on their order [1]. Moving the ions around controlled loops offers an optical route to this geometry. Circular ionic motion can also induce an effective magnetic field through the electron–phonon interaction [2].",
+      "Successive local fields about different axes can themselves generate order-dependent electronic rotations. We ask whether optical readout of two phonon loops can separate this dynamical effect from geometric transport when both mechanisms are allowed in the same electronic quartet."
+    ],
+    "interpretation": [
+      "An order-dependent circular-dichroism signal is compatible with either mechanism. Varying the radius of the ionic path supplies the missing comparison. With the traversal time adjusted as in the model, the geometric contribution can remain independent of radius at finite speed, while the action of the competing local field scales as the radius squared.",
+      "This separates the two proposed origins through their response to a controlled change in the trajectory. An experiment pursuing this comparison would need to characterize the displacement amplitude and traversal time together. Changing the radius alone without controlling the timing would probe a different dependence."
+    ],
+    "figureAlt": "Closed lattice trajectories depict different orders of electronic rotations.",
+    "zh": {
+      "title": "非阿贝尔电子–声子几何效应与声子诱导局域场的区分",
+      "summary": "晶格沿两条闭合路径运动，简并电子态会随之演化。先走哪一条会影响最终的光学信号。然而，声子诱导的局域场也能产生有次序依赖的旋转。",
+      "context": [
+        "当参数沿闭合路径缓慢变化时，简并电子态可在其子空间内发生旋转，不同路径产生的旋转还可能依赖先后顺序[1]。用声子驱动离子沿闭合轨迹运动，为光学探测这种几何效应提供了手段。与此同时，圆偏振晶格运动也可以通过电子–声子耦合产生有效磁场[2]。",
+        "沿不同轴依次施加的局域场，本身就能让电子对驱动顺序敏感。我们在同一个四重简并电子模型中保留这两种机制，考察哪些光学响应能区分几何输运和局域场驱动的旋转。"
+      ],
+      "question": "如果两种机制连旋转轴都可能给得相同，什么观测还能把它们分开？",
+      "result": "我们研究了极性声子耦合的一组四重简并电子态。计算表明，两种机制在圆二色性读出中都可能产生相似的次序信号，但在受控地改变晶格轨迹尺度时，预言的振幅依赖不同。",
+      "interpretation": [
+        "圆二色性随驱动顺序而变时，两种机制都可能起作用。改变离子轨迹的半径可以进一步分辨。在模型规定的半径和运行时间联动扫描中，即使运行速度有限，几何贡献也可保持不随半径变化，而局域场的累积作用正比于半径的平方。",
+        "这给出了区分两种机制的实验量。要检验两种标度，需要同时测定晶格位移幅度和轨迹运行时间；如果半径改变时驱动时间也发生了未经标定的变化，就无法仅用二色信号对半径的依赖判定旋转的来源。"
+      ],
+      "conditions": [
+        "电子低能子空间为四重态，晶格沿给定的极性位移路径运动。",
+        "几何输运与局域手性场的比较限于该模型及其给定的路径和读出条件。"
+      ],
+      "figureAlt": "晶格沿两个闭合回路先后运动，两种先后次序作用于同一组电子态。",
+      "publicDetails": [],
+      "methodsText": "让简并电子四重态经历两种有序的极性晶格位移序列，改变路径大小与走法，比较几何演化和局域场在光学响应中的贡献。",
+      "symbols": "R 是离子位移路径的半径。按模型规定同步调节半径与走完回路的时间，几何贡献可与半径无关，局域场作用量则随 R² 增长。两种机制均可产生依赖回路先后顺序的信号。"
+    },
+    "publicDetails": [],
+    "methodsText": "Two ordered sequences of polar lattice displacements act on a degenerate electronic quartet. Varying the size and traversal of the paths tests the geometric and local-field contributions to the calculated optical response.",
+    "equation": "\\mathcal{A}_{\\rm geom}\\propto R^0,\\qquad \\mathcal{A}_{\\rm loc}\\propto R^2",
+    "symbols": "R is the radius of the ionic displacement loop. In the specified finite-speed protocol the geometric contribution can stay constant with radius, while the action of the local field grows quadratically. Both can produce an order-sensitive signal."
+  },
+  {
+    "id": "TB-W012",
+    "slug": "equilibrium-response-at-imaginary-frequency",
+    "topic": "Condensed matter physics",
+    "direction": "Cavity materials",
+    "title": "Imaginary-frequency response from absorbed work in a passively loaded cavity",
+    "summary": "Material calculations often give the susceptibility on the imaginary-frequency axis. In a passively loaded cavity, the work done by a suitable real-time force measures a selected displacement response on that axis.",
+    "question": "Can an equilibrium response at imaginary frequency be measured without first reconstructing the entire real-frequency susceptibility?",
+    "result": "For a passive system in linear response, an appropriately weighted weak drive turns the absorbed work into a direct measure of a selected imaginary-frequency response. In a passive phonon–photon model, the response can decrease at nonzero imaginary frequency even though the static response is unchanged.",
+    "conditions": [
+      "The system is in equilibrium and responds linearly to a calibrated weak source.",
+      "The relevant cavity coupling and absorbed work must be accessible in the chosen measurement channel."
+    ],
+    "verification": "unverified",
+    "recordVersion": "1.2",
+    "references": [
+      {
+        "title": "Casimir-Lifshitz Theory for Cavity Modification of Ground-State Energy",
+        "url": "https://doi.org/10.1103/v79d-tty5"
+      }
+    ],
+    "highlightFigure": "figures/highlight-TB-W012.svg",
+    "context": [
+      "Equilibrium calculations of cavity-modified materials use a response function evaluated on the imaginary-frequency axis. In Casimir–Lifshitz descriptions, the redistribution of spectral weight across frequencies matters for the ground-state energy [1]. Spectroscopy, by contrast, directly accesses oscillations at real frequencies and often resolves only a few resonances well.",
+      "For a material coupled to a passive cavity, we ask whether a chosen value of the imaginary-frequency displacement susceptibility can be determined from the energy absorbed during a real-time experiment. The choice of the applied force matters because its spectrum sets the weight assigned to each absorption frequency."
+    ],
+    "interpretation": [
+      "A calibrated weak force with the appropriate spectral weighting converts the target susceptibility into an integrated work measurement. That provides access to a particular equilibrium response even when uncertainties in separate resonance parameters make reconstruction from fitted peaks difficult.",
+      "The phonon–photon example gives a reason to measure more than the static susceptibility. Two configurations have the same zero-frequency response but separate at nonzero imaginary frequency. Finite drive bandwidth leaves parts of the absorption integral unmeasured. Their contribution sets the precision required to distinguish the configurations."
+    ],
+    "figureAlt": "A cavity and an applied field illustrate the relation between absorption and equilibrium response.",
+    "zh": {
+      "title": "由吸收功确定无源负载光腔的虚频响应",
+      "summary": "实验通常在实频率上测量吸收谱，而平衡理论常用虚频率上的响应函数。两者之间的联系使我们能为一个选定的理论量设计相应的吸收测量。",
+      "context": [
+        "计算光腔对材料平衡性质的影响时，常需用到虚频轴上的响应函数。在卡西米尔–利夫希茨理论中，各频段之间谱权重的重新分配会影响基态能量[1]。实验直接测量的通常是实频谱，而且往往只有少数共振峰能得到精确分辨。",
+        "对于耦合到无源腔的材料，我们考察能否通过一次实时间驱动所做的功，测定某个给定虚频处的位移响应。外力的时间波形是问题的一部分：它决定各实频处的吸收对总功分别贡献多少。"
+      ],
+      "question": "能否直接测出给定虚频处的响应，而省去先重建整个实频响应函数这一步？",
+      "result": "在线性响应范围内，对无源腔施加频谱权重合适的弱驱动，系统吸收的功便能测量选定的虚频响应。在一个声子与光子耦合的模型中，耦合前后的静态响应相同，非零虚频处的响应却可以减弱。",
+      "interpretation": [
+        "在弱驱动的线性响应区，选择合适的频谱权重后，测量总吸收功就能得到目标虚频处的响应。即使单个共振峰的参数难以分别拟合，也有机会直接约束平衡态计算所需的那一个量。",
+        "声子–光子模型给出一个具体场景：两种构型的静态位移响应相同，非零虚频处的响应却不同。实验能否分辨二者，取决于两条响应曲线相差多少，也取决于驱动带宽以外的吸收对总功贡献多少。"
+      ],
+      "conditions": [
+        "腔和介质处于平衡，所施加的弱源在线性响应范围内。",
+        "实验能够标定所用通道的驱动，并测得该通道对应的吸收功。"
+      ],
+      "figureAlt": "外场驱动载有介质的腔，吸收的能量联系着谱学测量与平衡响应。",
+      "publicDetails": [
+        {
+          "heading": "虚频响应对应怎样的实验量？",
+          "text": "这里的虚频是用来计算响应函数的自变量。实验仍然在实时间内施加弱驱动；驱动在各个实频率上的能量分布，决定了各段吸收谱在一次总吸收功测量中所占的权重。换一个目标虚频，所需的权重也随之变化。"
+        }
+      ],
+      "methodsText": "以标定过的弱驱动测量吸收功，对不同频率的吸收作加权，从而将其与选定虚频处的平衡响应相联系。",
+      "symbols": "χ″ 是推迟位移响应的吸收部分。使弱驱动力的谱强度正比于 1/(ω² + ξ²)，吸收功便给出虚频响应 χ(iξ)。被动腔加载可压低 ξ > 0 时的响应，同时保持静态 χ(0) 不变。"
+    },
+    "publicDetails": [
+      {
+        "heading": "What the experiment actually measures",
+        "text": "The imaginary frequency is the argument of an equilibrium susceptibility. The experiment uses a real-time weak drive. Its distribution of energy over ordinary frequencies determines how strongly each part of the absorption spectrum enters the total work. Different target imaginary frequencies generally require different weights."
+      }
+    ],
+    "methodsText": "A calibrated weak drive probes the absorbed work. Weighting the frequency-dependent absorption relates this observable to the equilibrium response at a chosen imaginary frequency.",
+    "equation": "\\chi(i\\xi)=\\frac{2}{\\pi}\\int_0^\\infty\\frac{\\omega\\,\\chi^{\\prime\\prime}(\\omega)}{\\omega^2+\\xi^2}\\,d\\omega",
+    "symbols": "χ″ is the absorptive part of the retarded displacement response. A calibrated weak force with spectral intensity proportional to 1/(ω² + ξ²) weights the absorbed work to measure χ(iξ). Passive cavity loading can suppress χ(iξ) at ξ > 0 while leaving χ(0) fixed."
+  },
+  {
+    "id": "TB-W013",
+    "slug": "dynamical-selection-of-ferroic-orientation",
+    "topic": "Condensed matter physics",
+    "direction": "Ferroic order",
+    "title": "Cavity-induced selection of ferroic axes at vanishing static bias",
+    "summary": "Two structural axes can have equal energy while a finite barrier still separates them. The model shows how frequency-dependent coupling to a cavity can select orientations even when its static bias vanishes.",
+    "question": "If the preferred axis of a ferroic structure switches as the cavity is changed, must the intermediate state be free to rotate continuously?",
+    "result": "The cavity model exhibits discrete orientation selection despite vanishing static coupling. At coexistence, equal energies of two candidate axes can occur while other orientations still cost energy. The distinction is visible in the angular free-energy landscape.",
+    "conditions": [
+      "The analysis treats an equilibrium structural order parameter coupled to a frequency-dependent cavity environment with vanishing static bias.",
+      "It concerns the orientational energy landscape of the model."
+    ],
+    "verification": "unverified",
+    "recordVersion": "1.2",
+    "references": [
+      {
+        "title": "The ferroelectric photo ground state of SrTiO₃: Cavity materials engineering",
+        "url": "https://doi.org/10.1073/pnas.2105618118"
+      }
+    ],
+    "highlightFigure": "figures/highlight-TB-W013.svg",
+    "context": [
+      "Coupling a lattice mode to a cavity can alter structural energetics in equilibrium. Calculations on quantum paraelectric SrTiO₃, for example, predict that coupling to cavity fluctuations can stabilize a ferroelectric ground state [1]. Once an ordered phase has several possible orientations, a further question arises: what selects its axis in the absence of a static orienting field?",
+      "A switch between two observed axes admits distinct interpretations. The order parameter could rotate through nearly degenerate intermediate directions, or the two minima could exchange stability across a finite barrier. We calculate the angular free energy of a structural order parameter whose cavity coupling vanishes at zero frequency."
+    ],
+    "interpretation": [
+      "At the switch, the two easy axes can be degenerate while a finite angular barrier survives. Each axis has two opposite orientations, so the model admits four coexisting directions. The barrier fixes a physically relevant energy scale that cannot be read off from the equality of the endpoint energies.",
+      "Rotating the cavity polarization interchanges the preference for the two axes in the model. Comparing the free energy near the axes with its value at intermediate angles would distinguish discrete selection by the dynamical environment from a continuously soft orientational mode."
+    ],
+    "figureAlt": "Several preferred directions illustrate the angular dependence of structural order.",
+    "zh": {
+      "title": "零静态偏置下光腔对铁性易轴的选择",
+      "summary": "在一个与腔耦合的铁性模型中，即使没有静态定向场，随频率变化的耦合也能选择易轴。当两个正交方向的自由能恰好相等时，中间取向仍需付出能量。",
+      "context": [
+        "平衡态下的腔–晶格耦合可以改变结构相的能量。例如，针对量子顺电体钛酸锶的计算预测，腔场涨落能够稳定铁电基态[1]。当有序相本身允许多个取向时，还要回答另一个问题：没有静态偏置场，什么能选定序参量的易轴？",
+        "实验若只看到易轴从一个方向切换到另一个方向，既可能是中间各个角度近乎等能，也可能是两个离散的能量极小值隔着势垒交换了稳定性。我们计算序参量转动时的自由能，并令腔耦合在零频处消失，以分辨这两种情形。"
+      ],
+      "question": "腔的静态耦合为零时，非零频率的耦合能否引起易轴切换？在切换点，角向自由能是什么形状？",
+      "result": "所研究的各向异性腔可以改变两个正交轴的相对稳定性。两条轴在切换点等能，但轴与轴之间仍有能垒。沿任一条轴的两个相反取向也等价，于是出现四个共存取向。",
+      "interpretation": [
+        "在易轴切换点，两条轴可以严格等能，而相邻取向之间仍隔着有限势垒。每条轴又允许两个相反方向，所以共有四个离散取向共存。端点等能给出了共存条件，却不能给出序参量从一个取向转向另一个取向所需的能量。",
+        "在模型中转动腔场偏振，可对调两条轴的能量高低。除了比较两条轴，还可以测量序参量位于中间角度时的能量代价，由此区分动态腔环境选出的离散取向与真正变软的连续转动模式。"
+      ],
+      "conditions": [
+        "结构序参量与各向异性腔环境耦合，腔的静态定向作用为零。",
+        "结论针对所研究的平衡自由能；其他晶格各向异性可以改变材料中的竞争关系。"
+      ],
+      "figureAlt": "角向自由能在若干离散方向取极小值。",
+      "publicDetails": [
+        {
+          "heading": "转动腔偏振可检验什么？",
+          "text": "在该模型中，将腔偏振旋转九十度会对调两条轴的偏好，而切换点的四重势垒对这次旋转保持不变。分别追踪能谷深浅和谷间势垒，可检验实验中的轴切换是否与这项动力学机制相符。"
+        }
+      ],
+      "methodsText": "在光腔中计算结构序参量随取向改变的自由能。即使耦合的静态分量为零，计算仍保留其频率依赖。",
+      "symbols": "共存时，x、y 两条易轴的自由能相等，每条轴各有两个相反取向。腔偏振旋转 90° 可反转轴向偏好，共存点的四重角势垒仍然存在。"
+    },
+    "publicDetails": [
+      {
+        "heading": "Rotating the cavity polarization",
+        "text": "In the model, rotating the cavity polarization by ninety degrees reverses the preference between the axes while leaving the fourfold barrier at coexistence invariant. Tracking depths and barriers separately would test whether an observed switch is compatible with this dynamical mechanism."
+      }
+    ],
+    "methodsText": "The calculation evaluates the angular free energy of a structural order parameter in a cavity, including the frequency dependence of the coupling even when its static component vanishes.",
+    "equation": "F(0)=F(\\pi/2),\\qquad \\Delta F_{\\rm barrier}>0",
+    "symbols": "At coexistence the x and y axes have equal free energy, with two opposite orientations along each axis. A 90° rotation of the cavity polarization reverses the axis preference on either side of coexistence and preserves the fourfold barrier at coexistence."
+  },
+  {
+    "id": "TB-W016",
+    "slug": "waiting-time-response-in-spin-correlation-measurements",
+    "topic": "Quantum science",
+    "direction": "Spin sensing",
+    "title": "Identifying a common waiting response in finite-duration spin correlation measurements",
+    "summary": "In a spin sensor, the state used to store a record can also affect how the environment evolves during a waiting interval. The study identifies the signal for a common physical waiting condition while keeping finite writing and readout windows.",
+    "question": "When two records experience different sensor-conditioned dynamics between writing and reading, which feature of a measured correlation belongs to a common physical wait?",
+    "result": "In the model, a combination of separately measured means identifies the response the same instrument would register if both records underwent the specified zero-spin-projection wait. The readout is generally a cross-response between the written and detected operators, and the inference also allows dissipative waiting dynamics.",
+    "conditions": [
+      "The waiting dynamics preserve the relevant sensor populations.",
+      "Writing and readout have finite durations, and the same instrument is compared across acquisitions."
+    ],
+    "verification": "unverified",
+    "recordVersion": "1.2",
+    "references": [
+      {
+        "title": "High-resolution correlation spectroscopy of ¹³C spins near a nitrogen-vacancy centre in diamond",
+        "url": "https://doi.org/10.1038/ncomms2685"
+      }
+    ],
+    "highlightFigure": "figures/highlight-TB-W016.svg",
+    "context": [
+      "Correlation spectroscopy with a nitrogen-vacancy center can reveal the motion of nearby nuclear spins over delays much longer than an individual sensing window [1]. A pair of pulses writes and reads an environmental record, making the delay dependence an experimentally accessible probe of spin dynamics.",
+      "The sensor that stores the record can also change the environment’s Hamiltonian during the wait. Two runs at the same nominal delay may then probe different evolutions. We ask which correlation a finite-duration measurement can assign to a common, physically specified waiting condition when the actual records experience different sensor states."
+    ],
+    "interpretation": [
+      "Combining measurements from different sensor preparations recovers the mean response for a wait in the zero-spin-projection state, under the stated population-preserving dynamics. If writing and readout couple to different environmental operators, the quantity recovered is their cross-response. The choice of pulse sequence therefore matters to the physical interpretation of a delay trace.",
+      "The comparison also puts a price on this indirect measurement. With equal single-shot variances, matching the precision of an ideal direct readout requires nine times as many shots for the three-acquisition combination. That cost can be weighed against the longer delays or waiting conditions accessible in a particular sensor."
+    ],
+    "figureAlt": "Separated writing and readout windows mark the waiting interval in a spin measurement.",
+    "zh": {
+      "title": "有限时长自旋关联测量中共同等待演化响应的提取",
+      "summary": "用自旋探测环境时，写入和读出之间会有一段等待时间。麻烦在于，保存记录的传感器自旋也会影响环境怎样演化。即使等了同样久，不同记录经历的物理过程仍可能不同。",
+      "context": [
+        "金刚石氮–空位色心的关联谱能在两个感测窗口之间插入较长延迟，从而分辨邻近核自旋的运动[1]。前一个脉冲在环境中留下记录，后一个脉冲读出记录，所得信号随延迟的变化提供了环境动力学的信息。",
+        "保存记录的传感器自旋也会改变等待期间的环境哈密顿量。因此，名义延迟相同的两次采集可能对应不同的环境演化。我们保留有限的写入和读出时间，考察能否从这些测量中提取出同一个指定等待条件下的关联信号。"
+      ],
+      "question": "能否从真正测到的平均信号中，推断两条记录都在自旋投影为零的条件下等待时，同一台仪器会给出什么读数？",
+      "result": "在等待期间保持相关自旋布居的模型中，三组按指定次序采集的平均信号可以给出所需响应。写入和读出不必瞬间完成，环境在等待中也可以耗散。由于写入和读出一般对应不同算符，所测量的通常是交叉响应。",
+      "interpretation": [
+        "在等待演化保持相关传感器布居的条件下，组合多种自旋制备下的测量，就能恢复传感器自旋投影为零时的平均等待响应。若写入和读出耦合的是不同环境算符，所恢复的量就是二者的交叉响应。因而，同一环境用不同读出脉冲所得的延迟曲线可以有不同的物理含义。",
+        "这种间接测量的代价也可以量化。在每次采集的单次测量方差相等时，组合三组采集来达到理想直接测量的同等精度，所需总测量次数是其九倍。这个统计代价可与特定传感器能够实现的等待条件、延迟范围一并权衡。"
+      ],
+      "conditions": [
+        "等待过程保持所涉及的传感器布居，允许保留的环境发生耗散。",
+        "各次采集使用相同仪器和有限时长的写入、读出过程。"
+      ],
+      "figureAlt": "写入与读出各占据一段有限时间，两者之间为环境的自由或条件演化时段。",
+      "publicDetails": [],
+      "methodsText": "建立同一仪器的写入、等待和读出模型，组合两次测量的均值，提取对应于同一种等待演化的响应。",
+      "symbols": "三组采集可以重建同一仪器在零自旋投影等待条件下的交叉响应。单次测量方差相等时，组合估计量达到直接读出的同一标准误差，需要九倍的总测量次数。"
+    },
+    "publicDetails": [],
+    "methodsText": "The calculation models the writing, waiting and readout stages of the same instrument. It combines the two measured means to isolate the response to a common choice of waiting dynamics.",
+    "equation": "N_{\\rm comb}=9N_{\\rm direct}\\qquad(\\delta\\bar s_{\\rm comb}=\\delta\\bar s_{\\rm direct})",
+    "symbols": "Three acquisitions recover the instrument’s cross-response for a common zero-spin-projection wait. At equal single-shot variance the combined estimator needs nine times the number of shots to reach the precision of direct readout."
+  },
+  {
+    "id": "TB-W017",
+    "slug": "critical-sensing-with-an-unknown-phase-reference",
+    "topic": "Quantum science",
+    "direction": "Quantum metrology",
+    "title": "Critical detuning sensitivity of parametric amplifiers with an unknown phase reference",
+    "summary": "Near threshold a parametric amplifier responds strongly to a small detuning. At resonance an unknown reference phase can obscure that gain in a single sensor. Distinct responses to the same detuning allow the two effects to be separated.",
+    "question": "Does the growth in sensitivity near a critical point survive if the detuning and an unknown static phase must be inferred from the same output field?",
+    "result": "In the resonant amplifier model, the detuning information per unit time can stay finite for a single sensor as threshold is approached. The analysis identifies a joint readout in which different sensor responses distinguish a common detuning from the shared phase. Its recoverable information rate then grows towards threshold, with the growth law depending on transmission.",
+    "conditions": [
+      "The model uses stable, resonant degenerate parametric amplifiers driven by vacuum noise and a shared static phase.",
+      "The analysis uses long stationary records at a fixed distance below threshold before examining the approach to threshold."
+    ],
+    "verification": "unverified",
+    "recordVersion": "1.2",
+    "references": [
+      {
+        "title": "Criticality-Enhanced Quantum Sensing with a Parametric Superconducting Resonator",
+        "url": "https://doi.org/10.1103/PRXQuantum.6.020301"
+      }
+    ],
+    "highlightFigure": "figures/highlight-TB-W017.svg",
+    "context": [
+      "Close to a parametric instability a small detuning produces a large change in the output of a resonator. Criticality-enhanced sensing with a superconducting parametric resonator has demonstrated why this large response is attractive for precision measurements [1]. Using it to estimate a frequency, however, requires identifying which part of the response a frequency change actually produced.",
+      "At resonance an unknown reference phase can mimic the change induced by detuning. We calculate the information rate for a common detuning after allowing the phase to be inferred from the same stationary record. This also permits a comparison between one amplifier and two amplifiers whose phase and frequency responses differ."
+    ],
+    "interpretation": [
+      "For one resonant sensor the recoverable detuning information can remain finite on approach to threshold. The near-degeneracy of the responses to phase and detuning persists no matter how often an identical measurement is repeated. Devices with different ratios of those responses resolve the ambiguity with a shared-phase readout.",
+      "In the pair studied, ideal transmission yields an inverse-cube growth of the information rate with fractional distance to threshold. Fixed optical loss reduces this to an inverse first power. These stationary limits specify both the opportunity for gain and the resources a precision comparison must control: the phase reference, transmission, and the time available below threshold."
+    ],
+    "figureAlt": "Two measurement conditions compare critical sensing with a known and an unknown phase.",
+    "zh": {
+      "title": "相位参考未知时参量放大器的临界失谐灵敏度",
+      "summary": "共振参量放大器接近阈值时，输出对失谐十分敏感。但若泵浦与接收器之间的相位未知，相位偏差也可能使输出发生类似变化。联合读取两个响应不同的器件，可以解开这两种效应。",
+      "context": [
+        "接近参量失稳阈值时，很小的频率失谐就能引起谐振器输出的显著变化。超导参量谐振器上的临界增强传感研究已经展示了这种大响应在精密测量中的潜力[1]。不过，要用它估计频率，还需确定输出变化中有多少确实来自失谐。",
+        "在共振点附近，未知的参考相位也能引起相似的输出变化。我们让失谐和参考相位都由同一段稳态记录估计，计算由此能够提取的失谐信息率，并比较单个放大器与两个响应不同的放大器联合读出的情形。"
+      ],
+      "question": "当两个量都未知时，接近放大阈值能否持续增加单位时间内可用于估计失谐的信息？",
+      "result": "在真空噪声驱动的共振模型中，若静态相位未知，单个器件的失谐信息率在接近阈值时可以保持有界。两个器件共享相位、感受同一失谐，若它们对这两种变化的响应不同，联合测量的信息率仍可随阈值临近而增长。",
+      "interpretation": [
+        "对于单个共振传感器，即使逼近阈值，仍可区分的失谐信息率也可能保持有限。原因是失谐与相位的响应方向近乎重合，反复进行同一种测量并不能把两者分开。联合读出两台响应比例不同、共享相位参考的器件，就多出一个区分二者的观测量。",
+        "在所研究的双器件设置中，理想透射下的信息率随到阈值的相对距离按负三次幂增长；固定的光学损耗会将其降为负一次幂。要在实验中比较这种增益，须在阈值以下取得足够长的稳态记录，并同时标定透射率和相位参考。"
+      ],
+      "conditions": [
+        "放大器在阈值以下稳定运行，处于共振，两个器件共享一个静态未知相位。",
+        "先在给定阈值距离上取长时间稳态记录，再考察接近阈值的极限。"
+      ],
+      "figureAlt": "两组读出条件比较临界传感在相位已知和未知时的灵敏度。",
+      "publicDetails": [],
+      "methodsText": "将失谐与未知的共同相位视为两个待估参数，比较单个放大器和联合读出在单位时间内能提供的失谐信息。",
+      "symbols": "d 是低于阈值的相对距离，η 为透射率。两个响应不同的放大器共享未知相位 φ 时，在长时间稳态读出下，理想透射的失谐信息率按 d⁻³ 增长；固定非零损耗时按 d⁻¹ 增长。"
+    },
+    "publicDetails": [],
+    "methodsText": "The calculation compares the information per unit time available from a single amplifier with that from a joint readout. Detuning and the unknown shared phase enter the inference as distinct parameters.",
+    "equation": "\\dot{\\mathcal I}_{\\delta|\\phi}\\propto\\begin{cases}d^{-3},&\\eta=1,\\\\ d^{-1},&0<\\eta<1\\;\\mathrm{fixed}.\\end{cases}",
+    "symbols": "d is the fractional distance below threshold and η is transmission. For the two unequal amplifiers sharing an unknown phase φ, the stationary detuning-information rate diverges cubically at ideal transmission and linearly in 1/d at fixed loss."
+  },
+  {
+    "id": "TB-W018",
+    "slug": "emission-duration-and-squeezing-of-gravitational-radiation",
+    "topic": "Gravitation and cosmology",
+    "direction": "Quantum gravitational radiation",
+    "title": "Bounds on single-mode graviton squeezing from a coherent axion source",
+    "summary": "An extended source can emit correlated graviton pairs into many outgoing modes. Stretching a smooth source history need not concentrate enough of those correlations in any one mode to produce strong squeezing.",
+    "question": "When a coherent source radiates for longer, do the fluctuations of an optimally chosen outgoing wave packet necessarily fall further below the vacuum level?",
+    "result": "For a prescribed coherent axion source in the leading pair-production approximation, the work bounds squeezing for every normalized outgoing mode. In a family of smoothly stretched source histories at fixed peak occupation, the ceiling approaches a lifetime-independent value even though the total pair weight can grow.",
+    "conditions": [
+      "The source is prescribed and undepleted, and radiation propagates on a flat background in the stated approximation.",
+      "The lifetime-independent bound concerns smooth rescaling with fixed peak occupation and spatial profile."
+    ],
+    "verification": "unverified",
+    "recordVersion": "1.2",
+    "references": [
+      {
+        "title": "Superradiant Axionic Black-Hole Clouds as Seeds for Graviton Squeezing",
+        "url": "https://doi.org/10.1103/9crd-zj6l"
+      }
+    ],
+    "highlightFigure": "figures/highlight-TB-W018.svg",
+    "context": [
+      "A coherent axion cloud has been proposed as a source of correlated graviton pairs and gravitational-wave squeezing [1]. Squeezing refers to reduced fluctuations in a quadrature of a normalized radiation mode. Integrated pair production counts contributions from many modes and therefore does not determine how much squeezing can be collected in a single wave packet.",
+      "We isolate that distinction for a prescribed coherent source. Its spatial profile and peak occupation are fixed while its emission history is lengthened. The question is whether optimizing the outgoing wave packet can convert the extra duration into unbounded single-mode squeezing within the leading pair-production treatment."
+    ],
+    "interpretation": [
+      "For a smoothly stretched pulse, the upper bound applying to every output mode approaches a value independent of source lifetime. More pairs in total are consistent with that ceiling because their correlations can be spread among different outgoing wave packets. This limits what can be inferred about a detector-selected mode from an integrated emission rate.",
+      "The way in which duration is increased is physically relevant. With a growing plateau and fixed-width Gaussian switching, the available upper bound instead grows at most logarithmically. The estimate constrains possible squeezing without predicting that a real source saturates it. Both results use an undepleted source on the stated flat background."
+    ],
+    "figureAlt": "A localized source sends radiation into an extended outgoing wave.",
+    "zh": {
+      "title": "相干轴子源辐射中单模引力子压缩的上界",
+      "summary": "一个长时间辐射的相干轴子源可以产生更多关联的引力子对。这些关联可能分布在许多波包中，因此总的成对产生权重增加，并不直接决定某一个出射波包能达到多强的压缩。",
+      "context": [
+        "已有研究提出，相干轴子云可产生关联引力子对，并导致引力辐射的压缩[1]。压缩指一个归一化辐射模式的某个正交分量涨落低于真空值，而总粒子对数累加了许多模式的贡献。即使总辐射不断增加，一个可选波包究竟能获得多少压缩仍需单独计算。",
+        "我们固定一个给定相干源的空间分布和峰值占据数，延长其辐射过程，在最低阶成对产生近似中考察所有归一化出射波包。所要判断的是，即使允许事后选择压缩最强的波包，源持续得更久是否必然带来更强的单模压缩。"
+      ],
+      "question": "如果允许任意选择归一化的出射波包，只延长源的寿命，能得到的最大单模压缩是否会持续增强？",
+      "result": "在给定相干轴子源和主导阶成对产生近似下，我们对全部归一化出射模式的压缩参数给出了同一个上界。固定源的峰值占据数和空间形状，将整个平滑时间包络拉长，上界会趋向一个与寿命无关的值。",
+      "interpretation": [
+        "将光滑包络整体拉长时，适用于所有出射模式的压缩上界趋于一个与源寿命无关的值。总粒子对数仍可增长，因为新增关联可以分布在其他波包中。这就限制了仅凭总辐射率能够对探测器选定模式的涨落作出的推断。",
+        "延长辐射的方式也很重要。如果只延长平台，开关过程保持固定宽度的高斯形状，则所得上界至多随时长呈对数增长。这个估计给出允许的最大量级，实际模压缩是否达到它还取决于源和波包。两项结果均采用给定的平直背景与无耗竭源近似。"
+      ],
+      "conditions": [
+        "给定源且忽略其耗尽，在平直背景上计算主导阶产生的引力子对。",
+        "与寿命无关的上界针对固定峰值和空间形状、平滑拉伸全部时间包络的一族源。"
+      ],
+      "figureAlt": "局域相干源发出持续一段时间的引力辐射，探测对象为选定的出射波包。",
+      "publicDetails": [
+        {
+          "heading": "“任意出射模式”的含义",
+          "text": "每个波包都要按同一量子场规范归一化。研究给出的上界对所有这样的波包同时成立，因此即使事后选择压缩最强的那个，也受同一上界约束。这个上界约束可达到的压缩量，不能直接当作某个波包压缩量的预测值。"
+        }
+      ],
+      "methodsText": "将成对产生振幅投影到归一化的出射模式上，在固定峰值占据数和空间分布的条件下改变给定源的持续时间。",
+      "symbols": "rf 是归一化出射模式 f 的领阶压缩参数。保持轴子源的空间轮廓与峰值占据数不变，平滑拉长脉冲时，所有单模压缩仍有有限的渐近上界，而总配对权重可以增长。"
+    },
+    "publicDetails": [
+      {
+        "heading": "What a bound for every mode means",
+        "text": "All candidate wave packets are normalized using the same field convention. The bound applies simultaneously to every such packet, including one selected after the calculation to maximize squeezing. It limits attainable squeezing without specifying the actual squeeze parameter of an individual packet."
+      }
+    ],
+    "methodsText": "The calculation projects the pair-production amplitude onto normalized outgoing modes, then varies the duration of the prescribed source at fixed peak occupation and spatial profile.",
+    "equation": "\\sup_{\\lVert f\\rVert=1}r_f(\\tau)\\le B(\\tau),\\qquad B(\\tau)\\longrightarrow B_{\\infty}<\\infty",
+    "symbols": "rf is the leading-order squeezing of normalized outgoing mode f. Stretching a smooth axion pulse at fixed spatial profile and peak occupation leaves a finite lifetime-independent ceiling, even when total pair weight increases."
+  },
+  {
+    "id": "TB-W019",
+    "slug": "stability-and-response-of-cosmological-perturbations",
+    "topic": "Gravitation and cosmology",
+    "direction": "Cosmological perturbation theory",
+    "title": "Stability bounds on the quasistatic gravitational response in kinetic gravity braiding",
+    "summary": "In a class of scalar-field cosmologies, stability over an interval of cosmic history constrains the largest quasistatic gravitational response attained in that interval. Predicting the response at an observed wavelength requires its time evolution as well.",
+    "question": "Can a perturbation stability test by itself put a lower bound on the response of gravity to a matter-density perturbation at a specified wavelength?",
+    "result": "For the class of single-scalar models studied, a stability inequality gives a history-dependent lower bound on the maximum asymptotic quasistatic response when an additional integral condition is met. A finite-wavelength mode is sensitive to its evolution across the interval, so the limiting bound does not directly fix the growth of that mode.",
+    "conditions": [
+      "The comparison concerns single-scalar kinetic gravity braiding (KGB) with constant Planck mass, minimal matter coupling and luminal tensor propagation.",
+      "The bound concerns a positive-density interval with a dark-energy equation of state below −1 and a condition on the background history."
+    ],
+    "verification": "unverified",
+    "recordVersion": "1.2",
+    "references": [
+      {
+        "title": "Imperfect dark energy from kinetic gravity braiding",
+        "url": "https://doi.org/10.1088/1475-7516/2010/10/026"
+      }
+    ],
+    "highlightFigure": "figures/highlight-TB-W019.svg",
+    "context": [
+      "In kinetic gravity braiding, the scalar and metric perturbations are kinetically mixed. This framework permits stable cosmological histories with a dark-energy equation of state below −1 [1]. Such histories raise an observational question: how much can gravity’s response to matter density resemble that of general relativity while the perturbations remain stable?",
+      "Stability is imposed throughout an interval of cosmic history. Galaxy surveys, by contrast, probe modes at finite wavelength and particular epochs. We derive a constraint on the maximum short-wavelength quasistatic response attained during the interval, then examine what is required to connect that limiting statement to a finite-wavelength measurement."
+    ],
+    "interpretation": [
+      "In the stated constant-Planck-mass, minimally coupled class, an additional integral condition on the background makes stability a lower bound on the maximum quasistatic response. This excludes histories that keep the response below that bound throughout the chosen interval. A single measurement of the equation of state at one redshift does not supply all the information entering the condition.",
+      "Finite-wavelength growth retains memory of the mode’s earlier evolution. Comparing models with data therefore calls for integrating the finite-wavelength perturbations on the same background and checking convergence to the quasistatic response as wavelength decreases. The resulting comparison relates a constraint on an entire history to the scales and epochs actually sampled."
+    ],
+    "figureAlt": "Curves at different scales illustrate that perturbation response depends on wavelength.",
+    "zh": {
+      "title": "动能引力编织模型中准静态引力响应的稳定性界限",
+      "summary": "星系巡天在有限尺度上测量物质聚集，而理论稳定性条件常能写成短波极限下的不等式。两者的差别在于，这个不等式约束的是哪一个量，以及要对多长一段宇宙历史取值。",
+      "context": [
+        "动能引力编织理论中，标量扰动与度规扰动的动能项相互耦合。这类模型容许暗能量状态方程参数低于 −1，同时保持扰动稳定[1]。由此产生一个可观测的问题：在这样的演化阶段，引力对物质密度的响应能在多大程度上接近广义相对论的预期？",
+        "稳定性条件必须在一段宇宙演化历史上成立，而星系巡天测量的是特定时期、有限波长的扰动。我们先约束这段历史中短波准静态响应所达到的最大值，再考察如何把这一极限情形与观测尺度上的物质增长联系起来。"
+      ],
+      "question": "能否从扰动稳定性推出一个下界？这个下界针对某一时刻、某一波长，还是一段时间里短波响应达到的最大值？",
+      "result": "在所研究的动能引力编织（KGB）单标量场模型中，若背景演化满足附加积分条件，扰动稳定性就给出渐近准静态引力响应在该时段内最大值的下界。对指定的有限波长，仍须求解线性扰动的演化，方能预言物质如何增长。",
+      "interpretation": [
+        "在普朗克质量恒定、物质最小耦合的这类模型中，若背景演化还满足一个积分条件，稳定性就要求准静态响应在所考察时段内至少有一刻达到给定下限。整个时段都低于该下限的背景因而被排除。只在某一红移处测得状态方程参数，还不足以判断这个积分条件。",
+        "有限波长模式的增长还保留了先前演化的信息。与数据比较时，可以在同一背景下逐个演化观测波长的扰动，并检查波长减小时是否趋近准静态解。这样才能把针对整个时段的理论约束，转化为对特定尺度和红移可检验的预言。"
+      ],
+      "conditions": [
+        "标量场与物质最小耦合，有效普朗克质量恒定，张量扰动以光速传播。",
+        "选定时段内相关暗能量组分密度为正、状态方程参数小于 −1，背景历史另须满足积分条件。"
+      ],
+      "figureAlt": "图中不同曲线表示不同波长的扰动响应。",
+      "publicDetails": [],
+      "methodsText": "在给定的宇宙学时间区间内对标量稳定性条件积分，比较所得准静态响应界限与有限波长模式在同一时段的演化。",
+      "symbols": "μ∞ 是小尺度准静态引力响应。λ₁ 由正能量密度幻能区间的膨胀历史确定，是带权狄利克雷问题的最低本征值。该稳定性下界适用于普朗克质量恒定的正则单标量动力学引力编织模型。"
+    },
+    "publicDetails": [],
+    "methodsText": "The analysis integrates a scalar stability condition over a prescribed cosmological interval and compares the resulting bound on the quasistatic response with the evolution of a finite-wavelength mode.",
+    "equation": "\\sup_{a_i\\le a\\le a_f}[\\mu_\\infty(a)-1]\\ge\\frac{1}{2\\lambda_1-1},\\qquad\\lambda_1>\\tfrac12",
+    "symbols": "μ∞ is the small-scale quasistatic gravitational response. λ₁ is the lowest weighted Dirichlet eigenvalue calculated from the expansion history over a positive-density phantom interval. This stability bound applies to regular single-scalar kinetic gravity braiding with constant Planck mass."
+  }
+]
