@@ -30,7 +30,9 @@ const workId = path.match(/^work\/(TB-W\d+)\//)?.[1];
       const current = document.documentElement.lang.startsWith('zh') ? 'zh' : 'en';
       const offline = location.protocol === 'file:';
       const explicit = offline && new URL(location.href).searchParams.get('tb-lang');
-      let preferred = 'en';
+      // A shared Chinese URL explicitly selects the Chinese edition.
+      if (!offline && current === 'zh') return;
+      let preferred = current;
       try {
         const saved = localStorage.getItem('torchbearer.locale');
         if (saved === 'zh' || saved === 'en') preferred = saved;
