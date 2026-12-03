@@ -1,7 +1,7 @@
 ---
 import Formula from './Formula.astro';
 import WorkTitle from './WorkTitle.astro';
-import {workUrl,verified,status,figureSrc,localWork,trailsFor} from '../lib/catalogue.js';
+import {workUrl,verified,status,figureSrc,href,localWork,trailsFor} from '../lib/catalogue.js';
 const {record,lang}=Astro.props; const work=localWork(record,lang); const trails=trailsFor(record);
 ---
 <article class="work-row" data-record data-work-id={record.id} data-paths={trails.map(trail=>trail.map(node=>node.id).join('/')).join(' ')} data-state={work.verification}>
@@ -9,5 +9,9 @@ const {record,lang}=Astro.props; const work=localWork(record,lang); const trails
  <h4><a href={workUrl(work,lang)}><WorkTitle {work} {lang}/></a></h4><p>{work.summary}</p>
  <Formula expression={work.equation} compact/>
  </div>
- {(work.figurePanel||work.highlightFigure)&&<a class="work-art" href={workUrl(work,lang)} aria-label={work.title}><img loading="lazy" src={figureSrc(work)} alt={work.figureAlt||work.title} /></a>}
+ {(work.figurePanel||work.highlightFigure)&&<a class:list={['work-art',{thumbnail:work.thumbnailFigure}]} href={workUrl(work,lang)} aria-label={work.title}><img loading="lazy" src={work.thumbnailFigure ? href(work.thumbnailFigure) : figureSrc(work)} alt={work.figureAlt||work.title} /></a>}
 </article>
+<style>
+ .work-art.thumbnail { padding: 0; }
+ .work-art.thumbnail img { width: 100%; max-height: none; aspect-ratio: 3 / 2; object-fit: cover; }
+</style>

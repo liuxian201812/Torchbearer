@@ -83,8 +83,8 @@
         "只取光学态之间弹性响应差异的最低阶，并考察声学声子主导拉曼散射的低温区间。",
         "从各向同性介质推广到各向异性晶体时，还需区分晶体对称性与弹性偶极张量的条件。双中心相对相干的标度要求完整响应分布互为平移，且间距小于热声子的典型波长。"
       ],
-      "figureAlt": "静态形变与声子散射分别探测同一光学跃迁的两种弹性效应。",
-      "figureCaption": "静态形变与声子散射分别探测同一光学跃迁的两种弹性效应。",
+      "figureAlt": "青色声波波面穿过晶格中的两个橙色光学中心。左侧中心附近的弧线表示散射波面。",
+      "figureCaption": "静态应变引起的光谱线位移可测出弹性偶极差。热声子在光学中心的基态和激发态上散射不同，使光学跃迁退相干。同一基质中，若两个中心的弹性偶极差张量相同，且各自的拉曼散射均接近理论下限，两者的低温频率涨落就必然正相关。",
       "publicDetails": [],
       "additionalFigureAlt": "分处两个位置的光学中心受到同一个长波声学振动的扰动。",
       "additionalFigureCaption": "分处两个位置的光学中心受到同一个长波声学振动的扰动。",
@@ -95,9 +95,16 @@
       "methodsText": "我们由光跃迁前后声学声子散射的差异计算低温拉曼线宽。在弹性偶极矩的变化给定时，对模型允许的弹性参数求线宽系数的最小值。对于一对光学中心，再比较两者对同一热声子场的完整空间响应，以求频率噪声的关联。",
       "symbols": "对弹性刚度给定的各向同性固体，在弱光学对比极限下，非零的静水弹性偶极差使单中心 Raman 线宽的 T⁷ 系数具有正下界。若相距 R 的两中心经平移后完整散射响应重合，且 R 远小于热声子的波长，相对光学相干的衰减率按 R²T⁹ 缩放。"
     },
-    "highlightFigure": "figures/work-101.svg",
-    "figureAlt": "Static deformation and acoustic scattering are two probes of the same optical transition.",
-    "figureCaption": "Static deformation and acoustic scattering are two probes of the same optical transition.",
+    "highlightFigure": "figures/raman-phonon-mechanism.webp",
+    "thumbnailFigure": "figures/raman-phonon-thumbnail.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800,
+    "figureKey": [
+      {"mark": "center", "label": "Optical centers"},
+      {"mark": "wave", "label": "Acoustic wavefronts"}
+    ],
+    "figureAlt": "Teal acoustic wavefronts pass through two orange optical centers in a crystal. Curved fronts near the left center show the scattered wave.",
+    "figureCaption": "The shift of an optical line under static strain measures the elastic-dipole change. Thermal phonons scatter differently from the ground and excited states, dephasing the optical transition. Two centers in the same host with identical elastic-dipole changes must have positively correlated low-temperature frequency fluctuations when both are near their minimum local Raman scattering strength.",
     "publicDetails": [],
     "additionalFigureAlt": "The long-wavelength acoustic displacement is shared by two distinct optical centers.",
     "additionalFigureCaption": "The long-wavelength acoustic displacement is shared by two distinct optical centers.",

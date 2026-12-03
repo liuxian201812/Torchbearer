@@ -2,8 +2,9 @@
 import Page from '../layouts/Page.astro';
 import WorkRow from '../components/WorkRow.astro';
 import WorkTitle from '../components/WorkTitle.astro';
+import FigureImage from '../components/FigureImage.astro';
 import FilterOptions from '../components/FilterOptions.astro';
-import {works,localWork,uniqueNodes,filterTrail,taxonomyPath,workUrl,href,tr,url,categoryLabel,verified} from '../lib/catalogue.js';
+import {works,localWork,uniqueNodes,filterTrail,taxonomyPath,workUrl,tr,url,categoryLabel,verified} from '../lib/catalogue.js';
 import {searchDocument} from '../lib/search-document.js';
 const {lang,path}=Astro.props;
 const t=(en,zh)=>tr(lang,en,zh);
@@ -30,19 +31,16 @@ const indexJSON=JSON.stringify(listed.map(searchDocument)).replace(/</g,'\\u003c
    {featured && <figure class="featured-result">
     <div class="figure-meta">
      <span class="verification"><span aria-hidden="true">✓</span> {t('Human-verified','已有核验')}</span>
-     <span class="figure-source"><bdi>{featured.id}</bdi> · {t('Fig. 1','图 1')}</span>
+     <span class="figure-source"><bdi>{featured.id}</bdi> · {t('Physical mechanism','物理机制')}</span>
     </div>
     <a class="figure-link" href={workUrl(featured,lang)}>
-     <img src={href('figures/raman-correlation-bound.svg')} width="636" height="407" alt={t(
-      'Allowed low-temperature noise correlations between two optical centers. The lower bound falls from 1 at J/m = 1 to zero at J/m = 2 and −0.5 at J/m = 4.',
-      '两个光学中心低温噪声关联的允许范围。关联下界在 J/m = 1 时为 1，在 J/m = 2 时降至零，在 J/m = 4 时为 −0.5。'
-     )} />
+     <FigureImage work={featured} />
     </a>
     <figcaption>
      <a class="figure-title" href={workUrl(featured,lang)}><WorkTitle work={featured} {lang}/></a>
      <p>{t(
-      'For two centers in the same host with identical elastic-dipole changes and equal local Raman weights, their low-temperature frequency fluctuations must be positively correlated when that weight is less than twice its minimum.',
-      '在同一基质中，若两个中心的弹性偶极差张量相同、局域拉曼权重相等，只要该权重低于其理论最小值的两倍，两者的低温频率涨落就必然正相关。'
+      'Thermal phonons scatter differently from the ground and excited states of an optical center, broadening its spectral line. Two centers with the same elastic-dipole change in a shared host develop positively correlated frequency noise near their minimum Raman scattering strength.',
+      '热声子在光学中心的基态和激发态上散射不同，使光谱线展宽。同一晶体中，若两处的弹性偶极差张量相同，且拉曼散射都接近理论下限，两处的低温频率涨落就必然正相关。'
      )}</p>
     </figcaption>
    </figure>}
@@ -94,8 +92,7 @@ const indexJSON=JSON.stringify(listed.map(searchDocument)).replace(/</g,'\\u003c
  }
  .verification { color: light-dark(#146057, #8ed1c4); }
  .figure-source { color: var(--muted); font-variant-numeric: tabular-nums; }
- .figure-link { display: block; border: 1px solid var(--line); }
- .figure-link img { width: 100%; height: auto; }
+ .figure-link { display: block; border: 1px solid var(--line); text-decoration: none; }
  .featured-result figcaption { padding-block-start: .85rem; }
  .figure-title {
   color: var(--ink);

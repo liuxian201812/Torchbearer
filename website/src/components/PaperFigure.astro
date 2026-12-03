@@ -1,8 +1,11 @@
 ---
-import {figureSrc} from '../lib/catalogue.js';
+import FigureImage from './FigureImage.astro';
 const {work}=Astro.props;
 ---
 {(work.figurePanel || work.highlightFigure) && <figure class="paper-figure">
-  <div class="figure-mat"><img alt={work.figureAlt || work.title} src={figureSrc(work)} /></div>
+  <div class={work.figureKey ? 'mechanism-mat' : 'figure-mat'}><FigureImage {work}/></div>
   <figcaption>{work.figureCaption || work.figureAlt || work.title}</figcaption>
 </figure>}
+<style>
+ .mechanism-mat { overflow: hidden; border: 1px solid var(--line); }
+</style>
