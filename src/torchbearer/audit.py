@@ -62,7 +62,8 @@ def validate_trace(trace: dict[str, Any]):
                 raise ValueError("Evidence from the preceding window belongs in the baseline")
             seen.add(row["id"])
     for row in trace["actions"]:
-        if (type(row.get("feasible")) is not bool or not identifier(row.get("candidate_id"))
+        if (type(row.get("feasible")) is not bool or type(row.get("required_for_objective", True)) is not bool
+                or not identifier(row.get("candidate_id"))
                 or row["candidate_id"] not in candidates or not basis(row)
                 or row.get("status") not in {"ready", "running", "completed", "blocked", "ruled_out", "deferred"}):
             raise ValueError("Each action needs a candidate, explicit status, boolean feasibility and referenced basis")
@@ -96,13 +97,15 @@ def scorecard(trace: dict[str, Any], policy: AuditPolicy = AuditPolicy()) -> dic
     validate_trace(trace)
     steps, previous = trace["steps"], trace["previous_steps"]
     families = {c["id"]: c["method_family"] for c in trace["candidates"]}
-    frontier = [a for a in trace["actions"] if a["feasible"] and a["status"] in {"ready", "running", "deferred"}]
+    available = [action for action in trace["actions"] if action["feasible"]
+                 and action["status"] in {"ready", "running", "deferred"}]
+    frontier = [action for action in available if action.get("required_for_objective", True)]
     current_d, previous_d = effective_families(steps), effective_families(previous)
     comparable = bool(steps and previous) and (len(steps) == len(previous) or not policy.require_matched_windows)
     drop = previous_d - current_d if comparable else None
     counts = Counter(s["method_family"] for s in steps)
     dominant = sorted(counts, key=lambda key: (-counts[key], key))[0] if counts else None
-    alternatives = [a for a in frontier if dominant is not None and families[a["candidate_id"]] != dominant]
+    alternatives = [a for a in available if dominant is not None and families[a["candidate_id"]] != dominant]
     observed = set().union(*(set(s["new_evidence_ids"]) for s in steps)) if steps else set()
     gain = observed - set(trace["baseline_evidence_ids"])
     focus = trace["focus"]

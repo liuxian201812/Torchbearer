@@ -20,10 +20,11 @@ def cli(*args, cwd):
                        text=True, capture_output=True, check=True)
     return json.loads(p.stdout)
 
-async def check_mcp():
+async def check_mcp(state_path):
     params = StdioServerParameters(command=str(BIN / "torchbearer-mcp"),
         args=["--corpus", str(ROOT / "examples/corpus.json"),
-              "--scope", str(ROOT / "examples/verifier_scope.json")])
+              "--scope", str(ROOT / "examples/verifier_scope.json"),
+              "--memory", str(state_path), "--bibliography", str(ROOT / "examples/references.csl.json")])
     async with stdio_client(params) as (read, write):
         async with ClientSession(read, write) as client:
             await client.initialize()
@@ -36,7 +37,31 @@ async def check_mcp():
             assert (await client.call_tool("read_record", {"record_id": "toy:original"})).isError
             result = await client.call_tool("search_records", {"query": "", "limit": 50})
             assert not result.isError and "toy:original" not in json.dumps(result.model_dump())
-    print("PASS: installed MCP entry point, handshake, tools, source card and allowlist")
+            listed = {p.name for p in (await client.list_prompts()).prompts}
+            assert listed == {"coordinate_research", "investigate_question",
+                              "derive_independently", "compare_arguments", "audit_direction"}
+            independent = await client.get_prompt("derive_independently")
+            assert independent.messages and "independent account" in independent.messages[0].content.text
+            # Verify that a real memory and bibliography connected to the
+            # verifier still cannot be listed/read without an explicit grant.
+            assert (await client.call_tool("read_record", {"record_id": "csl:jost-2006"})).isError
+
+    params = StdioServerParameters(command=str(BIN / "torchbearer-mcp"),
+        args=["--corpus", str(ROOT / "examples/corpus.json"),
+              "--scope", str(ROOT / "examples/researcher_scope.json"),
+              "--memory", str(state_path), "--bibliography", str(ROOT / "examples/references.csl.json")])
+    async with stdio_client(params) as (read, write):
+        async with ClientSession(read, write) as client:
+            await client.initialize()
+            source = await client.call_tool("read_record", {"record_id": "csl:jost-2006"})
+            assert not source.isError and "metadata_sha256" in source.content[0].text
+            search = await client.call_tool("search_records", {"query": "10.1111/j.2006.0030-1299.14714.x"})
+            assert not search.isError and "csl:jost-2006" in search.content[0].text
+            claim = await client.call_tool("read_record", {"record_id": "claim_revision/toy-claim/1"})
+            assert not claim.isError and json.loads(claim.content[0].text)["provenance"]["revision"] == 1
+            for hidden in ("toy:original", "claim_revision/toy-failure/1", "claim_revision/toy-claim/2"):
+                assert (await client.call_tool("read_record", {"record_id": hidden})).isError
+    print("PASS: MCP stdio, scoped bibliography & claim revision, blind isolation and role prompts")
 
 def check_skills():
     folders = sorted((ROOT / ".agents/skills").iterdir())
@@ -92,7 +117,7 @@ def main():
         assert cli("run", "--state", "worker.sqlite", "--backend-config", "worker.json",
                    cwd=cwd)["dispatched"] == 0
         print("PASS: graph reuse and dependency impact, external JSON worker and restart")
-    asyncio.run(check_mcp())
+        asyncio.run(check_mcp(cwd / "demo.sqlite"))
 
 if __name__ == "__main__":
     main()

@@ -1,8 +1,8 @@
 # Scoped knowledge through MCP
 
 The example server exposes two read-only tools over a prepared corpus:
-`search_records` and `read_record`. A record may be a claim, literature card or
-scientific brief. The host sets the allowed record IDs when it starts the
+`search_records` and `read_record`. A record may be a scientific brief, source card, bibliography entry
+or exact claim revision. The host sets the allowed record IDs when it starts the
 server; both tools use this configured scope.
 
 ```bash
@@ -112,3 +112,43 @@ is rejected. The server reads the local corpus; the host handles source acquisit
 For a deployment corpus, keep stable record identities and explicit source
 versions. Publish validated scientific records through the coordinator's memory
 workflow, then expose the appropriate read views to agent contexts.
+
+## Literature and scientific memory
+
+A host can add a CSL-JSON bibliography and the runtime's scientific memory.
+The two existing tools search and read the selected records. This example uses
+a published bibliographic entry and one synthetic claim:
+
+```bash
+torchbearer demo --state .torchbearer/demo.sqlite
+torchbearer-mcp --corpus examples/corpus.json --scope examples/researcher_scope.json \
+  --bibliography examples/references.csl.json --memory .torchbearer/demo.sqlite
+```
+
+Search for *Entropy and diversity* or its DOI, then read `csl:jost-2006`.
+Bibliographic records retain authors, title, publication details, DOI and a
+hash of the imported metadata. Read the cited paper when recording scientific
+evidence. Approved full-text evidence locations belong in source cards.
+
+Read `claim_revision/toy-claim/1` to recover the claim statement, assumptions,
+outcome and exact stored revision. The host lists every accessible revision
+in the scope file. The memory adapter opens the database read-only and reads
+the selected revisions at server startup. Grant evidence and source cards
+separately when the assignment requires them.
+
+## Role prompts
+
+Clients can discover these public templates using `prompts/list` and retrieve
+them with `prompts/get`. Each takes its scientific inputs from the coordinator's
+assignment.
+
+| Prompt | Use |
+|---|---|
+| `coordinate_research` | Assign work, route a material request and save the next action. |
+| `investigate_question` | Report an argument, its assumptions, evidence and next step. |
+| `derive_independently` | Investigate the open question in a blinded context. |
+| `compare_arguments` | Compare the retained answer and the newly disclosed original. |
+| `audit_direction` | Review outstanding work, method choices and evidence. |
+
+The prompts contain scientific instructions. The runtime controls case state
+and the host controls access to materials at each stage.

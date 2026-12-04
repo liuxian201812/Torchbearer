@@ -67,6 +67,7 @@
       "id": "a1",
       "candidate_id": "c2",
       "feasible": true,
+      "required_for_objective": true,
       "status": "ready",
       "basis": "The in-scope symbolic identity can be checked with the available algebra tools.",
       "source_ids": [

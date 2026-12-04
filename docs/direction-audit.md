@@ -1,6 +1,6 @@
 # Research direction review
 
-Direction auditors are peers of researchers and verifiers under one coordinator.
+The coordinator assigns direction reviews to auditors.
 They support research by examining **premature research closure** and
 **search-path contraction**. The scorecard calculates observations from a
 referenced trace; the auditor sends recommendations to the coordinator, which
@@ -15,10 +15,13 @@ repeated text. Use the same definition and equal numbers of steps in the current
 and preceding windows. Record the window identity and preserve its trace.
 
 Each candidate retains its method-family label throughout both windows. Record
-in-scope pending actions, whether they are feasible with available resources,
+pending actions, whether they should be carried out to meet the objective
+(`required_for_objective`) and whether they are feasible with available resources,
 their current status and the source supporting that assessment. A completed,
 blocked or scientifically excluded action is not part of the actionable
-frontier. A feasible action that has merely been deferred remains unfinished.
+count. A necessary, feasible action that has merely been deferred remains
+unfinished. Earlier version-2 traces list in-scope actions only, so a missing
+`required_for_objective` field is treated as true.
 
 Evidence records identify scientific changes and point to the calculations,
 arguments or measurements that establish them. The baseline lists all evidence
@@ -35,7 +38,7 @@ validates these records, calculates indicators and returns review cues.
 
 For the current window, the implementation calculates:
 
-- **Actionable frontier, F:** the number of feasible actions with status `ready`,
+- **Actionable frontier, F:** the number of necessary, feasible actions with status `ready`,
   `running` or `deferred`.
 - **Effective method families, D_eff:** `exp(-sum(p_m * log(p_m)))`, where `p_m`
   is the proportion of substantive steps assigned to method family `m`. It is
@@ -52,7 +55,9 @@ A `search_path_contraction` cue requires all of the following:
 
 1. At least two substantive steps have been recorded, and effective method
    diversity has fallen or all steps use one method family.
-2. At least one actionable method family differs from the most-used family.
+2. An available, scientifically warranted alternative uses a different method
+   family from the most-used family. An optional alternative can inform this
+   review even when it does not count as outstanding work for closure.
 3. No new evidence was recorded in the current window (`G = 0`).
 4. No scientific reason with supporting evidence justifies continued focus.
 

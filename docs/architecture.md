@@ -6,7 +6,7 @@ Torchbearer extends an existing agent environment through three connected parts.
 |---|---|---|
 | Skills | Research procedures, role behavior and expected evidence | `.agents/skills/` |
 | MCP knowledge services | Scoped access to scientific records and source material | `mcp/` |
-| Project workflow contracts | Task identity, collaboration, memory, verification and recovery | `docs/`, `schemas/` |
+| Research runtime | Task assignment, continuity across sessions, verification stages and scientific memory | `src/torchbearer/`, `schemas/` |
 
 The reference runtime supplies task, memory and verification interfaces. Host
 adapters supply model inference, computation and external source acquisition.
@@ -14,15 +14,16 @@ Agents are identified by role, task context and model deployment. Researchers
 select questions, methods and subsequent actions within the supplied direction
 and resource constraints.
 
-## One coordinator, three peer agent roles
+## Coordinator and scientific roles
 
-One coordinator supervises three peer agent roles: researchers, verifiers and
-direction auditors. It maintains the shared goal and dependency-aware work
+The coordinator supervises researchers, independent verifiers and direction
+auditors. The runtime primarily constrains the coordinator, which sets the
+materials, scope, resources and review criteria for individual assignments. It maintains the shared goal and dependency-aware work
 queue, assigns tasks and access, and routes materials and feedback among the
 agents. Researchers drive investigation; verifiers and direction auditors
 support it through checks and recommendations routed by the coordinator.
 
-Research continues throughout this collaboration. The lead researcher sends
+Research continues throughout this collaboration. The researcher sends
 material requests, intermediate findings and proposed next actions to the
 coordinator; the coordinator returns sources, computation results and supporting
 work. Each exchange helps the researcher refine the question or advance the
@@ -81,6 +82,12 @@ research records until that assessment is recorded. The publication gateway
 checks the selected claim revision and its prerequisite versions. Every new
 revision requires its own approval. See
 [human-review.md](human-review.md) for the authenticated host boundary.
+
+## Public role prompts
+
+The [knowledge service](../mcp/README.md#role-prompts) exposes short prompts for
+coordination, research, independent derivation, comparison and direction review.
+Use the prompt for the assigned task and supply its approved materials.
 
 ## Backend integration
 

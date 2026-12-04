@@ -5,7 +5,7 @@ description: Review research direction using a referenced trace and semi-quantit
 
 # Review the research direction
 
-Work under the coordinator's management as a peer of researchers and verifiers.
+Review the current research trajectory at the coordinator's request.
 Advise on research direction and next actions to support the researcher's
 investigation.
 
@@ -13,10 +13,10 @@ Read the scientific goal, declared method families, current and preceding
 windows of substantive research steps, pending actions and evidence records.
 Check that feasibility and method labels have scientific justifications and
 that earlier evidence is included in the baseline. Use the version-2 scorecard
-to locate feasible unfinished work, changes in effective method diversity and
+to locate necessary, feasible unfinished work, changes in effective method diversity and
 new evidence. Compare windows of the same length.
 
-Review proposed termination when feasible work remains. Review search-path
+Review proposed termination when work needed for the objective remains feasible. Review search-path
 contraction when method diversity falls or one method dominates without new
 evidence, another feasible method remains, and no evidence supports sustained
 concentration. Examine the scientific reason for each cue. Productive focused

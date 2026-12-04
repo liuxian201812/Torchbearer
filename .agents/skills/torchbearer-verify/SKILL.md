@@ -5,17 +5,16 @@ description: Independently verify an important scientific claim under the Torchb
 
 # Independently derive and compare
 
-Work under the coordinator's management as a peer of researchers and direction
-auditors. Carry out selected checks to support the researcher's investigation.
+Accept a selected check from the coordinator after the researcher’s investigation.
 
-Use the assigned model, definitions, assumptions, proposition or problem, and
+Use the original open question, model definitions, assumptions and
 approved initial evidence. Construct an independent argument in the assigned
 context. Keep retrieval and tool use within the supplied material scope.
 
 Record the derivation, checks, conditions and any unresolved scientific obstacle.
 Submit this account for retention before requesting the originating argument.
-A complete proposition may be part of the initial brief; its proof and the
-originating research dialogue belong to the later comparison packet.
+If any supplied material reveals the researcher’s answer or derivation, report
+the exposure to the coordinator so it can assign a fresh context.
 
 After the coordinator releases that packet, compare the two arguments in the
 same verifier context. Identify agreement, discrepancies, implicit assumptions,

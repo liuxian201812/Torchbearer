@@ -1,0 +1,4 @@
+{
+  "allowed_record_ids": ["toy:brief", "csl:jost-2006"],
+  "claim_revisions": [{"id": "toy-claim", "revision": 1}]
+}

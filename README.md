@@ -14,14 +14,14 @@
 
 </div>
 
-One coordinator supervises three peer agent roles in Torchbearer: researchers, verifiers and direction auditors. Researchers drive theoretical investigation within human-supplied direction constraints; verifiers and auditors support their work. All coordination passes through the coordinator, while the Scientific Memory Graph connects findings with evidence.
+A coordinator assigns work to researchers, independent verifiers and direction auditors. Researchers choose questions and methods within the direction set by humans. Verifiers check selected scientific claims, and auditors review how the research is progressing. The Scientific Memory Graph links each claim revision to its assumptions and evidence.
 
-This repository provides research Skills, a scoped MCP knowledge service and an executable Python reference runtime. Model workers and scientific tools connect through an agent backend.
+The public framework includes research Skills, a read-only MCP service and a Python reference runtime. The service can read a CSL-JSON bibliography or a specific revision of a scientific claim. Its [role prompts](mcp/README.md#role-prompts) cover research coordination, investigation, independent derivation, comparison and direction review. Model workers connect through the agent backend.
 
 ## Research cycle
 
 <p align="center">
-  <img src="assets/research-cycle.svg" alt="Continuous research driven by exchanges between the lead researcher and coordinator, with independent checks of selected claims feeding back into investigation and scientific memory" width="100%">
+  <img src="assets/research-cycle.svg" alt="Continuous research driven by exchanges between the researcher and coordinator, with independent checks of selected claims feeding back into investigation and scientific memory" width="100%">
 </p>
 
 **Research continues throughout the cycle.** Researchers choose questions and methods, exchanging material requests, findings and next steps with the coordinator. It supplies sources, arranges supporting work and manages access. Verification reports and direction-audit recommendations return through the coordinator to guide further research; contribution cards support attribution and novelty assessment.
