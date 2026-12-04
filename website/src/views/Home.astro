@@ -4,6 +4,9 @@ import WorkRow from '../components/WorkRow.astro';
 import WorkTitle from '../components/WorkTitle.astro';
 import FigureImage from '../components/FigureImage.astro';
 import FilterOptions from '../components/FilterOptions.astro';
+import InternalEvaluation from '../components/InternalEvaluation.astro';
+import InternalScore from '../components/InternalScore.astro';
+import WorkSort from '../components/WorkSort.astro';
 import {works,localWork,uniqueNodes,filterTrail,taxonomyPath,workUrl,tr,url,categoryLabel,verified} from '../lib/catalogue.js';
 import {searchDocument} from '../lib/search-document.js';
 const {lang,path}=Astro.props;
@@ -31,6 +34,7 @@ const indexJSON=JSON.stringify(listed.map(searchDocument)).replace(/</g,'\\u003c
    {featured && <figure class="featured-result">
     <div class="figure-meta">
      <span class="verification"><span aria-hidden="true">✓</span> {t('Human-verified','已有核验')}</span>
+     <InternalScore work={featured} {lang}/>
      <span class="figure-source"><bdi>{featured.id}</bdi> · {t('Physical mechanism','物理机制')}</span>
     </div>
     <a class="figure-link" href={workUrl(featured,lang)}>
@@ -48,6 +52,7 @@ const indexJSON=JSON.stringify(listed.map(searchDocument)).replace(/</g,'\\u003c
  </section>
  <div class="shell catalogue" id="catalogue">
   <header class="catalogue-intro"><h2>{t('Browse the works','研究成果目录')}</h2></header>
+  <InternalEvaluation {lang}/>
   <nav class="field-directory" aria-label={t('Research fields','研究领域')}>
    {groups.map(({topic,directions})=><section>
     <h3><a href={browse([topic])}>{categoryLabel(topic,lang)}</a></h3>
@@ -65,7 +70,10 @@ const indexJSON=JSON.stringify(listed.map(searchDocument)).replace(/</g,'\\u003c
     </div>
    </details>
    <div class="catalogue-results">
-    <div class="result-bar"><p id="count" aria-live="polite">{t(listed.length+' research works','共 '+listed.length+' 项研究')}</p><button id="reset" type="button" hidden>{t('Clear filters','清除筛选')}</button></div>
+    <div class="result-bar">
+     <div class="result-count"><p id="count" aria-live="polite">{t(listed.length+' research works','共 '+listed.length+' 项研究')}</p><button id="reset" type="button" hidden>{t('Clear filters','清除筛选')}</button></div>
+     <WorkSort {lang}/>
+    </div>
     <p id="empty" hidden>{t('No matching works. Try another term or clear a filter.','没有找到匹配的工作。请换个关键词，或清除筛选条件。')}</p>
     <div id="work-list">{listed.map(record=><WorkRow {record} {lang}/>)}</div>
    </div>
@@ -74,6 +82,8 @@ const indexJSON=JSON.stringify(listed.map(searchDocument)).replace(/</g,'\\u003c
  <script type="application/json" id="catalogue-index" set:html={indexJSON} />
 </Page>
 <style>
+ .result-bar { flex-wrap: wrap; }
+ .result-count { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; }
  .featured-result {
   min-width: 0;
   max-width: 37rem;

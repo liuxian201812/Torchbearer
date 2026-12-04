@@ -6,6 +6,7 @@ import Formula from '../components/Formula.astro';
 import Page from '../layouts/Page.astro';
 import Crumbs from '../components/Crumbs.astro';
 import PaperFigure from '../components/PaperFigure.astro';
+import InternalScore from '../components/InternalScore.astro';
 import { href, url, tr, verified, status, trailsFor } from '../lib/catalogue.js';
 
 const { lang, path, work } = Astro.props;
@@ -38,7 +39,7 @@ const secondaryFigure = work.additionalFigureSrc && href(work.additionalFigureSr
  <div class="shell document work-document">
   <Crumbs {lang} trails={trailsFor(work)} />
   <header class="doc-head">
-   <div class="meta"><span class="id">{t('Work','研究编号')} {work.id}</span><span class:list={['status',{reviewed:verified(work)}]}>{status(work,lang)}</span></div>
+   <div class="meta"><span class="id">{t('Work','研究编号')} {work.id}</span><span class:list={['status',{reviewed:verified(work)}]}>{status(work,lang)}</span><InternalScore {work} {lang}/></div>
    <h1><WorkTitle {work} {lang}/></h1>
   </header>
   <div class="doc-grid">

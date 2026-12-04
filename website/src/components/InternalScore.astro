@@ -1,0 +1,28 @@
+---
+import {tr,url} from '../lib/catalogue.js';
+import {version} from '../data/internal-evaluations.json';
+const {work,lang}=Astro.props;
+const evaluation=work.internalEvaluation;
+const score=evaluation && new Intl.NumberFormat(lang==='zh'?'zh-CN':'en', {
+ minimumFractionDigits:1, maximumFractionDigits:1
+}).format(evaluation.total);
+---
+{evaluation && <a class="internal-score" href={url(lang,'#internal-evaluation')}
+ title={tr(lang,
+  `Assessment of ${evaluation.manuscript} (${evaluation.sourceId}), ${version}. View the scoring scale.`,
+  `对应稿件 ${evaluation.manuscript}（${evaluation.sourceId}），${version}。查看评分定标。`
+ )}>
+ <span>{tr(lang,'Internal evaluation','内部评价')}</span>
+ <strong>{score}<small> / 100</small></strong>
+</a>}
+<style>
+ .internal-score {
+  display: inline-flex; align-items: baseline; gap: .5rem; padding: .15rem .5rem;
+  border: 1px solid light-dark(#bcccd9,#596d80); border-radius: .2rem;
+  color: var(--ink); background: var(--soft); text-decoration: none;
+  font: 500 .9rem/1.4 var(--sans); white-space: nowrap;
+ }
+ .internal-score:hover { color: var(--blue); border-color: var(--blue); }
+ strong { font-size: 1.05rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+ small { font-size: .78rem; font-weight: 450; color: var(--muted); }
+</style>

@@ -6,6 +6,7 @@ import archiveWorks from '../data/archive-works.json';
 import manuscripts from '../data/manuscript-works.json';
 import taxonomy from '../data/taxonomy.json';
 import olderArchives from '../data/legacy-archives.json';
+import internalEvaluations from '../data/internal-evaluations.json';
 
 export const languages = ['en', 'zh'];
 export const base = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -43,7 +44,11 @@ for (const field of fields) {
     }
   }
 }
-export const works = [...results, ...additional, ...archiveWorks, ...manuscripts, ...acoustic].map(work => ({...work, taxonomy:pathsByWork.get(work.id)}));
+export const works = [...results, ...additional, ...archiveWorks, ...manuscripts, ...acoustic].map(work => ({
+  ...work,
+  taxonomy:pathsByWork.get(work.id),
+  internalEvaluation:internalEvaluations.evaluations[work.id]
+}));
 export const localWork = (work, lang) => lang === 'en' ? work : {...work, ...work.zh};
 export const workUrl = (work, lang) => url(lang, `work/${work.id}/`);
 export const taxonomyPath = trail => 'fields/' + trail.map(entry => entry.id).join('/') + '/';

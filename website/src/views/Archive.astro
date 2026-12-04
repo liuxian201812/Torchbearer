@@ -2,6 +2,7 @@
 import Page from '../layouts/Page.astro';
 import Crumbs from '../components/Crumbs.astro';
 import WorkRow from '../components/WorkRow.astro';
+import WorkSort from '../components/WorkSort.astro';
 import {categoryLabel, tr, url, taxonomyPath, uniqueNodes} from '../lib/catalogue.js';
 
 const {lang, path, records, trail} = Astro.props;
@@ -24,8 +25,19 @@ const directions = isField ? uniqueNodes(records,1,trail) : [];
           <a href={url(lang,taxonomyPath([...trail,direction]))}>{categoryLabel(direction,lang)}</a>
         </li>)}</ul>
       </div>}
-      <h2 class="archive-heading">{t('Works','研究工作')}</h2>
-      {records.map(record => <WorkRow {record} {lang}/>)}
+      <div class="archive-toolbar">
+       <h2 class="archive-heading">{t('Works','研究工作')}</h2>
+       <WorkSort {lang}/>
+      </div>
+      <div id="work-list">{records.map(record => <WorkRow {record} {lang}/>)}</div>
     </div>
   </div>
 </Page>
+<style>
+ .archive-toolbar { display: flex; align-items: center; flex-wrap: wrap; justify-content: space-between; gap: .75rem 1rem; }
+ .archive-toolbar .archive-heading { margin-block: .5rem; }
+</style>
+<script>
+ import {mountArchiveSort} from '../lib/work-sort.js';
+ mountArchiveSort();
+</script>

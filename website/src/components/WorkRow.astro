@@ -1,11 +1,12 @@
 ---
 import Formula from './Formula.astro';
 import WorkTitle from './WorkTitle.astro';
+import InternalScore from './InternalScore.astro';
 import {workUrl,verified,status,figureSrc,href,localWork,trailsFor} from '../lib/catalogue.js';
 const {record,lang}=Astro.props; const work=localWork(record,lang); const trails=trailsFor(record);
 ---
-<article class="work-row" data-record data-work-id={record.id} data-paths={trails.map(trail=>trail.map(node=>node.id).join('/')).join(' ')} data-state={work.verification}>
- <div class="work-copy"><div class="meta"><span class="id">{work.id}</span><span class:list={['status',{reviewed:verified(work)}]}>{status(work,lang)}</span></div>
+<article class="work-row" data-record data-work-id={record.id} data-paths={trails.map(trail=>trail.map(node=>node.id).join('/')).join(' ')} data-state={work.verification} data-internal-score={work.internalEvaluation?.total}>
+ <div class="work-copy"><div class="meta"><span class="id">{work.id}</span><span class:list={['status',{reviewed:verified(work)}]}>{status(work,lang)}</span><InternalScore {work} {lang}/></div>
  <h4><a href={workUrl(work,lang)}><WorkTitle {work} {lang}/></a></h4><p>{work.summary}</p>
  <Formula expression={work.equation} compact/>
  </div>

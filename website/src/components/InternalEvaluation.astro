@@ -1,0 +1,81 @@
+---
+import Formula from './Formula.astro';
+import {tr} from '../lib/catalogue.js';
+const {lang}=Astro.props;
+const t=(en,zh)=>tr(lang,en,zh);
+const anchors=[
+ {score:'50',label:t('Median-level work in APS Physical Review journals','APS Physical Review（PR）系列期刊论文的中位水平')},
+ {score:'65',label:t('Typical work in PRX or Nature Physics','PRX、Nature Physics（NP）的典型工作')},
+ {score:'80',label:t('Feynman’s path-integral formulation of quantum mechanics. Landau’s prediction of zero sound in a Fermi liquid.','费曼的量子力学路径积分表述；朗道对费米液体零声的预言。')},
+ {score:'99',label:t('A verified grand unified theory','经验证的大统一理论'),note:t('Hypothetical reference','假想参照')}
+];
+const dimensions=[
+ {name:t('Originality','创新性'),range:'O / 30',text:t('The new ideas, mechanisms or conclusions established relative to relevant prior work.','相对相关先例建立的新思想、新机制或新结论。')},
+ {name:t('Physical value','物理价值'),range:'V / 40',text:t('The significance of the physical question and the advance in explaining, predicting or controlling it.','物理问题的重要程度，以及解释、预测或控制该问题所取得的进展。')},
+ {name:t('Transferability','可迁移性'),range:'T / 15',text:t('The extent to which the result or method can carry over to other systems and conditions.','结果或方法迁移到其他体系和条件的能力。')},
+ {name:t('External testability','外部可验证性'),range:'E / 15',text:t('The prospects for an external experiment or reliable first-principles calculation to test the central claim.','核心结论通过外部实验或可靠的第一性原理计算得到检验的可能性。')}
+];
+---
+<section class="evaluation-scale" id="internal-evaluation" aria-labelledby="evaluation-title">
+ <header>
+  <h3 id="evaluation-title">{t('Internal evaluation','内部评价')}</h3>
+  <span>{t('Out of 100','满分 100')}</span>
+ </header>
+ <p class="evaluation-intro">{t(
+  'We assess originality, physical value, transferability and external testability through experiments or reliable first-principles calculations. The reference levels below calibrate this project’s internal scale.',
+  '综合评价创新性、物理价值、可迁移性，以及通过外部实验或可靠的第一性原理计算检验结论的可能性。以下参照用于本项目的内部评分定标。'
+ )}</p>
+ <dl class="score-anchors">
+  {anchors.map(anchor=><div>
+   <dt><span>≈</span> {anchor.score}</dt>
+   <dd>{anchor.label}{anchor.note && <small>{anchor.note}</small>}</dd>
+  </div>)}
+ </dl>
+ <p class="nonlinear">{t('Scores have a nonlinear relationship with academic contribution and impact.','分数与学术贡献或影响并非线性关系。')}</p>
+ <details class="score-method">
+  <summary>{t('Dimensions and calculation','维度与计分方式')}</summary>
+  <dl class="dimension-definitions">
+   {dimensions.map(dimension=><div>
+    <dt>{dimension.name}<span>{dimension.range}</span></dt>
+    <dd>{dimension.text}</dd>
+   </div>)}
+  </dl>
+  <Formula expression={String.raw`S=O+V+T+\frac{V}{40}E,\qquad 0\leq S\leq 100`} compact />
+  <p>{t(
+   'V2.1 weights the raw external-testability score by V/40. Displayed totals are rounded to one decimal place, and sorting uses the full value. Each displayed score corresponds to a manuscript in the project’s assessment table.',
+   'V2.1 将外部可验证性原始分乘以 V/40 后计入总分。展示值保留一位小数，排序使用完整数值。每个已标注分数均对应项目评分表中的一份稿件。'
+  )}</p>
+ </details>
+</section>
+<style>
+ .evaluation-scale { margin-block: 0 2rem; padding: 1.2rem 1.4rem; background: var(--soft); border: 1px solid var(--line); border-top: 3px solid var(--blue); }
+ header { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: .5rem 1rem; }
+ h3 { font-size: 1.6rem; letter-spacing: -.02em; }
+ header > span { color: var(--blue); font-size: .94rem; font-weight: 650; }
+ .evaluation-intro { margin-top: .6rem; max-width: 68rem; font-size: 1rem; }
+ .score-anchors { display: grid; grid-template-columns: 1fr 1fr 1.65fr 1fr; margin: 1rem 0 .8rem; }
+ .score-anchors > div { padding: .35rem 1rem .45rem; border-left: 1px solid var(--line); }
+ .score-anchors > div:first-child { border-left: 0; padding-left: 0; }
+ .score-anchors dt { font: 650 2.5rem/1.1 var(--serif); color: var(--blue); font-variant-numeric: tabular-nums; }
+ .score-anchors dt span { font-size: 1.35rem; color: var(--muted); vertical-align: .12em; }
+ dd { margin: .5rem 0 0; font-size: .96rem; line-height: 1.5; }
+ small { display: block; margin-top: .15rem; color: var(--muted); font-size: .84rem; }
+ .nonlinear { font-size: 1rem; font-weight: 650; color: var(--ink); }
+ .score-method { margin-top: .85rem; padding-top: .75rem; border-top: 1px solid var(--line); }
+ summary { width: fit-content; color: var(--blue); font-weight: 600; font-size: .96rem; }
+ .dimension-definitions { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem 2rem; margin: 1rem 0; }
+ .dimension-definitions dt { font-weight: 650; color: var(--ink); }
+ .dimension-definitions dt span { font-size: .9rem; margin-left: .75rem; font-weight: 450; color: var(--muted); }
+ .dimension-definitions dd { margin-top: .25rem; }
+ .score-method > p { margin-top: .55rem; font-size: .94rem; color: var(--muted); }
+ @media (max-width: 52rem) {
+  .score-anchors { grid-template-columns: repeat(2,minmax(0,1fr)); gap: .9rem 0; }
+  .score-anchors > div:nth-child(odd) { border-left: 0; padding-left: 0; }
+ }
+ @media (max-width: 36rem) {
+  .evaluation-scale { padding: 1rem; }
+  .score-anchors > div { padding-right: .5rem; padding-left: .8rem; }
+  .score-anchors dt { font-size: 2.2rem; }
+  .dimension-definitions { grid-template-columns: minmax(0,1fr); }
+ }
+</style>
