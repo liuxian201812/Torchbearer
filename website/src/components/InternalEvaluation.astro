@@ -1,6 +1,7 @@
 ---
 import Formula from './Formula.astro';
 import {tr} from '../lib/catalogue.js';
+import {version} from '../data/internal-evaluations.json';
 const {lang}=Astro.props;
 const t=(en,zh)=>tr(lang,en,zh);
 const anchors=[
@@ -19,7 +20,7 @@ const dimensions=[
 <section class="evaluation-scale" id="internal-evaluation" aria-labelledby="evaluation-title">
  <header>
   <h3 id="evaluation-title">{t('Internal evaluation','内部评价')}</h3>
-  <span>{t('Out of 100','满分 100')}</span>
+  <span>{version} · {t('Out of 100','满分 100')}</span>
  </header>
  <p class="evaluation-intro">{t(
   'We assess originality, physical value, transferability and external testability through experiments or reliable first-principles calculations. The reference levels below calibrate this project’s internal scale.',
