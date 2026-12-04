@@ -116,7 +116,7 @@ p, h1, h2, h3, h4, li { overflow-wrap: break-word; }
 .filter-help { font-size: .91rem; margin-top: 1rem; color: var(--muted); }
 .result-bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .5rem 0 .72rem; border-bottom: 1px solid var(--line); color: var(--muted); }
 .result-bar button { padding: .25rem 0; background: transparent; border: 0; color: var(--blue); text-decoration: underline; }
-.work-row { display: grid; grid-template-columns: minmax(0,1fr) minmax(7.2rem,21%); align-items: center; gap: 1.4rem; padding-block: 1.3rem 1.55rem; border-bottom: 1px solid var(--line); }
+.work-row { display: grid; grid-template-columns: minmax(0,1fr) minmax(10rem,30%); align-items: center; gap: 1.4rem; padding-block: 1.3rem 1.55rem; border-bottom: 1px solid var(--line); }
 .work-copy { min-width: 0; }
 .meta { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem; }
 .id { color: var(--muted); font: 600 .87rem/1.4 var(--sans); letter-spacing: .025em; font-variant-numeric: tabular-nums; }

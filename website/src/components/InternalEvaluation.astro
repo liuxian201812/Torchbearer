@@ -3,8 +3,8 @@ import {tr} from '../lib/catalogue.js';
 const {lang}=Astro.props;
 const t=(en,zh)=>tr(lang,en,zh);
 const anchors=[
- {score:'50',label:t('Median-level work in APS Physical Review journals','APS Physical Review（PR）系列期刊论文的中位水平')},
- {score:'65',label:t('Typical work in PRX or Nature Physics','PRX、Nature Physics（NP）的典型工作')},
+ {score:'50',label:t('Median-level theoretical results in APS Physical Review journals','APS Physical Review（PR）系列期刊理论成果的中位水平')},
+ {score:'65',label:t('Typical theoretical results in PRX or Nature Physics','PRX、Nature Physics（NP）的典型理论成果')},
  {score:'80',label:t('Feynman’s path-integral formulation of quantum mechanics. Landau’s prediction of zero sound in a Fermi liquid.','费曼的量子力学路径积分表述；朗道对费米液体零声的预言。')},
  {score:'99',label:t('A verified grand unified theory','经验证的大统一理论'),note:t('Hypothetical reference','假想参照')}
 ];
@@ -15,8 +15,8 @@ const anchors=[
   <span>{t('Out of 100','满分 100')}</span>
  </header>
  <p class="evaluation-intro">{t(
-  'We assess originality, physical value, transferability and external testability through experiments or reliable first-principles calculations. The reference levels below calibrate this project’s internal scale.',
-  '综合评价创新性、物理价值、可迁移性，以及通过外部实验或可靠的第一性原理计算检验结论的可能性。以下参照用于本项目的内部评分定标。'
+  'We assess originality, physical value, transferability and external testability. The reference levels below calibrate this project’s internal assessment of theoretical results.',
+  '综合评价创新性、物理价值、可迁移性和可被外部检验性。以下参照用于本项目理论成果的内部评分定标。'
  )}</p>
  <dl class="score-anchors">
   {anchors.map(anchor=><div>

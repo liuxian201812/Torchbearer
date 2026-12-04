@@ -7,6 +7,7 @@ import manuscripts from '../data/manuscript-works.json';
 import taxonomy from '../data/taxonomy.json';
 import olderArchives from '../data/legacy-archives.json';
 import internalEvaluations from '../data/internal-evaluations.json';
+import mechanismFigures from '../data/mechanism-figures.json';
 
 export const languages = ['en', 'zh'];
 export const base = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -46,6 +47,8 @@ for (const field of fields) {
 }
 export const works = [...results, ...additional, ...archiveWorks, ...manuscripts, ...acoustic].map(work => ({
   ...work,
+  ...mechanismFigures[work.id],
+  zh:{...work.zh,...mechanismFigures[work.id]?.zh},
   taxonomy:pathsByWork.get(work.id),
   internalEvaluation:internalEvaluations.evaluations[work.id]
 }));

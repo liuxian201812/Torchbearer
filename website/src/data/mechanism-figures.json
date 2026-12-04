@@ -1,0 +1,1060 @@
+{
+  "TB-W001": {
+    "highlightFigure": "figures/mechanisms/TB-W001.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W001-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800,
+    "figureKey": [
+      {
+        "mark": "orange",
+        "label": "Four-component impurity"
+      },
+      {
+        "mark": "wave",
+        "label": "Two coherent contacts"
+      },
+      {
+        "mark": "slate",
+        "label": "Common reservoir"
+      }
+    ],
+    "figureAlt": "One four-component orange impurity couples through two complementary contacts to a shared blue-gray reservoir.",
+    "figureCaption": "Two coherent contacts connect a single four-component impurity to a common reservoir. Complementary contact matrices can make the hybridization identical for all internal components while leaving the local interactions intact.",
+    "zh": {
+      "figureAlt": "一个橙色四分量杂质通过两条互补的接触通道耦合到同一个蓝灰色储库。",
+      "figureCaption": "两处相干接触将同一个四分量杂质连接到共同储库。互补的接触矩阵可使所有内部组分具有相同的杂化函数，同时保持杂质的局域相互作用。"
+    }
+  },
+  "TB-W002": {
+    "highlightFigure": "figures/mechanisms/TB-W002.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W002-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800,
+    "figureKey": [
+      {
+        "mark": "orange",
+        "label": "Collective emitters"
+      },
+      {
+        "mark": "teal",
+        "label": "Temporal modes"
+      },
+      {
+        "mark": "slate",
+        "label": "Fixed receiver"
+      }
+    ],
+    "figureAlt": "Two emitters in one cavity release a field into one output, shown at right as a conceptual decomposition into temporal modes for a fixed receiver.",
+    "figureCaption": "A collectively emitted field carries the encoded qubit out of a two-emitter cavity. The shapes on the right represent temporal modes of that same output; a receiver accesses a fixed subset, and the omitted mode weights determine the attainable recovery accuracy.",
+    "zh": {
+      "figureAlt": "两个发射体在同一个腔中向单一输出释放光场，右侧以时间模式分解示意固定接收器的选择。",
+      "figureCaption": "两个发射体将编码量子比特随集体辐射释放到腔的单一输出。右侧波形表示同一输出场的不同时间模式；接收器预先选定可访问的模式子空间，未收集模式的权重决定能够达到的恢复精度。"
+    }
+  },
+  "TB-W003": {
+    "highlightFigure": "figures/mechanisms/TB-W003.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W003-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800,
+    "figureKey": [
+      {
+        "mark": "orange",
+        "label": "Link qubits"
+      },
+      {
+        "mark": "teal",
+        "label": "Nonlocal structure"
+      },
+      {
+        "mark": "slate",
+        "label": "3D lattice"
+      }
+    ],
+    "figureAlt": "Orange qubits occupy links of a three-dimensional cubic lattice; extended teal loops and small perturbed regions contrast nonlocal structure with local changes.",
+    "figureCaption": "Qubits occupy the links of a three-dimensional lattice. Extended teal loops schematically indicate nonlocal structure, while compact patches mark weak local perturbations. The result establishes a finite-temperature region where the Gibbs state remains separated from mixtures of shallow local preparations.",
+    "zh": {
+      "figureAlt": "橙色量子比特位于三维立方晶格的连接边上；延展的青色环与局部扰动区域形成空间尺度的对照。",
+      "figureCaption": "量子比特分布在三维晶格的连接边上。延展的青色环示意非局域结构，小范围色块表示弱局域扰动。研究建立了一个有限温区，在其中平衡态仍无法由浅层局域制备的经典混合逼近。"
+    }
+  },
+  "TB-W004": {
+    "highlightFigure": "figures/mechanisms/TB-W004.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W004-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800,
+    "figureKey": [
+      {
+        "mark": "orange",
+        "label": "Node A"
+      },
+      {
+        "mark": "teal",
+        "label": "Node B"
+      },
+      {
+        "mark": "wave",
+        "label": "Confined field"
+      }
+    ],
+    "figureAlt": "Two nodes couple to four alternating contacts along one waveguide; a field remains between the outer contacts.",
+    "figureCaption": "Interleaved contacts allow outgoing amplitudes from the two nodes to cancel. At the selected delay and bare frequency, both fusion channels can host a confined mode while retaining different dressed frequencies.",
+    "zh": {
+      "figureAlt": "两个节点在同一波导上交错连接到四处接点，波场局限在最外侧两接点之间。",
+      "figureCaption": "交错接触使两个节点的向外辐射振幅相消。选择合适的传播延迟与裸频率后，两个融合通道都可以支持受限模式，而它们的重整化频率仍然不同。"
+    }
+  },
+  "TB-W005": {
+    "highlightFigure": "figures/mechanisms/TB-W005.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W005-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800,
+    "figureKey": [
+      {
+        "mark": "teal",
+        "label": "Velocity cones"
+      },
+      {
+        "mark": "orange",
+        "label": "Occupied directions"
+      }
+    ],
+    "figureAlt": "Two opposed cones share an origin in velocity space. Orange points across their end disks illustrate the occupied transverse velocities.",
+    "figureCaption": "The two cones describe angular populations in velocity space. Their transverse spread controls the number of unstable spatial modes entering the finite-time bound on quantum-seeded flavor conversion.",
+    "zh": {
+      "figureAlt": "速度空间中的两个反向圆锥共用原点，端面上的橙色点示意被占据的横向速度。",
+      "figureCaption": "两个圆锥表示速度空间中的角分布。横向角展宽决定不稳定空间模式的数量，进而进入量子涨落引发味转换的有限时间上界。"
+    }
+  },
+  "TB-W006": {
+    "highlightFigure": "figures/mechanisms/TB-W006.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W006-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800,
+    "figureKey": [
+      {
+        "mark": "orange",
+        "label": "Band character"
+      },
+      {
+        "mark": "teal",
+        "label": "Persistent pockets"
+      },
+      {
+        "mark": "slate",
+        "label": "Local inversion"
+      }
+    ],
+    "figureAlt": "A qualitative before–touching–after band sequence exchanges orange and teal character while remote pockets persist.",
+    "figureCaption": "A local band inversion exchanges band character as remote zero-energy pockets remain. Under the stated local charge, tilt and symmetry conditions, the crossing produces a quantized thermal Hall jump even when the one-sided responses are noninteger.",
+    "zh": {
+      "figureAlt": "局域能带从分离、接触到重新分离，橙色与青色的能带成分交换，而远离交叉点的口袋保持存在。",
+      "figureCaption": "局域能带反转交换能带成分，同时远处的零能口袋仍然存在。在满足局域拓扑荷、倾斜和对称性条件时，交叉点可产生量子化热霍尔跃变，即使两侧的响应本身不是整数。"
+    }
+  },
+  "TB-W007": {
+    "highlightFigure": "figures/mechanisms/TB-W007.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W007-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800,
+    "figureKey": [
+      {
+        "mark": "slate",
+        "label": "Identical Fermi surfaces"
+      },
+      {
+        "mark": "orange",
+        "label": "Initial states"
+      },
+      {
+        "mark": "teal",
+        "label": "Scattering redistribution"
+      }
+    ],
+    "figureAlt": "Matched Fermi-surface schematics contrast short-angle redistribution with velocity-reversing scattering.",
+    "figureCaption": "Equal total escape rates from each electronic state do not fix where the scattered probability goes. Different redistribution around the same Fermi surface changes current relaxation and the weak-field Hall response.",
+    "zh": {
+      "figureAlt": "相同费米面的两幅示意对照小角度散射与反向散射所造成的概率重分布。",
+      "figureCaption": "每个电子态具有相同的总离开速率，并不能决定散射后概率流向何处。同一费米面上的不同重分布可改变电流弛豫及弱磁场霍尔响应。"
+    }
+  },
+  "TB-W008": {
+    "highlightFigure": "figures/mechanisms/TB-W008.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W008-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800,
+    "figureKey": [
+      {
+        "mark": "orange",
+        "label": "Charge-2e pairs"
+      },
+      {
+        "mark": "ring",
+        "label": "Internal channels"
+      },
+      {
+        "mark": "slate",
+        "label": "Threaded flux"
+      }
+    ],
+    "figureAlt": "Two internal tracks exchange within a superconducting ring threaded by flux; paired orange markers denote ordinary Cooper pairs.",
+    "figureCaption": "An internal-channel exchange accompanies flux evolution around a multicomponent superconducting ring. With the stated channel symmetries, the equilibrium response can have an exact fractional period even though the paired carriers retain charge 2e.",
+    "zh": {
+      "figureAlt": "磁通穿过超导环，环内两条通道发生交换；成对的橙色标记表示普通库珀对。",
+      "figureCaption": "多分量超导环的磁通演化与内部通道交换相联系。在所述通道对称性条件下，即使配对载流子仍带电荷 2e，平衡响应也可具有严格的分数周期。"
+    }
+  },
+  "TB-W009": {
+    "highlightFigure": "figures/mechanisms/TB-W009.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W009-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800,
+    "figureKey": [
+      {
+        "mark": "slate",
+        "label": "Hall domain"
+      },
+      {
+        "mark": "teal",
+        "label": "Hall domain"
+      },
+      {
+        "mark": "orange",
+        "label": "Neutral energy channel"
+      }
+    ],
+    "figureAlt": "An orange wave packet follows the internal wall between two differently shaded moiré Hall domains.",
+    "figureCaption": "Two fractional Hall domains can share an electrical plateau while differing in neutral order. After the charged interface sector is gapped, a chiral neutral mode can carry energy along the internal wall.",
+    "zh": {
+      "figureAlt": "橙色波包沿两种颜色的莫尔霍尔畴之间的内部界面传播。",
+      "figureCaption": "两个分数量子霍尔畴可以具有相同的电学平台，而其中性拓扑序不同。当界面的带电自由度被打开能隙后，手性中性模式仍可沿内部畴壁传输能量。"
+    }
+  },
+  "TB-W010": {
+    "highlightFigure": "figures/mechanisms/TB-W010.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W010-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800,
+    "figureKey": [
+      {
+        "mark": "teal",
+        "label": "Mixed phonons"
+      },
+      {
+        "mark": "orange",
+        "label": "Driven motion"
+      },
+      {
+        "mark": "slate",
+        "label": "Resolved channels"
+      }
+    ],
+    "figureAlt": "Two phase-related lattice displacements overlap at an active center and feed electronic response channels with unequal weights.",
+    "figureCaption": "Mixed-phonon amplitudes interfere at the same electronic transition. Changing the helicity of the coherent lattice motion redistributes weight between resolved electronic channels while the combination frequencies stay fixed.",
+    "zh": {
+      "figureAlt": "两种具有相位关系的晶格位移在活性中心交汇，向不同电子响应通道分配不等的权重。",
+      "figureCaption": "混合声子振幅在同一电子跃迁处发生干涉。改变相干晶格运动的螺旋度，可在组合频率保持不变时重新分配不同电子终态通道的权重。"
+    }
+  },
+  "TB-W011": {
+    "highlightFigure": "figures/mechanisms/TB-W011.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W011-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800,
+    "figureKey": [
+      {
+        "mark": "teal",
+        "label": "Ionic path radius"
+      },
+      {
+        "mark": "orange",
+        "label": "Local-field response"
+      },
+      {
+        "mark": "slate",
+        "label": "Geometric rotation"
+      }
+    ],
+    "figureAlt": "Closed ionic-coordinate paths of different radii accompany the same schematic electronic orientation but different local-response patches.",
+    "figureCaption": "Varying the ionic path radius with the prescribed timing control separates geometric transport from the competing local field in the model. The schematic contrasts a radius-independent geometric action with a local-field contribution proportional to the squared radius.",
+    "zh": {
+      "figureAlt": "不同半径的封闭离子坐标路径对应相同的电子取向示意和不同大小的局域响应区域。",
+      "figureCaption": "按照模型要求同时控制路径半径与遍历时间，可区分几何输运与竞争性的局域场效应。示意图对照了不随半径变化的几何作用，以及正比于半径平方的局域场贡献。"
+    }
+  },
+  "TB-W012": {
+    "figureKey": [
+      {
+        "mark": "wave",
+        "label": "Shaped weak drive"
+      },
+      {
+        "mark": "orange",
+        "label": "Material response"
+      },
+      {
+        "mark": "slate",
+        "label": "Passive cavity"
+      }
+    ],
+    "figureAlt": "A shaped teal probe enters a passive cavity and drives small displacements of orange centers inside a material slab.",
+    "figureCaption": "A shaped weak drive couples to material inside a passive cavity. The absorbed work supplies the weighted real-frequency integral that determines a selected imaginary-frequency displacement response.",
+    "zh": {
+      "figureAlt": "整形的青色弱驱动进入无源腔，激发材料中橙色中心的微小位移。",
+      "figureCaption": "整形弱驱动作用于无源腔中的材料。吸收功给出经过权重选择的实频吸收积分，从而确定选定虚频处的位移响应。"
+    },
+    "highlightFigure": "figures/mechanisms/TB-W012.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W012-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800
+  },
+  "TB-W013": {
+    "figureKey": [
+      {
+        "mark": "wave",
+        "label": "Dynamical cavity field"
+      },
+      {
+        "mark": "orange",
+        "label": "Ferroic orientations"
+      },
+      {
+        "mark": "slate",
+        "label": "Angular barriers"
+      }
+    ],
+    "figureAlt": "An oscillatory cavity field acts on a crystal with four alternative ferroic orientations. A separate four-well sculpture depicts discrete angular minima.",
+    "figureCaption": "The dynamical cavity environment changes the angular free energy of the ferroic order. Two orthogonal axes can be degenerate while four discrete orientations remain separated by finite barriers; the four-well form is a schematic of this angular structure.",
+    "zh": {
+      "figureAlt": "振荡腔场作用于晶体中的四个候选铁性取向，旁边的四谷造型示意离散角向能量极小值。",
+      "figureCaption": "动态腔环境改变铁性序的角向自由能。两条正交易轴可以等能，四个离散取向之间却仍存在有限能垒；四谷造型示意这一角向结构。"
+    },
+    "highlightFigure": "figures/mechanisms/TB-W013.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W013-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800
+  },
+  "TB-W016": {
+    "figureKey": [
+      {
+        "mark": "orange",
+        "label": "Spin sensor"
+      },
+      {
+        "mark": "slate",
+        "label": "Nuclear spins"
+      },
+      {
+        "mark": "wave",
+        "label": "Write and read pulses"
+      }
+    ],
+    "figureAlt": "Three views of the same optical spin sensor show a finite writing pulse, environmental spin evolution during the wait, and a finite readout pulse.",
+    "figureCaption": "The same sensor is shown through the write, wait and read stages. The environment continues to evolve between finite sensing windows, and combining acquisitions isolates the response associated with the specified common waiting condition.",
+    "zh": {
+      "figureAlt": "同一光学自旋传感器依次经历有限写入脉冲、等待期间的环境自旋演化和有限读出脉冲。",
+      "figureCaption": "同一传感器依次经历写入、等待和读出。有限感测窗口之间，环境仍继续演化；组合不同采集的信号，可以提取指定共同等待条件下的响应。"
+    },
+    "highlightFigure": "figures/mechanisms/TB-W016.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W016-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800
+  },
+  "TB-W017": {
+    "figureKey": [
+      {
+        "mark": "wave",
+        "label": "Shared phase reference"
+      },
+      {
+        "mark": "orange",
+        "label": "Parametric coupling"
+      },
+      {
+        "mark": "teal",
+        "label": "Distinct output responses"
+      }
+    ],
+    "figureAlt": "A common input branches into two schematic parametric resonators whose output wave packets respond differently.",
+    "figureCaption": "Two parametric sensors share a phase reference while responding differently to a common detuning. Their joint readout distinguishes the detuning response from the shared phase and recovers the sensitivity gain described by the model.",
+    "zh": {
+      "figureAlt": "共同输入分成两路，进入两个示意参量谐振器，产生不同的输出波包响应。",
+      "figureCaption": "两个参量传感器共享相位参考，却对共同失谐具有不同响应。联合读出利用这一区别区分失谐与共享相位，从而恢复模型中的灵敏度增益。"
+    },
+    "highlightFigure": "figures/mechanisms/TB-W017.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W017-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800
+  },
+  "TB-W018": {
+    "figureKey": [
+      {
+        "mark": "orange",
+        "label": "Coherent axion source"
+      },
+      {
+        "mark": "wave",
+        "label": "Outgoing pair modes"
+      },
+      {
+        "mark": "teal",
+        "label": "Selected mode"
+      }
+    ],
+    "figureAlt": "A diffuse coherent axion source emits many paired wave packets; one outgoing mode is highlighted in teal.",
+    "figureCaption": "Pair correlations from an extended coherent axion source spread across many outgoing modes. The emphasized wave packet represents one normalized mode: increasing total pair emission need not produce increasing squeezing in that mode.",
+    "zh": {
+      "figureAlt": "弥散的相干轴子源产生多组配对辐射波包，其中一支输出模式以青色突出。",
+      "figureCaption": "扩展相干轴子源产生的配对关联分布在多个输出模式中。突出显示的波包表示选定的归一化模式；总配对辐射增加，并不意味着该模式的压缩必然增强。"
+    },
+    "highlightFigure": "figures/mechanisms/TB-W018.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W018-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800
+  },
+  "TB-W019": {
+    "figureKey": [
+      {
+        "mark": "teal",
+        "label": "Scalar-field response"
+      },
+      {
+        "mark": "slate",
+        "label": "Metric response"
+      },
+      {
+        "mark": "orange",
+        "label": "Matter perturbations"
+      }
+    ],
+    "figureAlt": "Three schematic stages of cosmological evolution show coupled scalar and metric responses around evolving matter perturbations.",
+    "figureCaption": "The translucent slices schematically follow one cosmological history. Scalar and metric perturbations are coupled, while a finite-wavelength matter mode retains its evolution across the interval; the stability bound constrains the maximum quasistatic response over that history.",
+    "zh": {
+      "figureAlt": "三个宇宙学演化阶段示意标量场与度规响应的耦合，以及物质扰动随历史的变化。",
+      "figureCaption": "半透明切片示意同一宇宙学历史中的不同阶段。标量与度规扰动相互耦合，有限波长物质模式保留跨越整个区间的演化信息；稳定性界限约束这段历史中的最大准静态响应。"
+    },
+    "highlightFigure": "figures/mechanisms/TB-W019.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W019-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800
+  },
+  "TB-W020": {
+    "figureKey": [
+      {
+        "mark": "teal",
+        "label": "Low-energy band"
+      },
+      {
+        "mark": "slate",
+        "label": "Remote band"
+      },
+      {
+        "mark": "orange",
+        "label": "Contour and coupling"
+      }
+    ],
+    "figureAlt": "The projected band intersects a reference plane along an orange contour; coupling to a remote band removes that intersection in the full model while the winding motifs remain alike.",
+    "figureCaption": "A qualitative band sketch contrasts the same superconducting state in a projected and a full description. Coupling to the remote band shifts the low-energy spectrum and can remove the zero-energy contour, while the paired winding motifs indicate unchanged total pairing winding.",
+    "zh": {
+      "figureAlt": "投影能带与参考平面相交形成橙色闭合轮廓；完整模型中的远能带耦合移除了该交线，两个绕转造型仍保持一致。",
+      "figureCaption": "定性能带造型对比同一超导态的投影描述与完整描述。远能带耦合移动低能谱并可消除零能轮廓，相同的绕转造型表示配对总绕数保持不变。"
+    },
+    "highlightFigure": "figures/mechanisms/TB-W020.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W020-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800
+  },
+  "TB-W021": {
+    "figureKey": [
+      {
+        "mark": "slate",
+        "label": "Moiré layers"
+      },
+      {
+        "mark": "orange",
+        "label": "Layer bias"
+      },
+      {
+        "mark": "teal",
+        "label": "Occupied Berry curvature"
+      }
+    ],
+    "figureAlt": "Biased moiré layers are linked to a qualitative momentum-space view where a partially occupied region samples opposed Berry-curvature patches.",
+    "figureCaption": "Layer bias redistributes Berry curvature between moiré bands. The overlaid occupied region selects which part contributes to transport, so a full-band Chern transfer alone does not determine the Hall sign at partial filling.",
+    "zh": {
+      "figureAlt": "受层间偏置作用的莫尔双层连接到定性动量空间图景，部分占据区域取样不同符号的贝里曲率分布。",
+      "figureCaption": "层间偏置使贝里曲率在莫尔能带之间重新分布。覆盖的占据区域决定其中哪些部分参与输运，因此整带陈数转移本身不能确定部分填充时的霍尔符号。"
+    },
+    "highlightFigure": "figures/mechanisms/TB-W021.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W021-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800
+  },
+  "TB-W022": {
+    "figureKey": [
+      {
+        "mark": "slate",
+        "label": "Two-orbital cells"
+      },
+      {
+        "mark": "orange",
+        "label": "Controlled endpoints"
+      },
+      {
+        "mark": "wave",
+        "label": "Spreading wave packet"
+      }
+    ],
+    "figureAlt": "A wave packet spreads along a chain of two-orbital cells between equally wide orange sender and receiver regions.",
+    "figureCaption": "The orange end regions indicate cells controlled by the sender and receiver. A spreading packet occupies multiple receiving cells; internal orbitals and mode matching determine how quickly the required endpoint width grows with transmission distance.",
+    "zh": {
+      "figureAlt": "波包沿每胞双轨道的链传播并展宽，两端橙色区域表示等宽的收发控制端口。",
+      "figureCaption": "橙色端区表示发送者和接收者控制的晶胞。展宽的波包覆盖多个接收晶胞；原胞内部轨道与模式匹配决定所需端口宽度随传输距离增长的规律。"
+    },
+    "highlightFigure": "figures/mechanisms/TB-W022.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W022-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800
+  },
+  "TB-W023": {
+    "figureKey": [
+      {
+        "mark": "teal",
+        "label": "Composite channel"
+      },
+      {
+        "mark": "orange",
+        "label": "Primary magnetic order"
+      },
+      {
+        "mark": "slate",
+        "label": "Kagome lattice"
+      }
+    ],
+    "figureAlt": "Two schematic kagome patches contrast a collective mirror-odd channel with a primary spin-order pattern retaining a mirror plane.",
+    "figureCaption": "The two kagome schematics contrast collective composite fluctuations with primary magnetic order. At the studied benchmark, the nonlinear free-energy comparison favors a primary crystal that retains a mirror before the composite mode becomes unstable.",
+    "zh": {
+      "figureAlt": "两个笼目晶格示意分别表示镜面奇复合通道，以及保留一条镜面的主磁序。",
+      "figureCaption": "两幅笼目晶格造型对比集体复合涨落与主磁序。在所研究的基准参数处，非线性自由能比较表明，保留一个镜面的主磁晶体先于复合模式失稳出现。"
+    },
+    "highlightFigure": "figures/mechanisms/TB-W023.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W023-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800
+  },
+  "TB-W024": {
+    "figureKey": [
+      {
+        "mark": "slate",
+        "label": "Opposite Néel domains"
+      },
+      {
+        "mark": "teal",
+        "label": "Counterpropagating channels"
+      },
+      {
+        "mark": "orange",
+        "label": "Gauge charges"
+      }
+    ],
+    "figureAlt": "Two reversed Néel domains meet at a straight wall carrying two teal paths with opposite propagation directions and localized orange gauge-charge packets.",
+    "figureCaption": "Reversing the Néel domain preserves the bulk topological classification but changes the local environment of gauge charges. For the specified wall orientation, translation symmetry keeps the two projected valleys distinct and prevents bilinear mixing of the counterpropagating channels.",
+    "zh": {
+      "figureAlt": "两个反向奈尔畴在直线畴壁相接，壁上的两条青色通道反向传播，并承载橙色规范荷波包。",
+      "figureCaption": "反转奈尔磁畴不改变体拓扑分类，却改变规范荷的局部环境。对指定的畴壁取向，平移对称性使两个谷投影到不同沿壁动量，禁止反向通道通过双线性耦合混合。"
+    },
+    "highlightFigure": "figures/mechanisms/TB-W024.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W024-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800
+  },
+  "TB-W025": {
+    "highlightFigure": "figures/mechanisms/TB-W025.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W025-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800,
+    "figureKey": [
+      {
+        "mark": "orange",
+        "label": "Spin degrees of freedom"
+      },
+      {
+        "mark": "teal",
+        "label": "Six-site exchange"
+      }
+    ],
+    "figureAlt": "A two-by-three spin cluster with a teal exchange loop around the six-site perimeter and a gray shared inner bond.",
+    "figureCaption": "The two squares share the central bond. The teal perimeter follows a connected exchange process through all six sites, beyond interactions confined to a single bond or square plaquette.",
+    "zh": {
+      "figureAlt": "两行三列的自旋团簇中，青色交换回路沿六格点外周闭合，灰色中间键分隔两个方形单元。",
+      "figureCaption": "两个方形单元共享中间键。青色外周回路表示涉及全部六个格点的连通交换过程，超出了仅作用于单键或单个方形单元的相互作用。"
+    }
+  },
+  "TB-W026": {
+    "highlightFigure": "figures/mechanisms/TB-W026.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W026-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800,
+    "figureKey": [
+      {
+        "mark": "orange",
+        "label": "Pinned vortices"
+      },
+      {
+        "mark": "teal",
+        "label": "Bond cross response"
+      }
+    ],
+    "figureAlt": "Four orange vortex cores sit in a honeycomb spin lattice. Teal bond probes are linked by overlapping ribbons representing their cross response.",
+    "figureCaption": "Four pinned vortices define the fusion space. The teal bond regions and overlapping ribbons represent a complex cross response that retains relative-phase information; independent calibrated responses can recover the fusion qubit.",
+    "zh": {
+      "figureAlt": "蜂窝自旋晶格中的四个橙色涡旋核心与两处青色键探针，重叠带面示意它们之间的交叉响应。",
+      "figureCaption": "四个固定涡旋定义融合空间。青色键区域及重叠带面示意保留相对相位信息的复交叉响应；经过标定的独立响应可以用于恢复融合量子位。"
+    }
+  },
+  "TB-W027": {
+    "highlightFigure": "figures/mechanisms/TB-W027.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W027-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800,
+    "figureKey": [
+      {
+        "mark": "orange",
+        "label": "Higher-charge order"
+      },
+      {
+        "mark": "teal",
+        "label": "Lattice perturbation"
+      }
+    ],
+    "figureAlt": "Collective-charge motifs with four and six orange beads above two lattice tiles, with a stronger modulation on the left tile.",
+    "figureCaption": "The collective-charge motifs mark the candidate charge-4e and charge-6e routes. The larger left-hand modulation represents the relevant lattice perturbation in the leading large-flavor extrapolation; the corresponding perturbation is irrelevant on the right-hand route.",
+    "zh": {
+      "figureAlt": "四珠和六珠的集体电荷图形分别悬在两个晶格上方，左侧晶格调制更强。",
+      "figureCaption": "两组集体电荷图形分别标记通向电荷 4e 和 6e 凝聚态的候选路径。左侧较强的调制示意大味数领先阶外推中相关的晶格微扰；同一微扰在右侧路径上被判为不相关。"
+    }
+  },
+  "TB-W029": {
+    "highlightFigure": "figures/mechanisms/TB-W029.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W029-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800,
+    "figureKey": [
+      {
+        "mark": "orange",
+        "label": "Local impurity"
+      },
+      {
+        "mark": "teal",
+        "label": "Shared angular channels"
+      }
+    ],
+    "figureAlt": "A central orange impurity is surrounded by five mode lobes. A coherent teal ribbon crosses the two highlighted angular channels.",
+    "figureCaption": "Five angular-mode lobes surround the impurity, with the two shared channels highlighted in teal. The organized ribbon schematizes the partial recovery of coherent single-fermion scattering at the critical point between the two collective screening phases.",
+    "zh": {
+      "figureAlt": "中心橙色杂质周围有五个角向模瓣，连贯的青色带线穿过其中两个共享通道。",
+      "figureCaption": "五个角向模瓣环绕杂质，两种屏蔽相共享的通道以青色突出。连贯带线示意在两种集体屏蔽相之间的临界点处，单费米子的相干散射部分恢复。"
+    }
+  },
+  "TB-W031": {
+    "highlightFigure": "figures/mechanisms/TB-W031.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W031-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800,
+    "figureKey": [
+      {
+        "mark": "orange",
+        "label": "Finite emitter"
+      },
+      {
+        "mark": "teal",
+        "label": "Emitted field"
+      },
+      {
+        "mark": "slate",
+        "label": "Collection windows"
+      }
+    ],
+    "figureAlt": "A two-emitter source releases one teal field, with a short and a longer window marked along the radiation.",
+    "figureCaption": "The frames mark alternative durations of radiation collection from a finite emitter. In the two-qubit example, collecting for a duration comparable to the oscillation lifetime can retain contrast that disappears in a fixed short window, even at unchanged photon flux.",
+    "zh": {
+      "figureAlt": "双发射体源释放出同一束青色辐射，短框与长框表示不同的收集时窗。",
+      "figureCaption": "两个框表示收集有限维发射体辐射的不同时间长度。在双量子位算例中，即使光子通量不变，固定短时窗内消失的对比度，仍可在与振荡寿命相当的收集时长中保留。"
+    }
+  },
+  "TB-W032": {
+    "highlightFigure": "figures/mechanisms/TB-W032.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W032-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800,
+    "figureKey": [
+      {
+        "mark": "slate",
+        "label": "Quantum pairs"
+      },
+      {
+        "mark": "orange",
+        "label": "Bell-state labels"
+      },
+      {
+        "mark": "teal",
+        "label": "Inter-pair correlations"
+      }
+    ],
+    "figureAlt": "A two-leg quantum ladder has colored rung tags in correlated runs and a teal ribbon connecting neighboring pairs.",
+    "figureCaption": "Colored rung tags depict one correlated Bell-label configuration, while each pair is maximally mixed in the equilibrium ensemble. Correlations between neighboring rungs supply the cooperative resource used by the channel-preparation and private-key protocols.",
+    "zh": {
+      "figureAlt": "双腿量子梯子上的有色横档标签成段相关，青色带线连接相邻量子对。",
+      "figureCaption": "有色横档标签示意一组相关的 Bell 标签构型；在平衡系综中，每个量子对单独看仍是最大混合态。相邻横档之间的关联构成量子信道准备与私钥协议使用的协同资源。"
+    }
+  },
+  "TB-W033": {
+    "highlightFigure": "figures/mechanisms/TB-W033.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W033-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800,
+    "figureKey": [
+      {
+        "mark": "orange",
+        "label": "Inter-chain coupling"
+      },
+      {
+        "mark": "teal",
+        "label": "Charged square loop"
+      }
+    ],
+    "figureAlt": "Two perpendicular families of Ising chains are coupled at orange crossings. A large teal square perimeter marks the charged loop.",
+    "figureCaption": "Orange connectors couple intersecting Ising chains, while the teal square marks a nonlocal charged-loop probe. The collective energy response can grow strong at a scale where the loop still remains close to its decoupled critical form.",
+    "zh": {
+      "figureAlt": "互相垂直的两组伊辛链在橙色交叉接点耦合，较大的青色方形外周标记带电回路。",
+      "figureCaption": "橙色连接件表示交叉伊辛链之间的耦合，青色方形表示非局域带电回路探针。在集体能量响应已经增强的尺度上，回路仍可接近解耦链的临界形式。"
+    }
+  },
+  "TB-W034": {
+    "highlightFigure": "figures/mechanisms/TB-W034.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W034-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800,
+    "figureKey": [
+      {
+        "mark": "orange",
+        "label": "Particle–hole excitations"
+      },
+      {
+        "mark": "teal",
+        "label": "Density response"
+      }
+    ],
+    "figureAlt": "A Fermi continuum with many particle–hole motions is compared with one organized density mode in two conceptual response volumes.",
+    "figureCaption": "Many particle–hole excitations on the left are compared with one canonical density mode on the right under a common longitudinal-strain probe. Matching the static susceptibility and f-sum still permits different integrated dynamical spectral weight.",
+    "zh": {
+      "figureAlt": "左侧概念性响应区域包含许多粒子—空穴运动，右侧则以一个连贯的密度模表示。",
+      "figureCaption": "左侧的粒子—空穴连续谱与右侧的单个正则密度模接受共同的纵向应变探测。静态易感率与 f-sum 标定相同，仍允许积分动力学谱权重不同。"
+    }
+  },
+  "TB-W100": {
+    "highlightFigure": "figures/mechanisms/TB-W100.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W100-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800,
+    "figureKey": [
+      {
+        "mark": "orange",
+        "label": "Optical pumping"
+      },
+      {
+        "mark": "teal",
+        "label": "Acoustic gain"
+      }
+    ],
+    "figureAlt": "An orange pump excites one center in a crystal, and the teal acoustic field grows in amplitude after passing the center.",
+    "figureCaption": "Optical pumping changes the occupations of a luminescent center. Its delayed response to strain can transfer work to the acoustic field; the taller wavefronts on the right illustrate amplification.",
+    "zh": {
+      "figureAlt": "橙色泵浦激发晶体中的一个中心，青色声场经过该中心后振幅变大。",
+      "figureCaption": "光泵浦改变发光中心的内部态布居。它对应变的延迟响应可以向声场做功，右侧较高的波面示意声放大。"
+    }
+  },
+  "TB-W102": {
+    "highlightFigure": "figures/mechanisms/TB-W102.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W102-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800,
+    "figureKey": [
+      {
+        "mark": "orange",
+        "label": "Selected contact"
+      },
+      {
+        "mark": "teal",
+        "label": "Acoustic motion"
+      },
+      {
+        "mark": "slate",
+        "label": "Thermal configurations"
+      }
+    ],
+    "figureAlt": "An optical pulse selects a near-contact junction between two vibrating supports, with faint alternative tip positions behind it.",
+    "figureCaption": "Optical absorption selects near-contact configurations from a fluctuating junction ensemble. The faint displaced tips depict alternative thermal configurations; the selected preparation can retain a positive conditional contact probability under the stated temperature–size scaling.",
+    "zh": {
+      "figureAlt": "光脉冲选择两个振动支撑之间的近接触构型，后方的浅色端点轮廓表示其他热构型。",
+      "figureCaption": "光吸收从涨落的接点系综中选择近接触构型。浅色位移轮廓示意其他热构型；在文中给出的温度—尺寸标度下，选中的制备态可以保有正的条件接触概率。"
+    }
+  },
+  "TB-W103": {
+    "highlightFigure": "figures/mechanisms/TB-W103.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W103-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800,
+    "figureKey": [
+      {
+        "mark": "orange",
+        "label": "Optical curvature source"
+      },
+      {
+        "mark": "teal",
+        "label": "Induced elastic stress"
+      }
+    ],
+    "figureAlt": "A local orange optical source bends a crystalline membrane, surrounded by teal annular regions representing induced elastic stress.",
+    "figureCaption": "A local optical curvature source bends the membrane and generates in-plane elastic stress. The teal annuli schematize how stretching feeds back on the long-wavelength vibrations that dress the optical transition.",
+    "zh": {
+      "figureAlt": "局部橙色光学源使晶体膜弯曲，周围的青色环带表示由此产生的弹性应力。",
+      "figureCaption": "局部光学曲率源使晶体膜弯曲，同时产生面内弹性应力。青色环带示意面内拉伸如何反馈作用于参与光跃迁修饰的长波振动。"
+    }
+  },
+  "TB-W104": {
+    "figureKey": [
+      {
+        "mark": "orange",
+        "label": "Polar displacements"
+      },
+      {
+        "mark": "teal",
+        "label": "Acoustic response"
+      }
+    ],
+    "figureAlt": "Coupled polar displacements and an acoustic wave in a crystal feed two readout channels, one with fading interfering contributions.",
+    "figureCaption": "Polar displacements couple to an acoustic coordinate in the crystal. Interference between static and dynamic flexoelectric contributions can suppress a mode in a cross response while a same-coordinate response retains it; comparing channels reveals the distinction.",
+    "zh": {
+      "figureAlt": "晶体中的极性位移与声学波相互耦合，右侧两种读出通道中，一种通道的干涉贡献逐渐抵消。",
+      "figureCaption": "晶体中的极性位移与声学坐标相互耦合。静态和动态挠曲电耦合的干涉可使一个模在交叉响应中消失，而在同一坐标的激发与读出中仍然可见；比较不同通道即可区分这两种情况。"
+    },
+    "highlightFigure": "figures/mechanisms/TB-W104.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W104-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800
+  },
+  "TB-W105": {
+    "figureKey": [
+      {
+        "mark": "teal",
+        "label": "Kick sequence 1"
+      },
+      {
+        "mark": "orange",
+        "label": "Kick sequence 2"
+      },
+      {
+        "mark": "slate",
+        "label": "Dark point"
+      }
+    ],
+    "figureAlt": "Two momentum-space kick sequences follow complementary sides of a loop around a localized geometric feature and recombine in one optical channel.",
+    "figureCaption": "Reversing the order of two coherent phonon kicks closes a loop in exciton momentum space. Interference in a shared bright emission channel measures its phase; the localized feature represents the geometric response concentrated near a dark selection rule.",
+    "zh": {
+      "figureAlt": "两种动量踢动顺序沿闭合回路的不同两边传播，包围局域几何响应区域，并在同一光学通道汇合。",
+      "figureCaption": "交换两次相干声子踢动的先后顺序，可在激子动量空间形成闭合回路。共同明亮发射通道中的干涉给出回路相位；局域隆起表示暗选择定则附近集中的几何响应。"
+    },
+    "highlightFigure": "figures/mechanisms/TB-W105.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W105-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800
+  },
+  "TB-W106": {
+    "figureKey": [
+      {
+        "mark": "teal",
+        "label": "Fixed optical helicity"
+      },
+      {
+        "mark": "orange",
+        "label": "Opposite ionic rotation"
+      }
+    ],
+    "figureAlt": "Matching helices illuminate two schematic quartz vibrational motifs whose orange ionic orbits circulate in opposite directions.",
+    "figureCaption": "The two motifs represent the E4 and E6 phonon modes in a common crystal orientation. Their schematic ionic rotations are opposite, while the incident optical helicity is held fixed; the orbit shapes illustrate handedness rather than the detailed eigenvectors.",
+    "zh": {
+      "figureAlt": "相同手性的光驱动两个石英振动示意结构，其中橙色离子轨道的旋转方向相反。",
+      "figureCaption": "两组结构表示同一晶体取向下的 E4 和 E6 声子模。入射光的螺旋度保持不变，离子转动的方向却相反；图中轨道用于表示旋转手性，具体形状为示意。"
+    },
+    "highlightFigure": "figures/mechanisms/TB-W106.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W106-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800
+  },
+  "TB-W107": {
+    "figureKey": [
+      {
+        "mark": "orange",
+        "label": "Opposite polarizations"
+      },
+      {
+        "mark": "teal",
+        "label": "Driven domain wall"
+      }
+    ],
+    "figureAlt": "Opposite ferroelectric polarizations meet at a teal wall that deforms internally under a shared vibrational drive.",
+    "figureCaption": "A uniform vibrational drive acts on two oppositely polarized domains and their wall. The wall can develop a strong internal deformation while its translational pressure remains zero when the driven bulk energy densities of the two domains are equal.",
+    "zh": {
+      "figureAlt": "相反的铁电极化在青色畴壁处相遇，共同振动驱动使畴壁发生内部形变。",
+      "figureCaption": "均匀振动驱动作用于两侧极化相反的畴及其中间的畴壁。当驱动后两侧体能量密度相等时，平移压力为零，畴壁仍可出现明显的内部形变。"
+    },
+    "highlightFigure": "figures/mechanisms/TB-W107.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W107-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800
+  },
+  "TB-W109": {
+    "figureKey": [
+      {
+        "mark": "orange",
+        "label": "Emitter & control"
+      },
+      {
+        "mark": "teal",
+        "label": "Reservoir memory"
+      }
+    ],
+    "figureAlt": "An optical emitter sits inside a relaxing reservoir; separated control and response markers on a common cycle represent reservoir lag.",
+    "figureCaption": "The displaced markers represent the lag of a reservoir response behind cyclic control of an emitter. This delayed response contributes to the photon count accumulated over a cycle and can change the sign of the geometric excess count even when stationary luminescence agrees.",
+    "zh": {
+      "figureAlt": "光学发射体位于弛豫环境中，同一循环轨道上分离的控制与响应标记表示环境的时间滞后。",
+      "figureCaption": "循环轨道上错开的标记表示环境响应相对于周期控制的滞后。这种延迟会贡献于整周期积累的光子计数，即使稳态发光一致，也可改变几何额外计数的符号。"
+    },
+    "highlightFigure": "figures/mechanisms/TB-W109.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W109-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800
+  },
+  "TB-W110": {
+    "figureKey": [
+      {
+        "mark": "orange",
+        "label": "Exciton source"
+      },
+      {
+        "mark": "slate",
+        "label": "Passive filters"
+      },
+      {
+        "mark": "teal",
+        "label": "Optical readout"
+      }
+    ],
+    "figureAlt": "Light from an exciton source enters two parallel passive filter cavities and then two polarization-resolved photon counters.",
+    "figureCaption": "The emitted field passes through two passive filter cavities before polarization-resolved counting. Tuning their frequencies and linewidths balances source and receiver delays in the specified count observable, suppressing the leading finite-speed correction while retaining the geometric signal.",
+    "zh": {
+      "figureAlt": "激子源发出的光通过两路并行无源滤波腔，再进入两个偏振分辨光子计数器。",
+      "figureCaption": "发射光经过两个无源滤波腔后进行偏振分辨计数。调节滤波频率与线宽，可在指定计数观测量中平衡源与接收器的延迟，压低有限驱动速度的领先阶修正，并保留几何信号。"
+    },
+    "highlightFigure": "figures/mechanisms/TB-W110.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W110-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800
+  },
+  "TB-W111": {
+    "figureKey": [
+      {
+        "mark": "orange",
+        "label": "Collective emission"
+      },
+      {
+        "mark": "wave",
+        "label": "Shared acoustic field"
+      }
+    ],
+    "figureAlt": "Two orange emitters share an acoustic wave in a solid and produce overlapping optical wavefronts above it.",
+    "figureCaption": "Two resonant emitters share an acoustic environment and an overlapping radiative field. Their spatial strain responses constrain phonon-induced population transfer and the surviving radiative interference through different features of the same acoustic spectrum.",
+    "zh": {
+      "figureAlt": "两个橙色发射体受到固体中共同声波的作用，并在上方产生相互重叠的光学波面。",
+      "figureCaption": "两个共振发射体共同耦合于声学环境和相互重叠的辐射场。它们的空间应变响应通过同一声学频谱的不同特征，约束声子引起的布居转移以及剩余的辐射干涉。"
+    },
+    "highlightFigure": "figures/mechanisms/TB-W111.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W111-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800
+  },
+  "TB-W112": {
+    "figureKey": [
+      {
+        "mark": "orange",
+        "label": "Polar order"
+      },
+      {
+        "mark": "teal",
+        "label": "Single cavity channel"
+      }
+    ],
+    "figureAlt": "An extended crystal with a periodic polar pattern passes between two cavity mirrors and overlaps one teal cavity field.",
+    "figureCaption": "One cavity channel couples to the fluctuations of an extended polar pattern. Its bulk free-energy effect is determined by the overlap with the fluctuation-covariance difference between competing phases; with bounded coupling and response, a single channel gives a vanishing bias per unit volume as the sample grows.",
+    "zh": {
+      "figureAlt": "具有周期极性位移图案的延展晶体穿过两块腔镜，并与一个青色腔场重叠。",
+      "figureCaption": "单个腔通道耦合于延展极性有序态的涨落。它对体自由能的影响取决于同竞争相涨落协方差之差的重叠；在耦合与响应有界时，随着样品增大，单通道引起的单位体积偏置趋于零。"
+    },
+    "highlightFigure": "figures/mechanisms/TB-W112.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W112-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800
+  },
+  "TB-W113": {
+    "figureKey": [
+      {
+        "mark": "orange",
+        "label": "Force sites"
+      },
+      {
+        "mark": "slate",
+        "label": "Exchanged masses"
+      },
+      {
+        "mark": "teal",
+        "label": "Elastic environment"
+      }
+    ],
+    "figureAlt": "Two matched elastic assemblies have identical orange force sites but opposite assignments of one large and one small auxiliary mass.",
+    "figureCaption": "The two environments exchange their auxiliary masses while keeping the force sites fixed. In the constructed harmonic pair this preserves local spectra and static reorganization data, while redistributing frequency-dependent correlations between sites that control collective transfer and acoustic gain.",
+    "zh": {
+      "figureAlt": "两组弹性结构的橙色力作用点相同，但一大一小两个辅助质量的位置互换。",
+      "figureCaption": "两种环境保持力作用点不变，交换辅助质量的位置。在构造的谐性系统对中，这种交换保持局域频谱和静态重组数据，却重新分配不同位置间随频率变化的关联，从而影响集体转移及声增益。"
+    },
+    "highlightFigure": "figures/mechanisms/TB-W113.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W113-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800
+  },
+  "TB-W115": {
+    "figureKey": [
+      {
+        "mark": "slate",
+        "label": "Possible loading sites"
+      },
+      {
+        "mark": "teal",
+        "label": "Environmental capture"
+      },
+      {
+        "mark": "orange",
+        "label": "Polarization qubit"
+      }
+    ],
+    "figureAlt": "Alternative spatial loading sites relax toward an emission center; the outgoing light has a common polarization orientation across differently shaped temporal lobes.",
+    "figureCaption": "The input sites denote alternative initial exciton locations. Environmental capture removes spatial-loading uncertainty while concurrent emission transfers an independent qubit to photon polarization; the varied envelope illustrates that accurate polarization transfer can coexist with many occupied temporal modes.",
+    "zh": {
+      "figureAlt": "不同可能的空间加载位置向发射中心弛豫，输出光在形状不同的时间波包中保有共同的偏振取向。",
+      "figureCaption": "输入端的多个位置表示激子可能的初始加载位置。环境俘获消除空间加载的不确定性，同时进行的发射将独立量子比特传递给光子偏振；不同的包络表示准确的偏振转移可以与多个时间模式的占据并存。"
+    },
+    "highlightFigure": "figures/mechanisms/TB-W115.webp",
+    "thumbnailFigure": "figures/mechanisms/TB-W115-thumb.webp",
+    "figureWidth": 1200,
+    "figureHeight": 800
+  }
+}
