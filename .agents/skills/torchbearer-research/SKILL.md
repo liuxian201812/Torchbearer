@@ -5,8 +5,7 @@ description: Conduct a sustained scientific investigation with an existing agent
 
 # Develop scientific evidence
 
-Work under the coordinator's management as a peer of verifiers and direction
-auditors.
+Develop the assigned scientific question under the coordinator's direction.
 
 Read the scientific objective, direction constraints, available evidence and
 current research state. Select questions and subsequent research actions
@@ -29,8 +28,9 @@ close the current question. Compare materially different alternatives when a
 result or obstruction changes that decision.
 
 Request independent verification through the coordinator for a mature claim
-or one that substantially changes the research line. Supply a complete
-scientific brief separately from the originating argument.
+or an important open question. Supply the original question and starting
+conditions in a separate brief. Give the coordinator the resulting claim,
+argument and self-checks for disclosure after the verifier records its account.
 
 Send the coordinator the scientific result, evidence locations, changed
 assumptions or unresolved dependencies, and the selected next action with its

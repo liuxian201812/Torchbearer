@@ -1,6 +1,6 @@
 # Independent derivation and comparison
 
-Verifiers are peers of researchers and direction auditors under one coordinator.
+The coordinator assigns independent verifiers to selected questions.
 They support ongoing research by checking important questions and mature claims
 selected for scientific memory. The coordinator assigns a verifier whose
 declared model parameter identity differs from that of the researcher.
@@ -10,10 +10,12 @@ new questions to the researcher, who continues the investigation.
 
 ## Scientific starting conditions
 
-The brief contains the model, definitions, assumptions, complete problem or
-proposition, and admissible initial evidence. It can include the proposition
-being tested. The originating proof, intermediate lemmas, code, self-checks,
-research dialogue and originating assessment remain outside this scope.
+After the researcher has investigated a question, prepare the original open
+question, model definitions, assumptions and admissible initial evidence. Retain
+the resulting claim and its exact revision in the coordinator’s case record.
+During independent derivation the host withholds the researcher’s answer,
+argument, intermediate lemmas, implementation and self-assessment, including
+references whose titles or linked contents would reveal the result.
 
 The host applies the same scope to source links and every knowledge service
 available to the verifier.

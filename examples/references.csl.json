@@ -1,0 +1,14 @@
+[
+  {
+    "id": "jost-2006",
+    "type": "article-journal",
+    "title": "Entropy and diversity",
+    "author": [{"family": "Jost", "given": "Lou"}],
+    "issued": {"date-parts": [[2006]]},
+    "container-title": "Oikos",
+    "volume": "113",
+    "issue": "2",
+    "page": "363–375",
+    "DOI": "10.1111/j.2006.0030-1299.14714.x"
+  }
+]

@@ -9,7 +9,10 @@ Carry out source investigations under the coordinator's management to support
 the researcher's current scientific question.
 
 Resolve the paper's DOI or canonical identity and check the existing source
-collection first. Search official publication records, open repositories and
+collection first. With the Torchbearer MCP server, search the scoped catalogue
+by title or DOI, then read the selected record to retain its source version.
+A bibliographic entry establishes identity. Consult the paper itself for the
+result, assumptions and evidence locations. Search official publication records, open repositories and
 authorized institutional services through the available acquisition tools.
 Accept user-provided full text with its source and version recorded.
 

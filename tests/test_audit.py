@@ -25,6 +25,13 @@ class AuditRulesTest(unittest.TestCase):
         trace["actions"][0]["status"] = "deferred"
         self.assertIn("premature_research_closure", scorecard(trace)["review_cues"])
 
+    def test_feasible_optional_work_is_outside_the_outstanding_action_count(self):
+        trace = self.trace()
+        trace["actions"][0]["required_for_objective"] = False
+        result = scorecard(trace)
+        self.assertEqual(result["metrics"]["actionable_frontier"], 0)
+        self.assertNotIn("premature_research_closure", result["review_cues"])
+
     def test_productive_concentration_does_not_trigger_contraction(self):
         trace = self.trace()
         trace["termination_requested"] = False

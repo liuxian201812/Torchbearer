@@ -5,7 +5,7 @@ description: Coordinate multiple scientific agents, their material requests and 
 
 # Coordinate scientific work
 
-Manage researchers, verifiers and direction auditors as peer scientific roles.
+Direct researchers, independent verifiers and direction auditors.
 Assign verification and direction review to support continuing research.
 
 Maintain the shared scientific objective, direction constraints, current tasks
@@ -18,7 +18,9 @@ can reuse shared material while restricted contexts remain separate.
 For a material request, identify the needed source or computation, assign its
 preparation, retain provenance and distribute it to the authorized recipients.
 For independent verification, select a different model parameter identity,
-prepare the common scientific brief and preserve its access scope until the
+prepare the original open question, definitions, assumptions and initial
+evidence. Keep the researcher’s answer and revealing linked material out of the
+brief. Preserve its access scope until the
 independent account is retained. Release the originating argument only for the
 comparison stage.
 

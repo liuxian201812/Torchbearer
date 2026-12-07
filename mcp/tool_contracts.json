@@ -1,5 +1,5 @@
 {
-  "server": "Torchbearer Scientific Memory",
+  "server": "Torchbearer Knowledge",
   "mode": "read-only",
   "scope_owner": "host coordinator",
   "tools": [
@@ -39,5 +39,12 @@
       },
       "returns": "One allowed record with scientific content and provenance"
     }
+  ],
+  "prompts": [
+    "coordinate_research",
+    "investigate_question",
+    "derive_independently",
+    "compare_arguments",
+    "audit_direction"
   ]
 }

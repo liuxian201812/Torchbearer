@@ -158,6 +158,11 @@
         "candidate_id": {
           "$ref": "#/$defs/id"
         },
+        "required_for_objective": {
+          "type": "boolean",
+          "default": true,
+          "description": "Whether the action should be carried out for the declared objective. Earlier traces listed only in-scope actions."
+        },
         "feasible": {
           "type": "boolean"
         },
