@@ -1,5 +1,5 @@
 ---
-import {tr} from '../lib/catalogue.js';
+import {tr,works} from '../lib/catalogue.js';
 const {lang}=Astro.props;
 const t=(en,zh)=>tr(lang,en,zh);
 const anchors=[
@@ -8,6 +8,20 @@ const anchors=[
  {score:'85',label:t('Feynman’s path-integral formulation of quantum mechanics','费曼的量子力学路径积分表述')},
  {score:'99',label:t('A verified grand unified theory','经验证的大统一理论'),note:t('Hypothetical reference','假想参照')}
 ];
+// Use the exact, unrounded totals of the currently listed works.
+const scores=works.map(work=>work.internalEvaluation?.total).filter(Number.isFinite);
+const edges=Array.from({length:11},(_,i)=>40+3*i);
+const counts=edges.slice(0,-1).map((lo,i)=>scores.filter(score=>score>=lo && (i===9?score<=edges[i+1]:score<edges[i+1])).length);
+const included=counts.reduce((sum,n)=>sum+n,0);
+const colors=['#8395b3','#719eaa','#699bb5','#458f87','#c5a04e','#c77b51','#9b779e','#7296a6','#566d99','#a8aab5'];
+const yMax=Math.max(15,Math.ceil(Math.max(...counts)/3)*3);
+const ticks=Array.from({length:yMax/3+1},(_,i)=>3*i);
+const x=i=>49+i*48.5;
+const y=n=>252-210*n/yMax;
+const chartDescription=t(
+ 'Number of scored works in three-point bins from 40 to 70: ',
+ '40 至 70 分、每 3 分一档的已评分成果数量：'
+)+counts.map((n,i)=>edges[i]+'–'+edges[i+1]+': '+n).join('; ');
 ---
 <section class="evaluation-scale" id="internal-evaluation" aria-labelledby="evaluation-title">
  <header>
@@ -18,13 +32,47 @@ const anchors=[
   'We assess originality, physical value, transferability and external testability. The reference levels below calibrate this project’s internal assessment of theoretical results.',
   '综合评价创新性、物理价值、可迁移性和可被外部检验性。以下参照用于本项目理论成果的内部评分定标。'
  )}</p>
- <dl class="score-anchors">
-  {anchors.map(anchor=><div>
-   <dt><span>≈</span> {anchor.score}</dt>
-   <dd>{anchor.label}{anchor.note && <small>{anchor.note}</small>}</dd>
-  </div>)}
- </dl>
- <p class="nonlinear">{t('Scores have a nonlinear relationship with academic contribution and impact.','分数与学术贡献或影响并非线性关系。')}</p>
+ <div class="evaluation-grid">
+  <div class="evaluation-reference">
+   <dl class="score-anchors">
+    {anchors.map(anchor=><div>
+     <dt><span>≈</span> {anchor.score}</dt>
+     <dd>{anchor.label}{anchor.note && <small>{anchor.note}</small>}</dd>
+    </div>)}
+   </dl>
+   <p class="calibration-note">{t('The internal scoring criteria have been calibrated by scoring representative theoretical papers from the respective journals.','内部评价评分细则已经过各期刊典型理论论文的评分校准。')}</p>
+   <p class="nonlinear">{t('Scores have a nonlinear relationship with academic contribution and impact.','分数与学术贡献或影响并非线性关系。')}</p>
+   <p class="inclusion-note">{t('This website includes only papers with an internal evaluation score of at least 45.','本网站仅收录内部评价 ≥ 45 分的论文。')}</p>
+  </div>
+  <figure class="score-distribution">
+   <figcaption>
+    <h4>{t('Score distribution of public research works','公开成果评分分布')}</h4>
+    <span>n = {included}</span>
+   </figcaption>
+   <svg viewBox="0 0 560 315" role="img" aria-labelledby="distribution-title distribution-description">
+    <title id="distribution-title">{t('Score distribution of public research works','公开成果评分分布')}</title>
+    <desc id="distribution-description">{chartDescription}</desc>
+    {ticks.map(n=><g>
+     <line x1="49" x2="534" y1={y(n)} y2={y(n)} class="chart-gridline"/>
+     <text x="39" y={y(n)+4} text-anchor="end" class="chart-tick">{n}</text>
+    </g>)}
+    {counts.map((n,i)=><g>
+     <rect x={x(i)+2.5} y={y(n)} width="43.5" height={252-y(n)} fill={colors[i]}>
+      <title>{edges[i]}–{edges[i+1]}: {n}</title>
+     </rect>
+     {n>0 && <text x={x(i)+24.25} y={y(n)-9} text-anchor="middle" class="bar-count">{n}</text>}
+    </g>)}
+    <path d="M49 32 V252 H534" fill="none" class="chart-axis"/>
+    {edges.map((edge,i)=><g>
+     <line x1={x(i)} x2={x(i)} y1="252" y2="257" class="chart-axis"/>
+     <text x={x(i)} y="274" text-anchor="middle" class="chart-tick">{edge}</text>
+    </g>)}
+    <text x="291.5" y="302" text-anchor="middle" class="axis-label">Score</text>
+    <text transform="translate(15 142) rotate(-90)" text-anchor="middle" class="axis-label">Count</text>
+   </svg>
+   {included!==scores.length && <p class="inclusion-note">{t((scores.length-included)+' scored works lie outside the plotted range.',(scores.length-included)+' 项已评分成果位于图示范围之外。')}</p>}
+  </figure>
+ </div>
 </section>
 <style>
  .evaluation-scale { margin-block: 0 2rem; padding: 1.2rem 1.4rem; background: var(--soft); border: 1px solid var(--line); border-top: 3px solid var(--blue); }
@@ -32,17 +80,31 @@ const anchors=[
  h3 { font-size: 1.6rem; letter-spacing: -.02em; }
  header > span { color: var(--blue); font-size: .94rem; font-weight: 650; }
  .evaluation-intro { margin-top: .6rem; max-width: 68rem; font-size: 1rem; }
- .score-anchors { display: grid; grid-template-columns: 1fr 1fr 1.65fr 1fr; margin: 1rem 0 .8rem; }
+ .evaluation-grid { display: grid; grid-template-columns: minmax(0,1.08fr) minmax(0,1fr); gap: clamp(1.2rem,2.5vw,2rem); align-items: center; margin-top: 1rem; }
+ .evaluation-reference { min-width: 0; }
+ .score-anchors { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .9rem 0; margin: 0 0 1rem; }
  .score-anchors > div { padding: .35rem 1rem .45rem; border-left: 1px solid var(--line); }
- .score-anchors > div:first-child { border-left: 0; padding-left: 0; }
+ .score-anchors > div:nth-child(odd) { border-left: 0; padding-left: 0; }
  .score-anchors dt { font: 650 2.5rem/1.1 var(--serif); color: var(--blue); font-variant-numeric: tabular-nums; }
  .score-anchors dt span { font-size: 1.35rem; color: var(--muted); vertical-align: .12em; }
  dd { margin: .5rem 0 0; font-size: .96rem; line-height: 1.5; }
  small { display: block; margin-top: .15rem; color: var(--muted); font-size: .84rem; }
- .nonlinear { font-size: 1rem; font-weight: 650; color: var(--ink); }
+ .calibration-note, .inclusion-note { font-size: 1rem; line-height: 1.5; }
+ .nonlinear { font-size: 1rem; font-weight: 650; color: var(--ink); margin-top: .3rem; }
+ .inclusion-note { margin-top: .55rem; }
+ .score-distribution { min-width: 0; margin: 0; color: var(--ink); }
+ .score-distribution figcaption { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: .25rem .7rem; padding-left: 8.75%; }
+ .score-distribution h4 { font: 650 1.08rem/1.4 var(--sans); }
+ .score-distribution figcaption span { color: var(--muted); font: 500 .94rem/1.4 var(--sans); font-variant-numeric: tabular-nums; }
+ .score-distribution svg { width: 100%; height: auto; display: block; overflow: visible; font-family: var(--sans); }
+ .chart-gridline { stroke: var(--line); stroke-width: 1; opacity: .7; }
+ .chart-axis { stroke: var(--muted); stroke-width: 1; }
+ .chart-tick { fill: var(--muted); font-size: 14px; font-variant-numeric: tabular-nums; }
+ .bar-count { fill: var(--ink); font-size: 15px; font-weight: 650; }
+ .axis-label { fill: var(--ink); font-size: 16px; font-weight: 550; }
  @media (max-width: 52rem) {
-  .score-anchors { grid-template-columns: repeat(2,minmax(0,1fr)); gap: .9rem 0; }
-  .score-anchors > div:nth-child(odd) { border-left: 0; padding-left: 0; }
+  .evaluation-grid { grid-template-columns: minmax(0,1fr); gap: 1.4rem; }
+  .score-distribution { width: min(100%,34rem); justify-self: center; }
  }
  @media (max-width: 36rem) {
   .evaluation-scale { padding: 1rem; }
