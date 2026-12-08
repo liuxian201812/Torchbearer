@@ -3,9 +3,9 @@ import {tr} from '../lib/catalogue.js';
 const {lang}=Astro.props;
 const t=(en,zh)=>tr(lang,en,zh);
 const anchors=[
- {score:'50',label:t('Median-level theoretical results in the American Physical Society’s Physical Review journal series','美国物理学会 Physical Review 系列期刊理论成果的中位水平')},
+ {score:'45',label:t('Median-level theoretical results in the American Physical Society’s Physical Review journal series','美国物理学会 Physical Review 系列期刊理论成果的中位水平')},
  {score:'65',label:t('Theoretical results slightly stronger than typical work published in Physical Review X and Nature Physics','略强于《Physical Review X》与《Nature Physics》中的典型理论成果')},
- {score:'80',label:t('Feynman’s path-integral formulation of quantum mechanics. Landau’s prediction of zero sound in a Fermi liquid.','费曼的量子力学路径积分表述；朗道对费米液体零声的预言。')},
+ {score:'85',label:t('Feynman’s path-integral formulation of quantum mechanics','费曼的量子力学路径积分表述')},
  {score:'99',label:t('A verified grand unified theory','经验证的大统一理论'),note:t('Hypothetical reference','假想参照')}
 ];
 ---
