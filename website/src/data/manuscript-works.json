@@ -59,6 +59,65 @@
     "symbols": "For the same self-consistent pairing state, a projected band has a zero-energy contour while the two-orbital spectrum is gapped. Coupling to the remote band moves the pairing zeros but preserves their total phase winding ν."
   },
   {
+    "id": "TB-W021",
+    "slug": "valley-hall-and-chern-transfer",
+    "title": "Fermi-surface control of valley Hall reversal across a bias-driven Chern transfer in a multiorbital moiré band",
+    "summary": "A layer bias transfers one Chern unit between moiré bands. The sign of the Hall response at partial filling depends on how much redistributed Berry curvature lies inside the occupied region.",
+    "context": [
+      "Carriers in time-reversed valleys can deflect in opposite transverse directions under the same electric field. This valley Hall effect gives a way to detect valley-dependent band geometry even when the net charge Hall current cancels [1]. In a partially filled band the intrinsic Hall response depends on which momenta are occupied, a dependence closely tied to the Fermi surface [2].",
+      "In a multiorbital moiré model the layer bias moves Berry curvature between two bands near a band touching. Integrating the curvature over a complete band records the transfer of one Chern unit. A transport measurement at partial filling samples only part of that redistribution. We track the occupied states as bias and hole filling vary and ask when the transferred flux is sufficient to reverse the valley Hall response."
+    ],
+    "question": "If two bands exchange a Chern unit, which fillings exhibit a sign change in the valley Hall response?",
+    "result": "The occupied share of the transferred Berry flux must outweigh the smooth background from the rest of the Fermi sea. A lattice comparison gives examples with the same Chern transfer and opposite answers about sign reversal. In the continuum model, changing the filling takes the occupied states from a connected sea to separate pockets.",
+    "figureCaption": "Shading identifies occupied momenta. Berry curvature concentrated near a band touching contributes in proportion to the part enclosed by the Fermi sea.",
+    "publicDetails": [],
+    "conditions": [
+      "Multiorbital, unrelaxed low-angle moiré continuum model, with a lattice family as a comparison. The filling and valley populations enter the transport prediction."
+    ],
+    "figureAlt": "Shading identifies occupied momenta. Berry curvature concentrated near a band touching contributes in proportion to the part enclosed by the Fermi sea.",
+    "zh": {
+      "title": "多轨道莫尔能带中偏压驱动的陈数转移与费米面对谷霍尔响应反号的调控",
+      "summary": "层间偏压使两条莫尔能带交换一个单位的陈数。在部分填充时，谷霍尔响应是否反号，取决于转移的贝里曲率有多少落在占据区内。",
+      "context": [
+        "同一电场可使时间反演相关的两个谷中的载流子向相反方向偏转。即使横向电荷流恰好抵消，谷霍尔效应仍能反映两个谷的能带几何[1]。在部分填充的能带中，本征霍尔响应取决于哪些动量态被占据，因而与费米面的形状密切相关[2]。",
+        "在多轨道莫尔模型中，层间偏压会使贝里曲率在能带相接处重新分布。对整条能带积分可以看出两带交换了一个单位的陈数，部分填充下的输运却只采样其中一部分。我们随偏压和空穴填充率跟踪占据区域，考察被占据的那部分贝里通量何时足以使谷霍尔响应反号。"
+      ],
+      "question": "两条能带交换一个单位的陈数后，哪些填充下的谷霍尔响应会改变符号？",
+      "result": "占据区截获的贝里通量必须足以抵消费米海其余部分的平滑背景。稿件在一个晶格模型族中给出两种情形：陈数交换完全相同，霍尔响应却可以反号，也可以保持原来的符号。在莫尔连续模型中，调节填充可使连通的费米海分裂为不同的口袋。",
+      "figureCaption": "阴影表示动量空间的占据区。接触点附近集中的贝里曲率对输运的贡献取决于费米海覆盖的范围。",
+      "publicDetails": [],
+      "conditions": [
+        "计算使用未计入晶格弛豫的小转角多轨道莫尔连续模型，并与一族晶格模型对照。输运结果依赖载流子填充和两个谷的占据数。"
+      ],
+      "figureAlt": "阴影表示动量空间的占据区。接触点附近集中的贝里曲率对输运的贡献取决于费米海覆盖的范围。",
+      "methodsText": "用多轨道连续模型跟踪偏压和填充改变时的贝里曲率与占据区，并借助晶格模型区分陈数转移和费米海形状对输运的影响。",
+      "interpretation": [
+        "当占据区域内重新分布的贝里通量压过其余占据态贡献的平滑背景时，谷霍尔响应才会反号。在晶格模型中，同样的陈数转移可以给出反号和不反号两种结果。连续模型说明，填充率影响反号的一个原因，是连通的占据区域会分裂成若干口袋，各口袋对曲率集中区域的覆盖随之改变。在所考察的参数下，最上面一条带的贡献已经反号，计入完全占据的第二条带后，两带之和仍可保持原来的符号。",
+        "若要在电输运中读出反号，还要知道两个谷的载流子数。两谷等占据时，电荷霍尔响应相消；在计算考察的热展宽和谱展宽下，谷霍尔响应仍保留反号。总空穴填充为 1.5 时，只有当谷极化接近该填充允许的最大值，电荷霍尔响应才反号。因此，偏压、填充率和谷极化各自控制着输运信号的不同环节。"
+      ],
+      "symbols": "s± 是固定填充下陈数转移一个单位前后的单谷霍尔响应。在空穴填充 0.75、偏压由 0 变为 2 meV 的计算中，转角 1.89° 和 2.00° 时顶带贡献均反号；计入已填满的第二带后，两端的小计仍为负。"
+    },
+    "verification": "unverified",
+    "highlightFigure": "figures/work-021.svg",
+    "methodsText": "A multiorbital continuum calculation tracks Berry curvature and the occupied momenta as bias and filling vary. A lattice comparison separates effects of Chern transfer from those of the occupied Fermi sea.",
+    "interpretation": [
+      "The sign reverses when the occupied part of the redistributed Berry flux exceeds the smooth Hall background. In a lattice comparison, the same full-band Chern transfer can give either outcome. The continuum calculation reveals why filling matters. As the occupied region breaks into separate pockets, those pockets sample the concentrated curvature differently. In the cases examined, the contribution of the upper band can even reverse while the subtotal that includes the filled second band retains its sign.",
+      "The measurable electrical signal also depends on the valley populations. With equal time-reversed populations the charge Hall contributions cancel while the valley Hall signal survives and reverses under the thermal and spectral broadenings tested. At a total hole filling of 1.5 the electrical sign reversal occurs only close to the largest allowed valley polarization. Bias, filling and valley imbalance thus enter a transport interpretation in distinct ways."
+    ],
+    "references": [
+      {
+        "title": "Valley-Contrasting Physics in Graphene: Magnetic Moment and Topological Transport",
+        "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.99.236809"
+      },
+      {
+        "title": "Berry Curvature on the Fermi Surface: Anomalous Hall Effect as a Topological Fermi-Liquid Property",
+        "url": "https://doi.org/10.1103/PhysRevLett.93.206602"
+      }
+    ],
+    "equation": "s_+s_-<0\\quad\\Longleftrightarrow\\quad|\\delta s|>|\\bar s|,\\qquad s_\\pm=\\bar s\\pm\\delta s",
+    "symbols": "s± are the single-valley Hall responses on the two sides of a one-unit Chern transfer at fixed filling. In the sampled continuum model with hole filling 0.75 and bias swept from 0 to 2 meV, the top-band contribution flips at both 1.89° and 2.00° twist; adding the filled second band leaves a negative subtotal at both endpoints."
+  },
+  {
     "id": "TB-W022",
     "slug": "endpoint-width-for-quantum-transmission",
     "title": "Endpoint width for quantum transmission in passive one-way lattices",
