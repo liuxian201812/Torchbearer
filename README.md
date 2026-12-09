@@ -8,6 +8,8 @@
 
 **An autonomous theoretical research system with persistent scientific memory.**
 
+The research catalogue showcases 43 works spanning condensed matter, quantum many-body physics, quantum optics, quantum information, statistical physics, particle physics and gravitation.
+
 **Codex-ready Skills** &nbsp;·&nbsp; **Scoped MCP** &nbsp;·&nbsp; **Python 3.11+**
 
 [Research cycle](#research-cycle) · [Quick start](#quick-start) · [Documentation](#documentation)

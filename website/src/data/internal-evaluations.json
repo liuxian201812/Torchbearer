@@ -22,6 +22,11 @@
       "manuscript": "R03-2026.11.04",
       "total": 46.85
     },
+    "TB-W005": {
+      "sourceId": "Supplemental-V2.1/TB-W005",
+      "manuscript": "CMI R11 continuous-cone proof",
+      "total": 47
+    },
     "TB-W006": {
       "sourceId": "M32",
       "manuscript": "拓扑-2026.10.30",
@@ -31,6 +36,11 @@
       "sourceId": "M19",
       "manuscript": "R57-2026.11.21",
       "total": 52.75
+    },
+    "TB-W008": {
+      "sourceId": "Supplemental-V2.1/TB-W008",
+      "manuscript": "R53 r25",
+      "total": 57.025
     },
     "TB-W009": {
       "sourceId": "M15",
@@ -62,6 +72,21 @@
       "manuscript": "自旋-2026.10.20",
       "total": 53.2
     },
+    "TB-W017": {
+      "sourceId": "Supplemental-V2.1/TB-W017",
+      "manuscript": "CMI R1 phase-identifiability and restoration",
+      "total": 55.4
+    },
+    "TB-W018": {
+      "sourceId": "Supplemental-V2.1/TB-W018",
+      "manuscript": "CMI R12 graviton argument",
+      "total": 46.5
+    },
+    "TB-W019": {
+      "sourceId": "Supplemental-V2.1/TB-W019",
+      "manuscript": "R5/R9 KGB interval and growth derivations",
+      "total": 46.425
+    },
     "TB-W020": {
       "sourceId": "M21",
       "manuscript": "R64-2026.11.24",
@@ -72,10 +97,20 @@
       "manuscript": "R73-2026.11.27",
       "total": 55.4
     },
+    "TB-W023": {
+      "sourceId": "Supplemental-V2.1/TB-W023",
+      "manuscript": "R77 r19",
+      "total": 45.375
+    },
     "TB-W024": {
       "sourceId": "M16",
       "manuscript": "R54-2026.11.21",
       "total": 51.675
+    },
+    "TB-W025": {
+      "sourceId": "Supplemental-V2.1/TB-W025",
+      "manuscript": "R76 r20",
+      "total": 48
     },
     "TB-W026": {
       "sourceId": "M20",
@@ -101,6 +136,16 @@
       "sourceId": "M33",
       "manuscript": "热量子-2026.10.28",
       "total": 55.5
+    },
+    "TB-W033": {
+      "sourceId": "Supplemental-V2.1/TB-W033",
+      "manuscript": "R65 completed technical derivations",
+      "total": 46.9
+    },
+    "TB-W034": {
+      "sourceId": "Supplemental-V2.1/TB-W034",
+      "manuscript": "R55 r99 working draft and proofs",
+      "total": 54.4
     },
     "TB-W100": {
       "sourceId": "M04",

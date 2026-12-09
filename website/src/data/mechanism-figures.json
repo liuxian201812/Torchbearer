@@ -463,32 +463,6 @@
     "figureWidth": 1200,
     "figureHeight": 800
   },
-  "TB-W021": {
-    "figureKey": [
-      {
-        "mark": "slate",
-        "label": "Moiré layers"
-      },
-      {
-        "mark": "orange",
-        "label": "Layer bias"
-      },
-      {
-        "mark": "teal",
-        "label": "Occupied Berry curvature"
-      }
-    ],
-    "figureAlt": "Biased moiré layers are linked to a qualitative momentum-space view where a partially occupied region samples opposed Berry-curvature patches.",
-    "figureCaption": "Layer bias redistributes Berry curvature between moiré bands. The overlaid occupied region selects which part contributes to transport, so a full-band Chern transfer alone does not determine the Hall sign at partial filling.",
-    "zh": {
-      "figureAlt": "受层间偏置作用的莫尔双层连接到定性动量空间图景，部分占据区域取样不同符号的贝里曲率分布。",
-      "figureCaption": "层间偏置使贝里曲率在莫尔能带之间重新分布。覆盖的占据区域决定其中哪些部分参与输运，因此整带陈数转移本身不能确定部分填充时的霍尔符号。"
-    },
-    "highlightFigure": "figures/mechanisms/TB-W021.webp",
-    "thumbnailFigure": "figures/mechanisms/TB-W021-thumb.webp",
-    "figureWidth": 1200,
-    "figureHeight": 800
-  },
   "TB-W022": {
     "figureKey": [
       {
