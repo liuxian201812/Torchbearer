@@ -92,6 +92,17 @@
       "manuscript": "R64-2026.11.24",
       "total": 51.75
     },
+    "TB-W021": {
+      "sourceId": "Supplemental-V2.1/TB-W021",
+      "manuscript": "R78 r21",
+      "total": 45.85,
+      "originality": 16,
+      "physicalValue": 19,
+      "transferability": 8,
+      "externalTestabilityRaw": 6,
+      "weightedTestability": 2.85,
+      "assessmentNote": "V2.1 reassessment: the occupied Berry-curvature principle and symmetric Dirac integration are established; the specific filling-resolved Chern–Lifshitz calculation and valley-polarization thresholds add a bounded quantitative prediction. The QWZ comparison tests the occupation mechanism in a separate band model. The unrelaxed single-particle model is not a material prediction; valley detection, displacement-field calibration and interaction effects remain unverified. Calibrated against M19, M21, M32 and M08."
+    },
     "TB-W022": {
       "sourceId": "M23",
       "manuscript": "R73-2026.11.27",
