@@ -13,6 +13,7 @@ const scores=works.map(work=>work.internalEvaluation?.total).filter(Number.isFin
 const edges=Array.from({length:11},(_,i)=>40+3*i);
 const counts=edges.slice(0,-1).map((lo,i)=>scores.filter(score=>score>=lo && (i===9?score<=edges[i+1]:score<edges[i+1])).length);
 const included=counts.reduce((sum,n)=>sum+n,0);
+const pending=works.length-scores.length;
 const colors=['#8395b3','#719eaa','#699bb5','#458f87','#c5a04e','#c77b51','#9b779e','#7296a6','#566d99','#a8aab5'];
 const yMax=Math.max(15,Math.ceil(Math.max(...counts)/3)*3);
 const ticks=Array.from({length:yMax/3+1},(_,i)=>3*i);
@@ -42,7 +43,7 @@ const chartDescription=t(
    </dl>
    <p class="calibration-note">{t('The internal scoring criteria have been calibrated by scoring representative theoretical papers from the respective journals.','内部评价评分细则已经过各期刊典型理论论文的评分校准。')}</p>
    <p class="nonlinear">{t('Scores have a nonlinear relationship with academic contribution and impact.','分数与学术贡献或影响并非线性关系。')}</p>
-   <p class="inclusion-note">{t('Evaluated works are included only if their internal score is at least 45; two works remain pending evaluation.','已完成内部评价的成果仅收录 ≥ 45 分者；另有两项成果待评。')}</p>
+   <p class="inclusion-note">{t('Evaluated works are included only if their internal score is at least 45.','已完成内部评价的成果仅收录 ≥ 45 分者。')} {pending>0 && t(`${pending} ${pending===1?'work remains':'works remain'} pending evaluation.`,`另有 ${pending} 项成果待评。`)}</p>
   </div>
   <figure class="score-distribution">
    <figcaption>
